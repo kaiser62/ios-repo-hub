@@ -1,7 +1,7 @@
 {
   "name": "iOS Community Mega Repo (ESign)",
   "identifier": "com.kaiser62.ios-community-repo.esign",
-  "updated": "2026-11-29T17:34:00Z",
+  "updated": "2026-11-29T23:52:42Z",
   "apps": [
     {
       "name": "koala (Hacked)",
@@ -321,6 +321,29 @@
       "source": "https://apps.nabzclan.vip/repos/altstore.php"
     },
     {
+      "name": "3106",
+      "bundleIdentifier": "com.qingtang.3106",
+      "developerName": "3106",
+      "version": "3.2.11",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•A native iOS workspace for app-container files, portable patches, limited cleanup & PosterBoard wallpaper packages •Access AppGroup/AppData & more & no need to be jailbroken",
+      "downloadURL": "https://st76471.ispot.cc/ipa/3106_v3.2.11_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/3106_v3.2.11_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•A native iOS workspace for app-container files, portable patches, limited cleanup & PosterBoard wallpaper packages •Access AppGroup/AppData & more & no need to be jailbroken",
+      "iconURL": "https://delvek.net/img/3105.png",
+      "icon": "https://delvek.net/img/3105.png",
+      "tintColor": "0,255,0",
+      "size": 6025000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/3105-1.png",
+        "https://delvek.net/img/!/3105-2.png",
+        "https://delvek.net/img/!/3105-3.png",
+        "https://delvek.net/img/!/3105-4.png",
+        "https://delvek.net/img/!/3105-5.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "AI Art Generator",
       "bundleIdentifier": "sato.tokyo.ai-art",
       "developerName": "@Sa1y0miii",
@@ -491,6 +514,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Deliriuum",
+      "bundleIdentifier": "com.deliriuum.app",
+      "developerName": "Deliriuum",
+      "version": "1.0.3",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•Deliriuum is a free privacy protection app developed & published by the Alliance for Digital Freedoms (ALN), a French non-profit organization governed by the 1901 law",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Deliriuum_v1.0.3_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Deliriuum_v1.0.3_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Deliriuum is a free privacy protection app developed & published by the Alliance for Digital Freedoms (ALN), a French non-profit organization governed by the 1901 law",
+      "iconURL": "https://delvek.net/img/deliriuum.png",
+      "icon": "https://delvek.net/img/deliriuum.png",
+      "tintColor": "0,255,0",
+      "size": 17498000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/deliriuum1.png",
+        "https://delvek.net/img/!/deliriuum2.png",
+        "https://delvek.net/img/!/deliriuum3.png",
+        "https://delvek.net/img/!/deliriuum4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Detail",
       "bundleIdentifier": "co.detail.duo",
       "developerName": "Community Developer",
@@ -608,6 +653,28 @@
       "size": 67845636,
       "screenshotURLs": [],
       "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Fuites Infos",
+      "bundleIdentifier": "com.christopheboutry.fuitesinfos",
+      "developerName": "FuitesInfos",
+      "version": "1.1.1",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•Premium Unlocked •This app helps you track data leaks affecting France from your iPhone/iPad •This app lets you quickly identify if a service you use has been targeted, what personal data might be involved & what level of risk you may be exposed to",
+      "downloadURL": "https://st76471.ispot.cc/ipa/FuitesInfos_v1.1.1%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/FuitesInfos_v1.1.1%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •This app helps you track data leaks affecting France from your iPhone/iPad •This app lets you quickly identify if a service you use has been targeted, what personal data might be involved & what level of risk you may be exposed to",
+      "iconURL": "https://delvek.net/img/fuitesinfos.png",
+      "icon": "https://delvek.net/img/fuitesinfos.png",
+      "tintColor": "0,255,0",
+      "size": 16741000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/fuitesinfos1.png",
+        "https://delvek.net/img/!/fuitesinfos2.png",
+        "https://delvek.net/img/!/fuitesinfos3.png",
+        "https://delvek.net/img/!/fuitesinfos4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Gentler Streak",
@@ -1035,21 +1102,26 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Reloc",
+      "name": "ReLoc",
       "bundleIdentifier": "dev.reloc.ios",
-      "developerName": "Reukix",
+      "developerName": "ReLoc",
       "version": "1.0.6",
       "versionDate": "2026-11-29",
-      "versionDescription": "Release 1.0.6",
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
-      "down": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
-      "localizedDescription": "通过本机回环连接系统的 com.apple.carkit.service 服务，以 iAP2 / MFi-v3 / NMEA 外设身份向系统下发实时坐标。需要外部代理提供指向 10.7.0.1 的本机回环，并先导入配对文件；仅支持 iPhone（iOS 17.0+）。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/icon.webp",
-      "tintColor": "000000",
-      "size": 4452977,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
+      "versionDescription": "•Reloc is a standalone, accessory-level GPS location simulator running natively on iPhone/iPad •Using the system CoreAccessories framework, Reloc creates a local virtual accessory connection & iAP2 endpoint directly on-device, completes iAP2 link synchronization & MFi-v3 authentication & streams sentences so iOS accepts live coordinates as a standard external GPS accessory",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Reloc_v1.0.6_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Reloc_v1.0.6_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Reloc is a standalone, accessory-level GPS location simulator running natively on iPhone/iPad •Using the system CoreAccessories framework, Reloc creates a local virtual accessory connection & iAP2 endpoint directly on-device, completes iAP2 link synchronization & MFi-v3 authentication & streams sentences so iOS accepts live coordinates as a standard external GPS accessory",
+      "iconURL": "https://delvek.net/img/reloc.png",
+      "icon": "https://delvek.net/img/reloc.png",
+      "tintColor": "0,255,0",
+      "size": 4455000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/reloc1.png",
+        "https://delvek.net/img/!/reloc2.png",
+        "https://delvek.net/img/!/reloc3.png",
+        "https://delvek.net/img/!/reloc4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "SimplySing",
@@ -1084,6 +1156,50 @@
       "size": 56968195,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "SYLink",
+      "bundleIdentifier": "fr.sylink.app",
+      "developerName": "SYLink",
+      "version": "1.4.3",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•Opt for safety in utter serenity, SYLink offers a defense system tailored to your needs & specifications •A simple, safe, effective & durable solution thanks to the dedicated SYLink Box for your personal computing",
+      "downloadURL": "https://st76471.ispot.cc/ipa/SYLink_v1.4.3_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/SYLink_v1.4.3_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Opt for safety in utter serenity, SYLink offers a defense system tailored to your needs & specifications •A simple, safe, effective & durable solution thanks to the dedicated SYLink Box for your personal computing",
+      "iconURL": "https://delvek.net/img/sylink.png",
+      "icon": "https://delvek.net/img/sylink.png",
+      "tintColor": "0,255,0",
+      "size": 39852000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/sylink1.png",
+        "https://delvek.net/img/!/sylink2.png",
+        "https://delvek.net/img/!/sylink3.png",
+        "https://delvek.net/img/!/sylink4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Teevy",
+      "bundleIdentifier": "com.buzzle.teevy",
+      "developerName": "Teevy",
+      "version": "1.2.4",
+      "versionDate": "2026-11-29",
+      "versionDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Does your TV take ages to start, lag in the menus & greet you with a home screen full of ads? •Teevy gets it back in shape from your iPhone/iPad in a few minutes, no tech skills needed",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Teevy_v1.2.4_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Teevy_v1.2.4_%5BDELvEK%5D.ipa",
+      "localizedDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Does your TV take ages to start, lag in the menus & greet you with a home screen full of ads? •Teevy gets it back in shape from your iPhone/iPad in a few minutes, no tech skills needed",
+      "iconURL": "https://delvek.net/img/teevy.png",
+      "icon": "https://delvek.net/img/teevy.png",
+      "tintColor": "0,255,0",
+      "size": 20956000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/teevy1.png",
+        "https://delvek.net/img/!/teevy2.png",
+        "https://delvek.net/img/!/teevy3.png",
+        "https://delvek.net/img/!/teevy4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Teleprompter.com",
@@ -1186,6 +1302,28 @@
       "size": 122028511,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "TrollFools",
+      "bundleIdentifier": "wiki.qaq.TrollFools",
+      "developerName": "TrollFools",
+      "version": "4.3-256",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•TrollFools allows to add tweaks (dylib) into .iPA •Works without jailbreak",
+      "downloadURL": "https://st76471.ispot.cc/ipa/TrollFools_v4.3-256.tipa",
+      "down": "https://st76471.ispot.cc/ipa/TrollFools_v4.3-256.tipa",
+      "localizedDescription": "•TrollFools allows to add tweaks (dylib) into .iPA •Works without jailbreak",
+      "iconURL": "https://delvek.net/img/trollfools3.png",
+      "icon": "https://delvek.net/img/trollfools3.png",
+      "tintColor": "0,255,0",
+      "size": 8980000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/trollfools1.png",
+        "https://delvek.net/img/!/trollfools2.png",
+        "https://delvek.net/img/!/trollfools3.png",
+        "https://delvek.net/img/!/trollfools4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Twitch (TwitchAdBlock 0.1.27 Glass)",
@@ -1307,6 +1445,50 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "WLOC - Location Changer",
+      "bundleIdentifier": "dev.wloc.controlcenter",
+      "developerName": "WLOC",
+      "version": "1.2.2",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•Premium Unlocked •Compatible with iOS18 to iOS26 •WLOC is a location changer for iPhone built for QA teams, developers, researchers & authorized testers",
+      "downloadURL": "https://st76471.ispot.cc/ipa/WLOC_v1.2.2-%28iOS18-26%29_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/WLOC_v1.2.2-%28iOS18-26%29_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Premium Unlocked •Compatible with iOS18 to iOS26 •WLOC is a location changer for iPhone built for QA teams, developers, researchers & authorized testers",
+      "iconURL": "https://delvek.net/img/wloc.png",
+      "icon": "https://delvek.net/img/wloc.png",
+      "tintColor": "0,255,0",
+      "size": 2228000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/wloc1.png",
+        "https://delvek.net/img/!/wloc2.png",
+        "https://delvek.net/img/!/wloc3.png",
+        "https://delvek.net/img/!/wloc4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "WLOC - Location Changer (iOS27)",
+      "bundleIdentifier": "dev.wloc.controlcenter-27",
+      "developerName": "WLOC-27",
+      "version": "1.3.0",
+      "versionDate": "2026-11-29",
+      "versionDescription": "•Premium Unlocked •Minimum iOS27 •WLOC is a location changer for iPhone built for QA teams, developers, researchers & authorized testers",
+      "downloadURL": "https://st76471.ispot.cc/ipa/WLOC_v1.3.0-%28iOS27%29_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/WLOC_v1.3.0-%28iOS27%29_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Premium Unlocked •Minimum iOS27 •WLOC is a location changer for iPhone built for QA teams, developers, researchers & authorized testers",
+      "iconURL": "https://delvek.net/img/wloc.png",
+      "icon": "https://delvek.net/img/wloc.png",
+      "tintColor": "0,255,0",
+      "size": 2222000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/wloc1.png",
+        "https://delvek.net/img/!/wloc2.png",
+        "https://delvek.net/img/!/wloc3.png",
+        "https://delvek.net/img/!/wloc4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "@ipavault",
@@ -1324,21 +1506,26 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "WQManager",
+      "name": "WQ Manager",
       "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "version": "0.6.0",
+      "developerName": "WQManager",
+      "version": "0.6.1",
       "versionDate": "2026-11-29",
-      "versionDescription": "Release 0.6.0",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
-      "down": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
-      "localizedDescription": "一款面向 iOS 26+ 的开源 App 数据管理、备份与单应用缓存清理工具，无需越狱。可把某个 App 的数据目录打包成可校验的备份并写回原 App，也能只清理所选 App 的缓存与临时目录。所有数据都在本机处理，没有账号、没有统计、没有云端。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQManager/icon.webp",
-      "tintColor": "000000",
-      "size": 1022757,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
+      "versionDescription": "•An open-source iOS app data manager, backup tool & per-app cache cleaner for iOS26+ •No jailbreak required",
+      "downloadURL": "https://st76471.ispot.cc/ipa/WQManager_v0.6.1_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/WQManager_v0.6.1_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•An open-source iOS app data manager, backup tool & per-app cache cleaner for iOS26+ •No jailbreak required",
+      "iconURL": "https://delvek.net/img/wqmanager.png",
+      "icon": "https://delvek.net/img/wqmanager.png",
+      "tintColor": "0,255,0",
+      "size": 1060000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/wqmanager1.png",
+        "https://delvek.net/img/!/wqmanager2.png",
+        "https://delvek.net/img/!/wqmanager3.png",
+        "https://delvek.net/img/!/wqmanager4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Breeze (Hacked)",
@@ -29467,29 +29654,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "3106",
-      "bundleIdentifier": "com.qingtang.3106",
-      "developerName": "3106",
-      "version": "3.2.6",
-      "versionDate": "2026-11-24",
-      "versionDescription": "•A native iOS workspace for app-container files, portable patches, limited cleanup & PosterBoard wallpaper packages •Access AppGroup/AppData & more & no need to be jailbroken",
-      "downloadURL": "https://st76471.ispot.cc/ipa/3106_v3.2.6_%5BDELvEK%5D.ipa",
-      "down": "https://st76471.ispot.cc/ipa/3106_v3.2.6_%5BDELvEK%5D.ipa",
-      "localizedDescription": "•A native iOS workspace for app-container files, portable patches, limited cleanup & PosterBoard wallpaper packages •Access AppGroup/AppData & more & no need to be jailbroken",
-      "iconURL": "https://delvek.net/img/3105.png",
-      "icon": "https://delvek.net/img/3105.png",
-      "tintColor": "0,255,0",
-      "size": 5756000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/3105-1.png",
-        "https://delvek.net/img/!/3105-2.png",
-        "https://delvek.net/img/!/3105-3.png",
-        "https://delvek.net/img/!/3105-4.png",
-        "https://delvek.net/img/!/3105-5.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "Andarium",
@@ -41190,28 +41354,6 @@
         "https://delvek.net/img/!/watchit2.png",
         "https://delvek.net/img/!/watchit3.png",
         "https://delvek.net/img/!/watchit4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "WLOC - Location Changer",
-      "bundleIdentifier": "dev.wloc.controlcenter",
-      "developerName": "WLOC",
-      "version": "1.2.0",
-      "versionDate": "2026-11-02",
-      "versionDescription": "•Premium Unlocked •WLOC is a location changer for iPhone built for QA teams, developers, researchers & authorized testers",
-      "downloadURL": "https://st76471.ispot.cc/ipa/WLOC_v1.2.0_%5BDELvEK%5D.ipa",
-      "down": "https://st76471.ispot.cc/ipa/WLOC_v1.2.0_%5BDELvEK%5D.ipa",
-      "localizedDescription": "•Premium Unlocked •WLOC is a location changer for iPhone built for QA teams, developers, researchers & authorized testers",
-      "iconURL": "https://delvek.net/img/wloc.png",
-      "icon": "https://delvek.net/img/wloc.png",
-      "tintColor": "0,255,0",
-      "size": 1982000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/wloc1.png",
-        "https://delvek.net/img/!/wloc2.png",
-        "https://delvek.net/img/!/wloc3.png",
-        "https://delvek.net/img/!/wloc4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -78125,28 +78267,6 @@
         "https://delvek.net/img/!/tor1.png",
         "https://delvek.net/img/!/tor2.png",
         "https://delvek.net/img/!/tor3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "TrollFools",
-      "bundleIdentifier": "wiki.qaq.TrollFools",
-      "developerName": "TrollFools",
-      "version": "4.3-253",
-      "versionDate": "2026-04-25",
-      "versionDescription": "•TrollFools allows to add tweaks (dylib) into .iPA •Works without jailbreak",
-      "downloadURL": "https://st76471.ispot.cc/ipa/TrollFools_v4.3-253.tipa",
-      "down": "https://st76471.ispot.cc/ipa/TrollFools_v4.3-253.tipa",
-      "localizedDescription": "•TrollFools allows to add tweaks (dylib) into .iPA •Works without jailbreak",
-      "iconURL": "https://delvek.net/img/trollfools3.png",
-      "icon": "https://delvek.net/img/trollfools3.png",
-      "tintColor": "0,255,0",
-      "size": 6216000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/trollfools1.png",
-        "https://delvek.net/img/!/trollfools2.png",
-        "https://delvek.net/img/!/trollfools3.png",
-        "https://delvek.net/img/!/trollfools4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
