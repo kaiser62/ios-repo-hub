@@ -6,8 +6,42 @@
   "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/icon.png",
   "website": "https://kaiser62.github.io/ios-repo-hub/",
   "version": "2.0.0",
-  "updated": "2026-11-30T07:29:30Z",
+  "updated": "2026-11-30T22:14:19Z",
   "apps": [
+    {
+      "name": "rPlayer",
+      "bundleIdentifier": "com.wangyuehuan.vrtef",
+      "developerName": "Community Developer",
+      "version": "8.1.3",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Release 8.1.3",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/rPlayer_8.1.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wangyuehuan.vrtef.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.wangyuehuan.vrtef.png",
+      "tintColor": "#007AFF",
+      "size": 62592678,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Shapeyard",
+      "bundleIdentifier": "app.chudo",
+      "developerName": "Community Developer",
+      "version": "5.35",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Release 5.35",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+      "tintColor": "#007AFF",
+      "size": 100005137,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
     {
       "name": "Account Atlas",
       "bundleIdentifier": "dev.huichen.atlas",
@@ -77,6 +111,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Balance",
+      "bundleIdentifier": "com.elevateapp.kamino.kamino",
+      "developerName": "Community Developer",
+      "version": "1.216.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 1.216.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Balance_1.216.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Balance_1.216.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.kamino.kamino.png",
+      "tintColor": "#007AFF",
+      "size": 132415250,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Ball of Ages",
       "bundleIdentifier": "com.ludens.WeaponBallMasters",
       "developerName": "@kamohacks",
@@ -109,6 +160,23 @@
       "size": 116317904,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Bearable",
+      "bundleIdentifier": "co.codeleap.bearable",
+      "developerName": "Community Developer",
+      "version": "1.0.618",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 1.0.618",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Bearable_1.0.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Bearable_1.0.618_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.codeleap.bearable.png",
+      "tintColor": "#007AFF",
+      "size": 69845108,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Bounty",
@@ -145,6 +213,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Buddy",
+      "bundleIdentifier": "com.iPwners.Plonkan",
+      "developerName": "Community Developer",
+      "version": "13.54",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 13.54",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Buddy_13.54_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Buddy_13.54_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iPwners.Plonkan.png",
+      "tintColor": "#007AFF",
+      "size": 165525352,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
@@ -160,6 +245,23 @@
       "size": 8940737,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "ColorPop",
+      "bundleIdentifier": "com.mwm.procolor",
+      "developerName": "Community Developer",
+      "version": "2.70.01",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 2.70.01",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/ColorPop_2.70.01_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/ColorPop_2.70.01_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.procolor.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.procolor.png",
+      "tintColor": "#007AFF",
+      "size": 204441023,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Detail",
@@ -194,6 +296,74 @@
       "size": 21959206,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Duolingo",
+      "bundleIdentifier": "com.duolingo.DuolingoMobile",
+      "developerName": "Community Developer",
+      "version": "7.150.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 7.150.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Duolingo_7.150.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Duolingo_7.150.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.duolingo.DuolingoMobile.png",
+      "tintColor": "#007AFF",
+      "size": 213376250,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "edjingMix",
+      "bundleIdentifier": "com.edjing.edjingdjturntable",
+      "developerName": "Community Developer",
+      "version": "9.4.9",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 9.4.9",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/edjingMix_9.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/edjingMix_9.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.edjing.edjingdjturntable.png",
+      "tintColor": "#007AFF",
+      "size": 214838793,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Elevate",
+      "bundleIdentifier": "com.elevateapp.elevate",
+      "developerName": "Community Developer",
+      "version": "5.268.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 5.268.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Elevate_5.268.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Elevate_5.268.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.elevateapp.elevate.png",
+      "tintColor": "#007AFF",
+      "size": 478158962,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "FlightTracker",
+      "bundleIdentifier": "com.iaftt.flightplusfree",
+      "developerName": "Community Developer",
+      "version": "8.8.7",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 8.8.7",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/FlightTracker_8.8.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/FlightTracker_8.8.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.iaftt.flightplusfree.png",
+      "tintColor": "#007AFF",
+      "size": 122965265,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Fonts",
@@ -296,6 +466,23 @@
       "size": 107278233,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "HappyScale",
+      "bundleIdentifier": "com.frontpocketsoftware.happyscale",
+      "developerName": "Community Developer",
+      "version": "2026.9.2",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 2026.9.2",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/HappyScale_2026.9.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/HappyScale_2026.9.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.frontpocketsoftware.happyscale.png",
+      "tintColor": "#007AFF",
+      "size": 43180851,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "HermesEnabler",
@@ -451,6 +638,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "LUTStudio",
+      "bundleIdentifier": "com.solveit.lut-studio",
+      "developerName": "Community Developer",
+      "version": "4.1.5",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 4.1.5",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/LUTStudio_4.1.5_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/LUTStudio_4.1.5_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.solveit.lut-studio.png",
+      "tintColor": "#007AFF",
+      "size": 155062700,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "MADFUT",
       "bundleIdentifier": "com.trivela.madfut",
       "developerName": "@kamohacks",
@@ -468,6 +672,57 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Mimo",
+      "bundleIdentifier": "com.getmimo.mimo",
+      "developerName": "Community Developer",
+      "version": "12.38.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 12.38.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Mimo_12.38.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Mimo_12.38.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmimo.mimo.png",
+      "tintColor": "#007AFF",
+      "size": 162141724,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Mojo",
+      "bundleIdentifier": "archery.storify",
+      "developerName": "Community Developer",
+      "version": "1.285.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 1.285.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Mojo_1.285.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Mojo_1.285.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/archery.storify.png",
+      "tintColor": "#007AFF",
+      "size": 181651929,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Moment",
+      "bundleIdentifier": "com.momentinc.procamera",
+      "developerName": "Community Developer",
+      "version": "1.4.2",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 1.4.2",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Moment_1.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Moment_1.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
+      "tintColor": "#007AFF",
+      "size": 46382355,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Moovit",
       "bundleIdentifier": "com.tranzmate.tranzmate1",
       "developerName": "@blatants",
@@ -483,6 +738,23 @@
       "size": 152113359,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Most",
+      "bundleIdentifier": "com.most.stories",
+      "developerName": "Community Developer",
+      "version": "3.6.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 3.6.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Most_3.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Most_3.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.most.stories.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.most.stories.png",
+      "tintColor": "#007AFF",
+      "size": 239994886,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "MoviePilot",
@@ -553,6 +825,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "NutriCoach",
+      "bundleIdentifier": "nutrition.coach",
+      "developerName": "Community Developer",
+      "version": "2.9.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 2.9.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/NutriCoach_2.9.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/NutriCoach_2.9.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+      "tintColor": "#007AFF",
+      "size": 87363700,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "OfflineMusic",
       "bundleIdentifier": "com.offlinemusic",
       "developerName": "AppTesters IPA Repo",
@@ -570,6 +859,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "PeakVisor",
+      "bundleIdentifier": "ru.routes.peakvisor",
+      "developerName": "Community Developer",
+      "version": "5.127",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 5.127",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/PeakVisor_5.127_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/PeakVisor_5.127_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+      "tintColor": "#007AFF",
+      "size": 166107631,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
       "developerName": "Reukix",
@@ -585,6 +891,23 @@
       "size": 4749498,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "ScannerPro",
+      "bundleIdentifier": "com.readdle.Scanner",
+      "developerName": "Community Developer",
+      "version": "9.0.7",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 9.0.7",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/ScannerPro_9.0.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/ScannerPro_9.0.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.Scanner.png",
+      "tintColor": "#007AFF",
+      "size": 163493192,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "SideInstaller",
@@ -621,6 +944,40 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "SimplyDraw",
+      "bundleIdentifier": "com.joytunes.Draw",
+      "developerName": "Community Developer",
+      "version": "1.26.0",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 1.26.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/SimplyDraw_1.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/SimplyDraw_1.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Draw.png",
+      "tintColor": "#007AFF",
+      "size": 59537051,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "SimplyPiano",
+      "bundleIdentifier": "com.joytunes.asla",
+      "developerName": "Community Developer",
+      "version": "9.11.9",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 9.11.9",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/SimplyPiano_9.11.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/SimplyPiano_9.11.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.asla.png",
+      "tintColor": "#007AFF",
+      "size": 157127051,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "SimplySing",
       "bundleIdentifier": "com.joytunes.Sing",
       "developerName": "@blatants",
@@ -636,6 +993,23 @@
       "size": 120446123,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "SnoreLab",
+      "bundleIdentifier": "com.revivasoftworks.Snore-Lab",
+      "developerName": "Community Developer",
+      "version": "6.6.1",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 6.6.1",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/SnoreLab_6.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/SnoreLab_6.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.revivasoftworks.Snore-Lab.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.revivasoftworks.Snore-Lab.png",
+      "tintColor": "#007AFF",
+      "size": 180113964,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Soul Stealer",
@@ -672,6 +1046,74 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Stndrd",
+      "bundleIdentifier": "uni.cbum",
+      "developerName": "Community Developer",
+      "version": "4.1.67",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 4.1.67",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Stndrd_4.1.67_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Stndrd_4.1.67_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/uni.cbum.png",
+      "tintColor": "#007AFF",
+      "size": 100244012,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "StressWatch",
+      "bundleIdentifier": "com.ideation.Stress",
+      "developerName": "Community Developer",
+      "version": "3.4.9",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 3.4.9",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/StressWatch_3.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/StressWatch_3.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+      "tintColor": "#007AFF",
+      "size": 369716067,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "swipewipe",
+      "bundleIdentifier": "com.aoklab.fewerphotos",
+      "developerName": "Community Developer",
+      "version": "3.5.6",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 3.5.6",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/swipewipe_3.5.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/swipewipe_3.5.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aoklab.fewerphotos.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aoklab.fewerphotos.png",
+      "tintColor": "#007AFF",
+      "size": 115809516,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "ThePiano",
+      "bundleIdentifier": "com.impalastudios.pianofree",
+      "developerName": "Community Developer",
+      "version": "2.26.9",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 2.26.9",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/ThePiano_2.26.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/ThePiano_2.26.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.impalastudios.pianofree.png",
+      "tintColor": "#007AFF",
+      "size": 111864230,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Tiny Hunter",
       "bundleIdentifier": "com.qiiwi.tinyhunter",
       "developerName": "@kamohacks",
@@ -687,6 +1129,23 @@
       "size": 328826871,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Tripsy",
+      "bundleIdentifier": "app.tripsy.ios",
+      "developerName": "Community Developer",
+      "version": "3.10.11",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Release 3.10.11",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Tripsy_3.10.11_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/Tripsy_3.10.11_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.tripsy.ios.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.tripsy.ios.png",
+      "tintColor": "#007AFF",
+      "size": 92825830,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Unblink",
@@ -2832,31 +3291,6 @@
         "https://apps.nabzclan.vip/screenshots/17958475089306053.webp",
         "https://apps.nabzclan.vip/screenshots/17958475087017182.webp",
         "https://apps.nabzclan.vip/screenshots/17958475081999397.webp"
-      ],
-      "source": "https://apps.nabzclan.vip/repos/altstore.php"
-    },
-    {
-      "name": "Balance (Hacked)",
-      "bundleIdentifier": "com.elevateapp.kamino.kamino",
-      "developerName": "NabzClan",
-      "version": "1.215.0",
-      "versionDate": "2026-11-28T01:31:37-05:00",
-      "versionDescription": "Subscription unlocked.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/211/app_216_nabzclan_sidelix.ipa",
-      "down": "https://appstore.sidelix.vip/repos/download/211/app_216_nabzclan_sidelix.ipa",
-      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout Balance\n\nImprove your stress, sleep, and more with Balance’s personalized guided meditation program.\n\nYOUR PERSONAL MEDITATION COACH\n\nBalance is your personal meditation coach. Each day, you’ll answer questions about your meditation experience, goals, and preferences. Using an audio library of thousands of files, Balance assembles a daily guided meditation that’s perfect for you. The more you share over time, the more personalized and effective your meditations become.\n\nLEARN MEDITATION FUNDAMENTALS\n\nBalance’s daily meditations are organized in 10-day Plans that teach fundamental meditation skills geared toward your goals and needs. You’ll discover how to bring awareness to your day, increase your focus among distractions, and find deep relaxation in moments of stress.\n\nCLEAR YOUR MIND ANYTIME, ANYWHERE\n\nSingles are bite-sized guided meditations you can use anytime—even on the go. Wake up gently with a morning meditation, stretch, and then make your commute less chaotic with a meditation customized to your journey. Clear your mind with animated breathing exercises, and lower your stress, find energy, and increase your focus with quick Relax, Energize, and Concentrate meditations—and many more.\n\nSLEEP WELL WITH BED-TIME RELAXATION EXERCISES\n\nYou'll rest easy with our Sleep meditations, Sleep Sounds, and Wind Down activity—a first-of-its-kind interactive that uses bilateral stimulation and controlled breathing to help you relax before bed and find more restful sleep. You'll also experience cutting-edge Immersive Meditations, which blend vibrations, sound effects, and coach guidance to create a brand-new type of meditation experience.\n\nTAKE YOUR MEDITATION PRACTICE TO THE NEXT LEVEL\n\nGet started with our Foundations Plan, where you’ll train your focus and reduce anxiety. Or, if you already meditate often, start with our Advanced Plan, which helps you take your meditation practice to the next level.\n\nWHAT’S INCLUDED\n\n- Personalized guided meditations tailored to your mood and goals\n\n- 10-day Plans to help you develop your meditation skills\n\n- Bite-sized Single guided meditations you can use to get more out of any moment\n\n- First-of-their-kind Immersive Meditations to help you relax through a blend of vibration, sound effects, and guidance\n\n- Research-backed activities to help you relax and prepare for restful sleep\n\n- Mindful Minutes integration with Apple’s Health app\n\n- 10 concrete meditation techniques to build your practice: Breath Focus, Body Scan, and more\n\nIn meditation, “one-size-fits-all” fits no one. We all have our own ways of finding relaxation, focus, and rest. With thousands of paths and options, Balance helps you reach your goals—your way—through guided meditation that adapts to you.\n\nSUBSCRIPTION DETAILS\n\nStart your free trial to experience the benefits of Balance. After the trial, Balance offers two auto-renewing subscriptions at $11.99/month and $69.99/year. These prices are for United States customers, pricing in other countries may vary.\n\nYour subscription will automatically renew at the end of each subscription term unless auto-renewal is turned off at least 24 hours before the end of the term. Subscription renewals cost the same as the original s...",
-      "iconURL": "https://apps.nabzclan.vip/images/1795847497_8086.webp",
-      "icon": "https://apps.nabzclan.vip/images/1795847497_8086.webp",
-      "tintColor": "#2ecc71",
-      "size": 127076201,
-      "screenshotURLs": [
-        "https://apps.nabzclan.vip/screenshots/17958474979123494.webp",
-        "https://apps.nabzclan.vip/screenshots/17958474975514708.webp",
-        "https://apps.nabzclan.vip/screenshots/17958474978029171.webp",
-        "https://apps.nabzclan.vip/screenshots/17958474974975935.webp",
-        "https://apps.nabzclan.vip/screenshots/17958474976729429.webp",
-        "https://apps.nabzclan.vip/screenshots/17958474975075620.webp",
-        "https://apps.nabzclan.vip/screenshots/17958474978693405.webp"
       ],
       "source": "https://apps.nabzclan.vip/repos/altstore.php"
     },
@@ -16715,23 +17149,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Nutri Coach",
-      "bundleIdentifier": "nutrition.coach",
-      "developerName": "@blatants",
-      "version": "2.8.2",
-      "versionDate": "2026-11-28",
-      "versionDescription": "Release 2.8.2",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13783-Nutrition_Coach_AI_Food_Diary_v2_8_2_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13783-Nutrition_Coach_AI_Food_Diary_v2_8_2_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Nutrition Coach: AI Food Diary\n\n• Bundle ID: nutrition.coach\n• Updated to: 2.8.2\n• Minimum iOS: 17.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13783.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13783.png",
-      "tintColor": "000000",
-      "size": 77981932,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "O&J",
       "bundleIdentifier": "ru.chery.od.myOmoda",
       "developerName": "Mango",
@@ -17238,23 +17655,6 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/11/a6/6411a618-98b9-2914-a5d4-7646104de510/AppIconMindblownBlue-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png",
       "tintColor": "000000",
       "size": 194692510,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "PeakVisor",
-      "bundleIdentifier": "ru.routes.peakvisor",
-      "developerName": "@blatants",
-      "version": "5.126",
-      "versionDate": "2026-11-28",
-      "versionDescription": "Release 5.126",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13780-Hiking_and_Skiing_PeakVisor_v5_126_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13780-Hiking_and_Skiing_PeakVisor_v5_126_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Hiking and Skiing - PeakVisor\n\n• Bundle ID: ru.routes.peakvisor\n• Updated to: 5.126\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13780.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13780.png",
-      "tintColor": "000000",
-      "size": 165705459,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -26238,28 +26638,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Color Pop - Ai Coloring Book",
-      "bundleIdentifier": "com.mwm.procolor",
-      "developerName": "ColorPop",
-      "version": "2.70.00",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •Color Pop is more than just an adult coloring book, it understands your words & photos, transforming them into beautiful, one-of-a-kind line art",
-      "downloadURL": "https://st76471.ispot.cc/ipa/ColorPop-AiColoringBook_v2.70.00%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/ColorPop-AiColoringBook_v2.70.00%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Color Pop is more than just an adult coloring book, it understands your words & photos, transforming them into beautiful, one-of-a-kind line art",
-      "iconURL": "https://delvek.net/img/colorpop.png",
-      "icon": "https://delvek.net/img/colorpop.png",
-      "tintColor": "0,255,0",
-      "size": 203440000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/colorpop1.png",
-        "https://delvek.net/img/!/colorpop2.png",
-        "https://delvek.net/img/!/colorpop3.png",
-        "https://delvek.net/img/!/colorpop4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "DarkRoom - Photo & Video Editor",
       "bundleIdentifier": "co.bergen.Darkroom",
       "developerName": "DarkRoom",
@@ -26320,27 +26698,6 @@
         "https://delvek.net/img/!/doh1synthesizer2.png",
         "https://delvek.net/img/!/doh1synthesizer3.png",
         "https://delvek.net/img/!/doh1synthesizer4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Duolingo",
-      "bundleIdentifier": "com.duolingo.DuolingoMobile",
-      "developerName": "Duolingo",
-      "version": "7.149.2",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •Minimum iOS17 •Learn a new language with Duolingo •Free app for learning 40+ languages •Practice speaking, reading, listening & writing to build your vocabulary & grammar skills",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Duolingo_v7.149.2%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Duolingo_v7.149.2%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Minimum iOS17 •Learn a new language with Duolingo •Free app for learning 40+ languages •Practice speaking, reading, listening & writing to build your vocabulary & grammar skills",
-      "iconURL": "https://delvek.net/img/duolingo.png",
-      "icon": "https://delvek.net/img/duolingo.png",
-      "tintColor": "0,255,0",
-      "size": 213223000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/duolingo1.png",
-        "https://delvek.net/img/!/duolingo2.png",
-        "https://delvek.net/img/!/duolingo3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -26577,27 +26934,6 @@
       "size": 124916151,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Flight Tracker +",
-      "bundleIdentifier": "com.iaftt.flightplusfree",
-      "developerName": "FlightTracker+",
-      "version": "8.8.6",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •FlightTracker+ brings everything into one place, a real-time flight tracker, airline flight status tracker & interactive flight radar 24/7 tool that helps you plan better, react faster & travel smarter",
-      "downloadURL": "https://st76471.ispot.cc/ipa/FlightTracker%2B_v8.8.6%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/FlightTracker%2B_v8.8.6%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •FlightTracker+ brings everything into one place, a real-time flight tracker, airline flight status tracker & interactive flight radar 24/7 tool that helps you plan better, react faster & travel smarter",
-      "iconURL": "https://delvek.net/img/flighttracker+.png",
-      "icon": "https://delvek.net/img/flighttracker+.png",
-      "tintColor": "0,255,0",
-      "size": 120092000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/flighttracker+1.png",
-        "https://delvek.net/img/!/flighttracker+2.png",
-        "https://delvek.net/img/!/flighttracker+3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Framed",
@@ -27049,49 +27385,6 @@
         "https://delvek.net/img/!/mememaker2.png",
         "https://delvek.net/img/!/mememaker3.png",
         "https://delvek.net/img/!/mememaker4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Mimo - Learn Coding/Programming",
-      "bundleIdentifier": "com.getmimo.mimo",
-      "developerName": "Mimo-LearnCoding/Programming",
-      "version": "12.37.0",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •Coding app that takes you from zero to building projects with Ai •Gain the knowledge & tools to create production-ready software & pursue a job as a developer •Start building strong portfolio projects today",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Mimo-LearnCodingProgramming_v12.37.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Mimo-LearnCodingProgramming_v12.37.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Coding app that takes you from zero to building projects with Ai •Gain the knowledge & tools to create production-ready software & pursue a job as a developer •Start building strong portfolio projects today",
-      "iconURL": "https://delvek.net/img/mimo.png",
-      "icon": "https://delvek.net/img/mimo.png",
-      "tintColor": "0,255,0",
-      "size": 161448000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/mimo1.png",
-        "https://delvek.net/img/!/mimo2.png",
-        "https://delvek.net/img/!/mimo3.png",
-        "https://delvek.net/img/!/mimo4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Mojo Video & Reels",
-      "bundleIdentifier": "archery.storify",
-      "developerName": "Mojo",
-      "version": "1.284.0",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •Video editing app •Designed to help you make video content for Instagram, TikTok & more",
-      "downloadURL": "https://st76471.ispot.cc/ipa/MojoAiVideo%26ReelsEditor_v1.284.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/MojoAiVideo%26ReelsEditor_v1.284.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Video editing app •Designed to help you make video content for Instagram, TikTok & more",
-      "iconURL": "https://delvek.net/img/mojo.png",
-      "icon": "https://delvek.net/img/mojo.png",
-      "tintColor": "0,255,0",
-      "size": 181301000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/mojo1.png",
-        "https://delvek.net/img/!/mojo2.png",
-        "https://delvek.net/img/!/mojo3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -27667,23 +27960,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Shapeyard",
-      "bundleIdentifier": "app.chudo",
-      "developerName": "@blatants",
-      "version": "5.34.4",
-      "versionDate": "2026-11-27",
-      "versionDescription": "Release 5.34.4",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13763-3D_Modeling_Blender_Shapeyard_v5_34_4_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13763-3D_Modeling_Blender_Shapeyard_v5_34_4_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | 3D Modeling: Blender Shapeyard\n\n• Bundle ID: app.chudo\n• Updated to: 5.34.4\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13763.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13763.png",
-      "tintColor": "000000",
-      "size": 86590596,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "ShutEye",
       "bundleIdentifier": "health.sleep.sounds.tracker.alarm.calm",
       "developerName": "@blatants",
@@ -27898,23 +28174,6 @@
         "https://delvek.net/img/!/termxssh4.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "The Piano",
-      "bundleIdentifier": "com.impalastudios.pianofree",
-      "developerName": "@blatants",
-      "version": "2.26.8",
-      "versionDate": "2026-11-27",
-      "versionDescription": "Release 2.26.8",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13771-Piano%20%D9%9E%20v2.26.8%20Subscription%20Unlocked%20blatant%20Patched.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13771-Piano%20%D9%9E%20v2.26.8%20Subscription%20Unlocked%20blatant%20Patched.ipa",
-      "localizedDescription": "@blatants | Piano ٞ\n\n• Bundle ID: com.impalastudios.pianofree\n• Updated to: 2.26.8\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nIgnore purchase popup's and restart the app if subscription isn't active.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13771.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13771.png",
-      "tintColor": "000000",
-      "size": 109310351,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "ToonVid - Ai Cartoon Video Maker",
@@ -28946,23 +29205,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "SimplyPiano",
-      "bundleIdentifier": "com.joytunes.asla",
-      "developerName": "@blatants",
-      "version": "9.11.8",
-      "versionDate": "2026-11-26",
-      "versionDescription": "Release 9.11.8",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13745-Simply_Piano_Learn_Piano_Fast_v9_11_8_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13745-Simply_Piano_Learn_Piano_Fast_v9_11_8_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Simply Piano: Learn Piano Fast\n\n• Bundle ID: com.joytunes.asla\n• Updated to: 9.11.8\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin with your account and restart the app once to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13745.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13745.png",
-      "tintColor": "000000",
-      "size": 155167552,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Snipd",
       "bundleIdentifier": "ai.topicfinder.podcastdiscovery",
       "developerName": "@Sa1y0miii",
@@ -29825,23 +30067,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Scanner Pro",
-      "bundleIdentifier": "com.readdle.Scanner",
-      "developerName": "@blatants",
-      "version": "9.0.6",
-      "versionDate": "2026-11-25",
-      "versionDescription": "Release 9.0.6",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13713-Scanner_Pro_Scan_to_PDF_v9_0_6_Subscription_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13713-Scanner_Pro_Scan_to_PDF_v9_0_6_Subscription_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | Scanner Pro - Scan to PDF\n\n• Bundle ID: com.readdle.Scanner\n• Updated to: 9.0.6\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nNo \"update available\" popup\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13713.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13713.png",
-      "tintColor": "000000",
-      "size": 163509514,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Shareshot",
       "bundleIdentifier": "co.montanafloss.Shareshot",
       "developerName": "@Sa1y0miii",
@@ -30040,23 +30265,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Bearable",
-      "bundleIdentifier": "co.codeleap.bearable",
-      "developerName": "@blatants",
-      "version": "1.0.617",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 1.0.617",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13690-Bearable_Symptom_Tracker_v1_0_617_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13690-Bearable_Symptom_Tracker_v1_0_617_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Bearable - Symptom Tracker\n\n• Bundle ID: co.codeleap.bearable\n• Updated to: 1.0.617\n• Minimum iOS: 15.1\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nPremium Unlocked\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13690.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13690.png",
-      "tintColor": "000000",
-      "size": 69731749,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Block Blast!",
       "bundleIdentifier": "com.blockpuzzle.us.ios",
       "developerName": "@kamohacks",
@@ -30189,23 +30397,6 @@
         "https://delvek.net/img/!/egern4.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Elevate",
-      "bundleIdentifier": "com.elevateapp.elevate",
-      "developerName": "@blatants",
-      "version": "5.267.0",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 5.267.0",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13695-Elevate_Brain_Training_Games_v5_267_0_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13695-Elevate_Brain_Training_Games_v5_267_0_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Elevate - Brain Training Games\n\n• Bundle ID: com.elevateapp.elevate\n• Updated to: 5.267.0\n• Minimum iOS: 17.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13695.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13695.png",
-      "tintColor": "000000",
-      "size": 474598621,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "FluentPal",
@@ -30556,23 +30747,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Simply Draw",
-      "bundleIdentifier": "com.joytunes.Draw",
-      "developerName": "@blatants",
-      "version": "1.25.0",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 1.25.0",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13698-Simply_Draw_Learn_to_Draw_v1_25_0_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13698-Simply_Draw_Learn_to_Draw_v1_25_0_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Simply Draw: Learn to Draw\n\n• Bundle ID: com.joytunes.Draw\n• Updated to: 1.25.0\n• Minimum iOS: 15.2\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin with your account and restart the app once to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13698.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13698.png",
-      "tintColor": "000000",
-      "size": 59340162,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "SimplyGuitar",
       "bundleIdentifier": "com.joytunes.SimplyGuitar",
       "developerName": "@blatants",
@@ -30641,23 +30815,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "SnoreLab",
-      "bundleIdentifier": "com.revivasoftworks.Snore-Lab",
-      "developerName": "@blatants",
-      "version": "6.6",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 6.6",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13688-SnoreLab_Record_Your_Snoring_v6_6_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13688-SnoreLab_Record_Your_Snoring_v6_6_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | SnoreLab : Record Your Snoring\n\n• Bundle ID: com.revivasoftworks.Snore-Lab\n• Updated to: 6.6\n• Minimum iOS: 17.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nClick restore or restart the app if not unlocked.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13688.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13688.png",
-      "tintColor": "000000",
-      "size": 178086319,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Splash",
       "bundleIdentifier": "app.cranberry.splash",
       "developerName": "@Sa1y0miii",
@@ -30671,23 +30828,6 @@
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/16549.png",
       "tintColor": "000000",
       "size": 301203790,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Stndrd",
-      "bundleIdentifier": "uni.cbum",
-      "developerName": "@blatants",
-      "version": "4.1.66",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 4.1.66",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13687-STNDRD_Workout_&_Fitness_Plans_v4_1_66_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13687-STNDRD_Workout_&_Fitness_Plans_v4_1_66_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | STNDRD Workout & Fitness Plans\n\n• Bundle ID: uni.cbum\n• Updated to: 4.1.66\n• Minimum iOS: 15.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13687.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13687.png",
-      "tintColor": "000000",
-      "size": 100030347,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -30766,23 +30906,6 @@
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17009.png",
       "tintColor": "000000",
       "size": 158451447,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Tripsy",
-      "bundleIdentifier": "app.tripsy.ios",
-      "developerName": "@blatants",
-      "version": "3.10.10",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 3.10.10",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13691-Tripsy_Travel_Planner_v3_10_10_Lifetime_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13691-Tripsy_Travel_Planner_v3_10_10_Lifetime_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | Tripsy: Travel Planner\n\n• Bundle ID: app.tripsy.ios\n• Updated to: 3.10.10\n• Minimum iOS: 18\n• Patched\n• Modifier: Lifetime Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13691.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13691.png",
-      "tintColor": "000000",
-      "size": 93066492,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -35335,23 +35458,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "edjing Mix",
-      "bundleIdentifier": "com.edjing.edjingdjturntable",
-      "developerName": "@blatants",
-      "version": "9.4.8",
-      "versionDate": "2026-11-20",
-      "versionDescription": "Release 9.4.8",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13622-Edjing_Mix_DJ_Music_Mixer_App_v9_4_8_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13622-Edjing_Mix_DJ_Music_Mixer_App_v9_4_8_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "Tweaks: DJMixer\n\n@blatants | Edjing Mix: DJ Music Mixer App\n\n• Bundle ID: com.edjing.edjingdjturntable\n• Updated to: 9.4.8\n• Minimum iOS: 18.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13622.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13622.png",
-      "tintColor": "000000",
-      "size": 214056317,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "fatsecret",
       "bundleIdentifier": "com.fatsecret.caloriecounter",
       "developerName": "@ipa_dark",
@@ -35603,23 +35709,6 @@
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/16330.png",
       "tintColor": "000000",
       "size": 173986433,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "StressWatch",
-      "bundleIdentifier": "com.ideation.Stress",
-      "developerName": "@blatants",
-      "version": "3.4.8",
-      "versionDate": "2026-11-20",
-      "versionDescription": "Release 3.4.8",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13628-StressWatch_AI_Stress_Monitor_v3_4_8_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13628-StressWatch_AI_Stress_Monitor_v3_4_8_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | StressWatch: AI Stress Monitor\n\n• Bundle ID: com.ideation.Stress\n• Updated to: 3.4.8\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nIgnore purchase page.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13628.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13628.png",
-      "tintColor": "000000",
-      "size": 359586856,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -36192,23 +36281,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Buddy",
-      "bundleIdentifier": "com.iPwners.Plonkan",
-      "developerName": "@blatants",
-      "version": "13.53",
-      "versionDate": "2026-11-18",
-      "versionDescription": "Release 13.53",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13569-Buddy_Budget_Planner_App_v13_53_Premium_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13569-Buddy_Budget_Planner_App_v13_53_Premium_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | Buddy: Budget Planner App\n\n• Bundle ID: com.iPwners.Plonkan\n• Updated to: 13.53\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Premium Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13569.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13569.png",
-      "tintColor": "000000",
-      "size": 110910144,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "CarX Street",
       "bundleIdentifier": "com.carxtech.sr",
       "developerName": "@kamohacks",
@@ -36525,28 +36597,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "LUT Studio - Color Grading App",
-      "bundleIdentifier": "com.solveit.lut-studio",
-      "developerName": "LUTStudioPro",
-      "version": "4.1.4",
-      "versionDate": "2026-11-17",
-      "versionDescription": "•Premium Unlocked •Create cinematic videos in seconds with powerful LUT color grading",
-      "downloadURL": "https://st76471.ispot.cc/ipa/LUTStudioPro_v4.1.4%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/LUTStudioPro_v4.1.4%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Create cinematic videos in seconds with powerful LUT color grading",
-      "iconURL": "https://delvek.net/img/lutstudio.png",
-      "icon": "https://delvek.net/img/lutstudio.png",
-      "tintColor": "0,255,0",
-      "size": 152306000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/lutstudio1.png",
-        "https://delvek.net/img/!/lutstudio2.png",
-        "https://delvek.net/img/!/lutstudio3.png",
-        "https://delvek.net/img/!/lutstudio4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Modus",
       "bundleIdentifier": "com.ashutoshbilla.procam",
       "developerName": "@Sa1y0miii",
@@ -36601,23 +36651,6 @@
         "https://delvek.net/img/!/paste4.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "rPlayer",
-      "bundleIdentifier": "com.wangyuehuan.vrtef",
-      "developerName": "@blatants",
-      "version": "8.1.2",
-      "versionDate": "2026-11-17",
-      "versionDescription": "Release 8.1.2",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13551-rPlayer_VR_&_3D_Video_Player_v8_1_2_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13551-rPlayer_VR_&_3D_Video_Player_v8_1_2_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | rPlayer: VR & 3D Video Player\n\n• Bundle ID: com.wangyuehuan.vrtef\n• Updated to: 8.1.2\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13551.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13551.png",
-      "tintColor": "000000",
-      "size": 62558171,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "Verba - Ai Captions",
@@ -37545,23 +37578,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "swipewipe",
-      "bundleIdentifier": "com.aoklab.fewerphotos",
-      "developerName": "@blatants",
-      "version": "3.5.5",
-      "versionDate": "2026-11-16",
-      "versionDescription": "Release 3.5.5",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13542-Swipewipe%20%20Photo%20Cleaner%20v3.5.5%20Pro%20Unlocked%20blatant%20Patched.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13542-Swipewipe%20%20Photo%20Cleaner%20v3.5.5%20Pro%20Unlocked%20blatant%20Patched.ipa",
-      "localizedDescription": "@blatants | Swipewipe: Photo Cleaner\n\n• Bundle ID: com.aoklab.fewerphotos\n• Updated to: 3.5.5\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Pro Unlocked\n• Tweaked by @blatants\n\n• Note:\nIgnore purchase popup's and restart the app to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13542.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13542.png",
-      "tintColor": "000000",
-      "size": 150414937,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "TachiManga - BD",
       "bundleIdentifier": "com.mangacrush.ios",
       "developerName": "TachiManga",
@@ -37850,23 +37866,6 @@
       "icon": "https://fastsign.dev/tg-icon/sa1y0miii/16174.png",
       "tintColor": "000000",
       "size": 82693629,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Happy Scale",
-      "bundleIdentifier": "com.frontpocketsoftware.happyscale",
-      "developerName": "@blatants",
-      "version": "2026.9.1",
-      "versionDate": "2026-11-15",
-      "versionDescription": "Release 2026.9.1",
-      "downloadURL": "https://fastsign.dev/d/pywh1ta6/blatants/13507-Happy%20Scale%20v2026.9.1%20Subscription%20Unlocked%20blatant%20Patched.ipa",
-      "down": "https://fastsign.dev/d/pywh1ta6/blatants/13507-Happy%20Scale%20v2026.9.1%20Subscription%20Unlocked%20blatant%20Patched.ipa",
-      "localizedDescription": "@blatants | Happy Scale\n\n• Bundle ID: com.frontpocketsoftware.happyscale\n• Updated to: 2026.9.1\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13507.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13507.png",
-      "tintColor": "000000",
-      "size": 43013998,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -39161,23 +39160,6 @@
         "https://delvek.net/img/!/mbcshahid4.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Most",
-      "bundleIdentifier": "com.most.stories",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.5.9",
-      "versionDate": "2026-11-13",
-      "versionDescription": "Release 3.5.9",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-11-2026/Most_3.5.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-11-2026/Most_3.5.9_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Subscription mở khoá  - IPA đã được kiểm tra và tổng hợp bởi TTJB Team\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.most.stories.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.most.stories.png",
-      "tintColor": "000000",
-      "size": 235263620,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "Pause Cam",
@@ -41336,23 +41318,6 @@
       "icon": "https://ipa.thuthuatjb.com/view/img/MiniMetro.png",
       "tintColor": "000000",
       "size": 95540179,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Moment",
-      "bundleIdentifier": "com.momentinc.procamera",
-      "developerName": "TTJB IPA Repo",
-      "version": "1.1.2",
-      "versionDate": "2026-11-03",
-      "versionDescription": "Release 1.1.2",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Moment_1.1.2_Pro_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-03-2026/Moment_1.1.2_Pro_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.momentinc.procamera.png",
-      "tintColor": "000000",
-      "size": 15254034,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -119738,9 +119703,9 @@
   "news": [
     {
       "title": "Repo Auto-Updated",
-      "identifier": "update-1796023770",
+      "identifier": "update-1796076859",
       "caption": "Updated with 6522 unique sideloadable apps",
-      "date": "2026-11-30T07:29:30Z",
+      "date": "2026-11-30T22:14:19Z",
       "tintColor": "#007AFF"
     }
   ]
