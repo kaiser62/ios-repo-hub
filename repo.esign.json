@@ -1,8 +1,93 @@
 {
   "name": "iOS Community Mega Repo (ESign)",
   "identifier": "com.kaiser62.ios-community-repo.esign",
-  "updated": "2026-12-04T09:34:08Z",
+  "updated": "2026-12-04T20:35:00Z",
   "apps": [
+    {
+      "name": "CarMechanicShopSimulator3D",
+      "bundleIdentifier": "com.dmg.carmechanicshopsimulator",
+      "developerName": "Community Developer",
+      "version": "1.5.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Release 1.5.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/CarMechanicShopSimulator3D_1.5.0_UnlimitedCurrency_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with UnlimitedCurrency",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dmg.carmechanicshopsimulator.png",
+      "tintColor": "#007AFF",
+      "size": 160418114,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "GrowMe",
+      "bundleIdentifier": "com.book.summaries.reading",
+      "developerName": "Community Developer",
+      "version": "1.5.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Release 1.5.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/GrowMe_1.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.book.summaries.reading.png",
+      "tintColor": "#007AFF",
+      "size": 167706012,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Locket",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "Community Developer",
+      "version": "2.76.0",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Release 2.76.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Locket_2.76.0_Gold_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Gold",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "tintColor": "#007AFF",
+      "size": 100988684,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "PeakVisor",
+      "bundleIdentifier": "ru.routes.peakvisor",
+      "developerName": "Community Developer",
+      "version": "5.128",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Release 5.128",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/PeakVisor_5.128_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/PeakVisor_5.128_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/ru.routes.peakvisor.png",
+      "tintColor": "#007AFF",
+      "size": 167835983,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Slopes",
+      "bundleIdentifier": "com.consumedbycode.slopes",
+      "developerName": "Community Developer",
+      "version": "2026.21",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Release 2026.21",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-12-2026/Slopes_2026.21_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.consumedbycode.slopes.png",
+      "tintColor": "#007AFF",
+      "size": 106482679,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
     {
       "name": "AniCh",
       "bundleIdentifier": "app.anich",
@@ -242,6 +327,72 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Coloring Book - Color Party",
+      "bundleIdentifier": "com.impalastudios.drawingcoloringbook",
+      "developerName": "ColoringBook",
+      "version": "1.5.9",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Relax & color beautiful pictures, one stroke at a time •Coloring Book is a calm coloring book for adults & kids",
+      "downloadURL": "https://st76471.ispot.cc/ipa/ColoringBook-ColorParty_v1.5.9%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/ColoringBook-ColorParty_v1.5.9%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Relax & color beautiful pictures, one stroke at a time •Coloring Book is a calm coloring book for adults & kids",
+      "iconURL": "https://delvek.net/img/coloringbook.png",
+      "icon": "https://delvek.net/img/coloringbook.png",
+      "tintColor": "0,255,0",
+      "size": 178875000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/coloringbook1.png",
+        "https://delvek.net/img/!/coloringbook2.png",
+        "https://delvek.net/img/!/coloringbook3.png",
+        "https://delvek.net/img/!/coloringbook4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Coloring Book for Me",
+      "bundleIdentifier": "com.apalonapps.clrbook",
+      "developerName": "ColoringBookforMe",
+      "version": "4.50.29",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Plunge into a fairy world of coloring with the Coloring Book for Me app, a perfect tool to relax & release your inner artist",
+      "downloadURL": "https://st76471.ispot.cc/ipa/ColoringBookForMe_v4.50.29%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/ColoringBookForMe_v4.50.29%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Plunge into a fairy world of coloring with the Coloring Book for Me app, a perfect tool to relax & release your inner artist",
+      "iconURL": "https://delvek.net/img/coloringbookforme.png",
+      "icon": "https://delvek.net/img/coloringbookforme.png",
+      "tintColor": "0,255,0",
+      "size": 120968000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/coloringbookforme1.png",
+        "https://delvek.net/img/!/coloringbookforme2.png",
+        "https://delvek.net/img/!/coloringbookforme3.png",
+        "https://delvek.net/img/!/coloringbookforme4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Coloring Watch",
+      "bundleIdentifier": "Sydvesti.Coloring-Watch",
+      "developerName": "ColoringWatch",
+      "version": "6.1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Coloring is a great way to calm down & relieve stress •Experience the relaxing effects of coloring directly on your Apple Watch/iPhone/iPad",
+      "downloadURL": "https://st76471.ispot.cc/ipa/ColoringWatch_v6.1_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/ColoringWatch_v6.1_%5BDELvEK%5D.ipa",
+      "localizedDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Coloring is a great way to calm down & relieve stress •Experience the relaxing effects of coloring directly on your Apple Watch/iPhone/iPad",
+      "iconURL": "https://delvek.net/img/coloringwatch.png",
+      "icon": "https://delvek.net/img/coloringwatch.png",
+      "tintColor": "0,255,0",
+      "size": 61666000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/coloringwatch1.png",
+        "https://delvek.net/img/!/coloringwatch2.png",
+        "https://delvek.net/img/!/coloringwatch3.png",
+        "https://delvek.net/img/!/coloringwatch4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Couple Island",
       "bundleIdentifier": "com.rethinkingstudio.CoupleIsland",
       "developerName": "@Sa1y0miii",
@@ -361,6 +512,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Endel",
+      "bundleIdentifier": "com.endel.endel",
+      "developerName": "Community Developer",
+      "version": "4.49.343",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Release 4.49.343",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Endel_4.49.343_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Endel_4.49.343_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
+      "tintColor": "#007AFF",
+      "size": 182875887,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Evertag",
       "bundleIdentifier": "com.leshko.tagseditor",
       "developerName": "AppTesters IPA Repo",
@@ -478,6 +646,28 @@
       "size": 47866767,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Flacbox - HiRes Music Player",
+      "bundleIdentifier": "com.leshko.flap",
+      "developerName": "Flacbox",
+      "version": "7.8",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Flacbox is a Hi-Res music player for people who love great sound •Play almost any audio file on your iPhone/iPad in full lossless quality & stream music from your NAS or cloud & adjust the sound with a built-in equalizer",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Flacbox-HiResMusicPlayer_v7.8%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Flacbox-HiResMusicPlayer_v7.8%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Flacbox is a Hi-Res music player for people who love great sound •Play almost any audio file on your iPhone/iPad in full lossless quality & stream music from your NAS or cloud & adjust the sound with a built-in equalizer",
+      "iconURL": "https://delvek.net/img/flacbox.png",
+      "icon": "https://delvek.net/img/flacbox.png",
+      "tintColor": "0,255,0",
+      "size": 87566000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/flacbox1.png",
+        "https://delvek.net/img/!/flacbox2.png",
+        "https://delvek.net/img/!/flacbox3.png",
+        "https://delvek.net/img/!/flacbox4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Flipo",
@@ -665,6 +855,28 @@
       "size": 138469548,
       "screenshotURLs": [],
       "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "ImgPlay - GiF Maker & Meme",
+      "bundleIdentifier": "me.imgbase.imgplay",
+      "developerName": "ImgPlay",
+      "version": "6.8.2",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Make a GiF of your pet's cute face or a reaction GiF for a friend, add captions & stickers to photos & videos, create memes & fine-tune every frame with ImgPlay •Save & share GiFs or videos on iPhone/iPad",
+      "downloadURL": "https://st76471.ispot.cc/ipa/ImgPlay-GiFMakerMeme_v6.8.2%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/ImgPlay-GiFMakerMeme_v6.8.2%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Premium Unlocked •Make a GiF of your pet's cute face or a reaction GiF for a friend, add captions & stickers to photos & videos, create memes & fine-tune every frame with ImgPlay •Save & share GiFs or videos on iPhone/iPad",
+      "iconURL": "https://delvek.net/img/imgplay.png",
+      "icon": "https://delvek.net/img/imgplay.png",
+      "tintColor": "0,255,0",
+      "size": 190842000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/imgplay1.png",
+        "https://delvek.net/img/!/imgplay2.png",
+        "https://delvek.net/img/!/imgplay3.png",
+        "https://delvek.net/img/!/imgplay4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "i短剧",
@@ -956,6 +1168,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Palladium",
+      "bundleIdentifier": "com.tfourj.Palladium",
+      "developerName": "Palladium",
+      "version": "1.5.1",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Minimum iOS17 •On-device iOS media downloader powered by yt-dlp, gallery-dl, ffmpeg & PythonKit",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Palladium_v1.5.1_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Palladium_v1.5.1_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Minimum iOS17 •On-device iOS media downloader powered by yt-dlp, gallery-dl, ffmpeg & PythonKit",
+      "iconURL": "https://delvek.net/img/palladium.png",
+      "icon": "https://delvek.net/img/palladium.png",
+      "tintColor": "0,255,0",
+      "size": 44073000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/palladium1.png",
+        "https://delvek.net/img/!/palladium2.png",
+        "https://delvek.net/img/!/palladium3.png",
+        "https://delvek.net/img/!/palladium4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Pattrn",
       "bundleIdentifier": "com.Pattrn",
       "developerName": "@Sa1y0miii",
@@ -988,6 +1222,23 @@
       "size": 415051008,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Piano",
+      "bundleIdentifier": "com.mwm.piano-app",
+      "developerName": "Community Developer",
+      "version": "3.66.00",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Release 3.66.00",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Piano_3.66.00_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Piano_3.66.00_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
+      "tintColor": "#007AFF",
+      "size": 160742700,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "pico cam",
@@ -1024,6 +1275,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Pigment - Adult Coloring Book",
+      "bundleIdentifier": "com.pixite.pigment",
+      "developerName": "Pigment",
+      "version": "3.16",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Coloring is a great way to relax & reduce stress & anxiety •Import your own images, or choose from our huge collection of illustrations & grayscale images including flowers, mermaids, people, animals, landscapes, anime, mandalas & tons more",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Pigment-AdultColoringBook_v3.16%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Pigment-AdultColoringBook_v3.16%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Coloring is a great way to relax & reduce stress & anxiety •Import your own images, or choose from our huge collection of illustrations & grayscale images including flowers, mermaids, people, animals, landscapes, anime, mandalas & tons more",
+      "iconURL": "https://delvek.net/img/adultcoloringbook.png",
+      "icon": "https://delvek.net/img/adultcoloringbook.png",
+      "tintColor": "0,255,0",
+      "size": 141563000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/adultcoloringbook1.png",
+        "https://delvek.net/img/!/adultcoloringbook2.png",
+        "https://delvek.net/img/!/adultcoloringbook3.png",
+        "https://delvek.net/img/!/adultcoloringbook4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Pillow",
       "bundleIdentifier": "com.neybox.Pillow",
       "developerName": "AppTesters IPA Repo",
@@ -1039,6 +1312,23 @@
       "size": 577018226,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "PREQUEL",
+      "bundleIdentifier": "com.aiarlabs.prequel",
+      "developerName": "Community Developer",
+      "version": "2.106.0",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Release 2.106.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PREQUEL_2.106.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PREQUEL_2.106.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiarlabs.prequel.png",
+      "tintColor": "#007AFF",
+      "size": 310312317,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "ProFit",
@@ -1073,6 +1363,23 @@
       "size": 87859627,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "QrCode",
+      "bundleIdentifier": "com.internet-rocks.codescanner",
+      "developerName": "Community Developer",
+      "version": "2026.11.13",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Release 2026.11.13",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/QrCode_2026.11.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/QrCode_2026.11.13_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.internet-rocks.codescanner.png",
+      "tintColor": "#007AFF",
+      "size": 62004939,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Reddit",
@@ -1124,6 +1431,23 @@
       "size": 147035444,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "SCRL",
+      "bundleIdentifier": "com.dopedevelopment.Panels",
+      "developerName": "Community Developer",
+      "version": "9.67",
+      "versionDate": "2026-12-04",
+      "versionDescription": "Release 9.67",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/SCRL_9.67_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/SCRL_9.67_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.dopedevelopment.Panels.png",
+      "tintColor": "#007AFF",
+      "size": 111619397,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Shapeyard",
@@ -1347,6 +1671,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "TalkAi - Smart Chat Assistant",
+      "bundleIdentifier": "com.chat.ai.bot.ask.questions",
+      "developerName": "TalkAi",
+      "version": "1.3.0",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Smart Ai assistant that helps you craft stories, write recipes & essays, solve math problems, generate code •Turn it into your personal tutor for almost any subject",
+      "downloadURL": "https://st76471.ispot.cc/ipa/TalkAi-SmartChatAssistant_v1.3.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/TalkAi-SmartChatAssistant_v1.3.0%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Smart Ai assistant that helps you craft stories, write recipes & essays, solve math problems, generate code •Turn it into your personal tutor for almost any subject",
+      "iconURL": "https://delvek.net/img/talkai.png",
+      "icon": "https://delvek.net/img/talkai.png",
+      "tintColor": "0,255,0",
+      "size": 34456000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/talkai1.png",
+        "https://delvek.net/img/!/talkai2.png",
+        "https://delvek.net/img/!/talkai3.png",
+        "https://delvek.net/img/!/talkai4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "ThePiano",
       "bundleIdentifier": "com.impalastudios.pianofree",
       "developerName": "AppTesters IPA Repo",
@@ -1413,6 +1759,28 @@
       "size": 17582268,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Unblink - Ai Photo Generator",
+      "bundleIdentifier": "com.idevtal.Wallpaper",
+      "developerName": "Unblink",
+      "version": "6.01",
+      "versionDate": "2026-12-04",
+      "versionDescription": "•Premium Unlocked •Made for iPhone Duo: fix your photos on the cover screen or unfolded •Closed eyes, a stiff smile, bad light pick what's wrong & this app fixes it",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Unblink-AiPhotoGenerator_v6.01%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Unblink-AiPhotoGenerator_v6.01%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Made for iPhone Duo: fix your photos on the cover screen or unfolded •Closed eyes, a stiff smile, bad light pick what's wrong & this app fixes it",
+      "iconURL": "https://delvek.net/img/unblink.png",
+      "icon": "https://delvek.net/img/unblink.png",
+      "tintColor": "0,255,0",
+      "size": 44182000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/unblink1.png",
+        "https://delvek.net/img/!/unblink2.png",
+        "https://delvek.net/img/!/unblink3.png",
+        "https://delvek.net/img/!/unblink4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Underneath",
@@ -2631,23 +2999,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Flacbox",
-      "bundleIdentifier": "com.leshko.flap",
-      "developerName": "@blatants",
-      "version": "7.8",
-      "versionDate": "2026-12-02",
-      "versionDescription": "Release 7.8",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13847-Flacbox_Hi_Res_Music_Player_v7_8_Subscription_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13847-Flacbox_Hi_Res_Music_Player_v7_8_Subscription_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | Flacbox: Hi-Res Music Player\n\n• Bundle ID: com.leshko.flap\n• Reuploaded: 7.8\n• Minimum iOS: 15.5\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nIgnore purchase page all features work\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13847.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13847.png",
-      "tintColor": "000000",
-      "size": 87772230,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Flight Tracker",
       "bundleIdentifier": "com.iaftt.flightplusfree",
       "developerName": "@blatants",
@@ -2729,23 +3080,6 @@
       "icon": "https://fastsign.dev/tg-icon/kamohacks/17056.png",
       "tintColor": "000000",
       "size": 435650074,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "GrowMe",
-      "bundleIdentifier": "com.book.summaries.reading",
-      "developerName": "@binnichtaktivsipas",
-      "version": "1.4.9",
-      "versionDate": "2026-12-02",
-      "versionDescription": "Release 1.4.9",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/binnichtaktivsipas/160517-GrowMe__Lazy_Reading_1.4.9_1796132207.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/binnichtaktivsipas/160517-GrowMe__Lazy_Reading_1.4.9_1796132207.ipa",
-      "localizedDescription": "@binnichtaktivsipas | GrowMe Lazy Reading\n\nSubscription unlocked\n\nTweak made by Никита\n\nMinimum OS version 17.0\n\nAppStore link | Donate\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/binnichtaktivsipas/160517.png",
-      "icon": "https://fastsign.dev/tg-icon/binnichtaktivsipas/160517.png",
-      "tintColor": "000000",
-      "size": 165912623,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -3484,23 +3818,6 @@
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RyukSign/icon.webp",
       "tintColor": "000000",
       "size": 22479916,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "SCRL",
-      "bundleIdentifier": "com.dopedevelopment.Panels",
-      "developerName": "@blatants",
-      "version": "9.66",
-      "versionDate": "2026-12-02",
-      "versionDescription": "Release 9.66",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13857-SCRL_Photo_Collage_Maker_v9_66_Subscription_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13857-SCRL_Photo_Collage_Maker_v9_66_Subscription_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | SCRL: Photo Collage Maker\n\n• Bundle ID: com.dopedevelopment.Panels\n• Updated to: 9.66\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13857.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13857.png",
-      "tintColor": "000000",
-      "size": 110676748,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -4689,23 +5006,6 @@
         "https://delvek.net/img/!/ovfeditor3.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "PeakVisor",
-      "bundleIdentifier": "ru.routes.peakvisor",
-      "developerName": "@blatants",
-      "version": "5.127",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Release 5.127",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13812-Hiking_and_Skiing_PeakVisor_v5_127_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13812-Hiking_and_Skiing_PeakVisor_v5_127_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Hiking and Skiing - PeakVisor\n\n• Bundle ID: ru.routes.peakvisor\n• Updated to: 5.127\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13812.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13812.png",
-      "tintColor": "000000",
-      "size": 166107631,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "Pingo Ai - Learning Language",
@@ -18197,23 +18497,6 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/68/a3/ed68a33e-1c16-c212-dc1c-f645843f260f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png",
       "tintColor": "000000",
       "size": 54091471,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Locket",
-      "bundleIdentifier": "com.locket.Locket",
-      "developerName": "@blatants",
-      "version": "2.75.0",
-      "versionDate": "2026-11-28",
-      "versionDescription": "Release 2.75.0",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13786-Locket%20Widget%20v2.75.0%20Locket%20Gold%20blatant%20Patched.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13786-Locket%20Widget%20v2.75.0%20Locket%20Gold%20blatant%20Patched.ipa",
-      "localizedDescription": "@blatants | Locket Widget\n\n• Bundle ID: com.locket.Locket\n• Updated to: 2.75.0\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Locket Gold\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13786.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13786.png",
-      "tintColor": "000000",
-      "size": 100225431,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -32568,23 +32851,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "QrCode",
-      "bundleIdentifier": "com.internet-rocks.codescanner",
-      "developerName": "@blatants",
-      "version": "2026.11.10",
-      "versionDate": "2026-11-25",
-      "versionDescription": "Release 2026.11.10",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13730-QR_Code_Reader%EF%BC%8CBarcode_Scanner_v2026_11_10_Subscription_Unlocked.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13730-QR_Code_Reader%EF%BC%8CBarcode_Scanner_v2026_11_10_Subscription_Unlocked.ipa",
-      "localizedDescription": "Tweaks: QRAir\n\n@blatants | QR Code Reader，Barcode Scanner\n\n• Bundle ID: com.internet-rocks.codescanner\n• Updated to: 2026.11.10\n• Minimum iOS: 16.6\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13730.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13730.png",
-      "tintColor": "000000",
-      "size": 61656635,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Radiant",
       "bundleIdentifier": "com.tamastudio.RadiantCamera",
       "developerName": "@Sa1y0miii",
@@ -33034,23 +33300,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "PREQUEL",
-      "bundleIdentifier": "com.aiarlabs.prequel",
-      "developerName": "@blatants",
-      "version": "2.105.0",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 2.105.0",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13679-Prequel_Photo_&_Video_Editor_v2_105_0_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13679-Prequel_Photo_&_Video_Editor_v2_105_0_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Prequel: Photo & Video Editor\n\n• Bundle ID: com.aiarlabs.prequel\n• Updated to: 2.105.0\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13679.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13679.png",
-      "tintColor": "000000",
-      "size": 299189014,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Red Pandadada: Idle RPG",
       "bundleIdentifier": "com.jihyeongjeon001.redpanda",
       "developerName": "@kamohacks",
@@ -33159,23 +33408,6 @@
       "icon": "https://fastsign.dev/tg-icon/blatants/13684.png",
       "tintColor": "000000",
       "size": 122408755,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Slopes",
-      "bundleIdentifier": "com.consumedbycode.slopes",
-      "developerName": "@blatants",
-      "version": "2026.20",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 2026.20",
-      "downloadURL": "https://fastsign.dev/d/z3427dfn/blatants/13704-Slopes_Ski_&_Snowboard_v2026_20_Subscription_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/z3427dfn/blatants/13704-Slopes_Ski_&_Snowboard_v2026_20_Subscription_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | Slopes: Ski & Snowboard\n\n• Bundle ID: com.consumedbycode.slopes\n• Updated to: 2026.20\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin to activate\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13704.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13704.png",
-      "tintColor": "000000",
-      "size": 106382569,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -39837,6 +40069,23 @@
       "source": "https://delvek.net/repo.json"
     },
     {
+      "name": "FlyCast",
+      "bundleIdentifier": "com.flyinghead.Flycast",
+      "developerName": "FlyingHead",
+      "version": "2.4.0",
+      "versionDate": "2026-11-13",
+      "versionDescription": "Release 2.4.0",
+      "downloadURL": "https://cdn.omnidev.org/Flycast_2_4-W4.ipa",
+      "down": "https://cdn.omnidev.org/Flycast_2_4-W4.ipa",
+      "localizedDescription": "Dreamcast Emulator that requires JIT\n\nStatus: ✅🔥\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+      "iconURL": "https://cdn.omnidev.org/images_3-Ox.png",
+      "icon": "https://cdn.omnidev.org/images_3-Ox.png",
+      "tintColor": "000000",
+      "size": 7885887,
+      "screenshotURLs": [],
+      "source": "https://fastsign.dev/repo.json"
+    },
+    {
       "name": "Freddy Fazbear's Pizzeria Simulator",
       "bundleIdentifier": "com.clickteam.freddyfazbearspizzeriasimulator",
       "developerName": "Scott Games & Clickteam LLC",
@@ -40324,23 +40573,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Endel",
-      "bundleIdentifier": "com.endel.endel",
-      "developerName": "AppTesters IPA Repo",
-      "version": "4.49.325",
-      "versionDate": "2026-11-12",
-      "versionDescription": "Release 4.49.325",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2026/Endel_4.49.325_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/11-11-2026/Endel_4.49.325_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Subscription mở khoá  - IPA đã được kiểm tra và tổng hợp bởi TTJB Team\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.endel.endel.png",
-      "tintColor": "000000",
-      "size": 182639483,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Hot Tub",
       "bundleIdentifier": "com.c1d3r.Hot-Tub",
       "developerName": "C1d3r",
@@ -40563,23 +40795,6 @@
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.readdle.PDFExpert5.png",
       "tintColor": "000000",
       "size": 206988347,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Piano",
-      "bundleIdentifier": "com.mwm.piano-app",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.65.00",
-      "versionDate": "2026-11-10",
-      "versionDescription": "Release 3.65.00",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Piano_3.65.00_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Piano_3.65.00_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Subscription mở khoá  - IPA đã được kiểm tra và tổng hợp bởi TTJB Team\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.mwm.piano-app.png",
-      "tintColor": "000000",
-      "size": 167403521,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -42150,8 +42365,8 @@
       "version": "3.0.0",
       "versionDate": "2026-11-01",
       "versionDescription": "•Premium Unlocked •Clipped turns long recordings like podcasts, interviews, lectures & livestreams into short, ready-to-post clips, entirely on your iPhone/iPad •No uploads, no account, no monthly credit limits •0xcffaedfe Patch",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Clipped-AiVideoClipper_v3.0.0%2BPREMiUM_%5BAppAssassin%5D.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Clipped-AiVideoClipper_v3.0.0%2BPREMiUM_%5BAppAssassin%5D.ipa",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Clipped-AiVideoClipper_v3.0.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Clipped-AiVideoClipper_v3.0.0%2BPREMiUM.ipa",
       "localizedDescription": "•Premium Unlocked •Clipped turns long recordings like podcasts, interviews, lectures & livestreams into short, ready-to-post clips, entirely on your iPhone/iPad •No uploads, no account, no monthly credit limits •0xcffaedfe Patch",
       "iconURL": "https://delvek.net/img/clipped.png",
       "icon": "https://delvek.net/img/clipped.png",
@@ -43045,23 +43260,6 @@
       "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/com.hdoplay.apt.png",
       "tintColor": "000000",
       "size": 23561400,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "ImgPlayPro",
-      "bundleIdentifier": "me.imgbase.imgplay",
-      "developerName": "Neoncat-OG IPA Library",
-      "version": "6.3.17",
-      "versionDate": "2026-10-31",
-      "versionDescription": "Release 6.3.17",
-      "downloadURL": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ImgPlayPro/ImgPlayPro-6.3.17.ipa",
-      "down": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/ImgPlayPro/ImgPlayPro-6.3.17.ipa",
-      "localizedDescription": "Get pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/me.imgbase.imgplay.png",
-      "icon": "https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/icons/me.imgbase.imgplay.png",
-      "tintColor": "000000",
-      "size": 128605516,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -44296,23 +44494,6 @@
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.osmose-it.osmosis.png",
       "tintColor": "000000",
       "size": 35433827,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Pigment",
-      "bundleIdentifier": "com.pixite.pigment",
-      "developerName": "AppTesters IPA Repo",
-      "version": "3.16",
-      "versionDate": "2026-10-22",
-      "versionDescription": "Release 3.16",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Pigment_3.16_Premium_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Pigment_3.16_Premium_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.pixite.pigment.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.pixite.pigment.png",
-      "tintColor": "000000",
-      "size": 147652175,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -75619,27 +75800,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "ColoringBookforMe",
-      "bundleIdentifier": "com.apalonapps.clrbook",
-      "developerName": "Community Developer",
-      "version": "4.50.29",
-      "versionDate": "2026-05-09",
-      "versionDescription": "Release 4.50.29",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-05-2026/ColoringBookforMe_4.50.29_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-05-2026/ColoringBookforMe_4.50.29_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Subscription mở khoá  - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
-      "tintColor": "#007AFF",
-      "size": 122013655,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
-    },
-    {
       "name": "Redjo - M3U Playlist Player",
       "bundleIdentifier": "com.redjo.redjo.redjo",
       "developerName": "Redjo",
@@ -92488,23 +92648,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Coloring Book",
-      "bundleIdentifier": "com.impalastudios.drawingcoloringbook",
-      "developerName": "ipaomtk.com",
-      "version": "1.5.7",
-      "versionDate": "2025-10-16",
-      "versionDescription": "Release 1.5.7",
-      "downloadURL": "https://file.ipaomtk.com/Coloring%20Book%E2%88%98/Coloring_Book%E2%88%98_Color_Party_IPAOMTK.com.ipa",
-      "down": "https://file.ipaomtk.com/Coloring%20Book%E2%88%98/Coloring_Book%E2%88%98_Color_Party_IPAOMTK.com.ipa",
-      "localizedDescription": "ipaomtk.com | Coloring Book∘ Color Party IPA: A Digital Sanctuary for Relaxation and Creativity on iOS In a world that moves at an increasingly frantic pace, finding moments of calm and creative expression is more valuable than ever. The simple, meditative act of coloring has long been celebrated as a powerful tool for reducing stress and anxiety, […]\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://ipaomtk.com/wp-content/uploads/2025/10/Coloring-Book%E2%88%98-Color-Party-150x150.jpg",
-      "icon": "https://ipaomtk.com/wp-content/uploads/2025/10/Coloring-Book%E2%88%98-Color-Party-150x150.jpg",
-      "tintColor": "000000",
-      "size": 0,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Zombie Blast",
       "bundleIdentifier": "com.sngict.zblast",
       "developerName": "ipaomtk.com",
@@ -98845,27 +98988,6 @@
       "size": 303907847,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Flycast",
-      "bundleIdentifier": "com.flyinghead.Flycast",
-      "developerName": "Flyinghead",
-      "version": "v2.5",
-      "versionDate": "2025-05-07T11:36:00+02:00",
-      "versionDescription": "DCNet support, new on-screen gamepad",
-      "downloadURL": "https://github.com/flyinghead/flycast/releases/download/v2.5/Flycast-2.5.ipa",
-      "down": "https://github.com/flyinghead/flycast/releases/download/v2.5/Flycast-2.5.ipa",
-      "localizedDescription": "Flycast is a Dreamcast, Naomi, Naomi 2 and Atomiswave emulator.",
-      "iconURL": "https://github.com/flyinghead/flycast/raw/master/shell/linux/flycast.png",
-      "icon": "https://github.com/flyinghead/flycast/raw/master/shell/linux/flycast.png",
-      "tintColor": "9b54fd",
-      "size": 8161611,
-      "screenshotURLs": [
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot1.png",
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot2.png",
-        "https://github.com/flyinghead/flycast/raw/master/shell/imgs/screenshot3.png"
-      ],
-      "source": "https://flyinghead.github.io/flycast-builds/altstore.json"
     },
     {
       "name": "HexWarriors",
