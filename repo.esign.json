@@ -1,8 +1,25 @@
 {
   "name": "iOS Community Mega Repo (ESign)",
   "identifier": "com.kaiser62.ios-community-repo.esign",
-  "updated": "2026-12-05T20:11:34Z",
+  "updated": "2026-12-06T02:16:50Z",
   "apps": [
+    {
+      "name": "BoxBox",
+      "bundleIdentifier": "club.boxbox.widgets-ios",
+      "developerName": "Community Developer",
+      "version": "5.5.7",
+      "versionDate": "2026-12-06",
+      "versionDescription": "Release 5.5.7",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/BoxBox_5.5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
+      "tintColor": "#007AFF",
+      "size": 123897230,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
     {
       "name": "Overdrop",
       "bundleIdentifier": "com.weather.overdrop",
@@ -41089,23 +41106,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "BoxBox",
-      "bundleIdentifier": "club.boxbox.widgets-ios",
-      "developerName": "AppTesters IPA Repo",
-      "version": "5.5.6",
-      "versionDate": "2026-11-08",
-      "versionDescription": "Release 5.5.6",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2026/BoxBox_5.5.6_Premium_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-11-2026/BoxBox_5.5.6_Premium_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/club.boxbox.widgets-ios.png",
-      "tintColor": "000000",
-      "size": 123990013,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "MiniWatts",
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "developerName": "ResistanceTo",
@@ -59661,19 +59661,15 @@
       "version": "3.60.0",
       "versionDate": "2026-07-07",
       "versionDescription": "Release 3.60.0",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-07-2026/tiimo_3.60.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-07-2026/tiimo_3.60.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tiimo.app.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tiimo.app.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-07-2026/tiimo_3.60.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-07-2026/tiimo_3.60.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tiimo.app.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tiimo.app.png",
       "tintColor": "#007AFF",
       "size": 117891193,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "TravelBoast",
@@ -60912,19 +60908,15 @@
       "version": "15.535.13",
       "versionDate": "2026-06-23",
       "versionDescription": "Release 15.535.13",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-06-2026/NRv1553513_15.535.13_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-06-2026/NRv1553513_15.535.13_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nt.nr.ios.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nt.nr.ios.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-06-2026/NRv1553513_15.535.13_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-06-2026/NRv1553513_15.535.13_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nt.nr.ios.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nt.nr.ios.png",
       "tintColor": "#007AFF",
       "size": 761528213,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "3D Scanner App",
@@ -68699,19 +68691,15 @@
       "version": "7.4.2",
       "versionDate": "2026-06-08",
       "versionDescription": "Release 7.4.2",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/08-06-2026/MyScriptNotes_7.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/08-06-2026/MyScriptNotes_7.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myscript.nebo.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myscript.nebo.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/MyScriptNotes_7.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/MyScriptNotes_7.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myscript.nebo.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.myscript.nebo.png",
       "tintColor": "#007AFF",
       "size": 140342780,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Paired",
@@ -68822,19 +68810,15 @@
       "version": "1.16.1",
       "versionDate": "2026-06-08",
       "versionDescription": "Release 1.16.1",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/08-06-2026/Stellarium_1.16.1_Plus_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/08-06-2026/Stellarium_1.16.1_Plus_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Plus - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noctuasoftware.stellarium-mobile-plus.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noctuasoftware.stellarium-mobile-plus.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/Stellarium_1.16.1_Plus_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/Stellarium_1.16.1_Plus_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Plus",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noctuasoftware.stellarium-mobile-plus.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.noctuasoftware.stellarium-mobile-plus.png",
       "tintColor": "#007AFF",
       "size": 345088999,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Tarteel",
@@ -68877,19 +68861,15 @@
       "version": "3.0",
       "versionDate": "2026-06-08",
       "versionDescription": "Release 3.0",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/08-06-2026/WebVideoCast_3.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/08-06-2026/WebVideoCast_3.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.instantbits.cast.webvideo.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.instantbits.cast.webvideo.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/WebVideoCast_3.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/WebVideoCast_3.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.instantbits.cast.webvideo.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.instantbits.cast.webvideo.png",
       "tintColor": "#007AFF",
       "size": 71941094,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "YomuPro",
@@ -70093,19 +70073,15 @@
       "version": "2.13.1",
       "versionDate": "2026-06-01",
       "versionDescription": "Release 2.13.1",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/01-06-2026/MoneyManagerExpenseBudget_2.13.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/01-06-2026/MoneyManagerExpenseBudget_2.13.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.realbyteapps.MoneyManager2.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.realbyteapps.MoneyManager2.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-06-2026/MoneyManagerExpenseBudget_2.13.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-06-2026/MoneyManagerExpenseBudget_2.13.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.realbyteapps.MoneyManager2.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.realbyteapps.MoneyManager2.png",
       "tintColor": "#007AFF",
       "size": 27426753,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Timeshifter",
@@ -70114,19 +70090,15 @@
       "version": "2.4.1",
       "versionDate": "2026-06-01",
       "versionDescription": "Release 2.4.1",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/01-06-2026/Timeshifter_2.4.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/01-06-2026/Timeshifter_2.4.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.timeshifter.timeshifter.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.timeshifter.timeshifter.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-06-2026/Timeshifter_2.4.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-06-2026/Timeshifter_2.4.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.timeshifter.timeshifter.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.timeshifter.timeshifter.png",
       "tintColor": "#007AFF",
       "size": 29287129,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "VPNERO",
@@ -71821,19 +71793,15 @@
       "version": "20260526.0.1",
       "versionDate": "2026-05-30",
       "versionDescription": "Release 20260526.0.1",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Chai_20260526.0.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Chai_20260526.0.1_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Chai_20260526.0.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-05-2026/Chai_20260526.0.1_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.beauchamp.Messenger.external.png",
       "tintColor": "#007AFF",
       "size": 65471697,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "DashCmd",
@@ -72127,19 +72095,15 @@
       "version": "7.2",
       "versionDate": "2026-05-28",
       "versionDescription": "Release 7.2",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/28-05-2026/Noteshelf3_7.2_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/28-05-2026/Noteshelf3_7.2_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fluidtouch.noteshelf3.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fluidtouch.noteshelf3.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-05-2026/Noteshelf3_7.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-05-2026/Noteshelf3_7.2_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fluidtouch.noteshelf3.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.fluidtouch.noteshelf3.png",
       "tintColor": "#007AFF",
       "size": 238840168,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Brain Test 3 - Aventures",
@@ -73466,19 +73430,15 @@
       "version": "1.0.66",
       "versionDate": "2026-05-19",
       "versionDescription": "Release 1.0.66",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Motobit_1.0.66_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Motobit_1.0.66_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmotobit.motobit.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmotobit.motobit.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Motobit_1.0.66_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Motobit_1.0.66_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmotobit.motobit.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.getmotobit.motobit.png",
       "tintColor": "#007AFF",
       "size": 39997510,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Soulver",
@@ -73487,19 +73447,15 @@
       "version": "3.16.2",
       "versionDate": "2026-05-19",
       "versionDescription": "Release 3.16.2",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Soulver_3.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Soulver_3.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.soulver.appstore.mac.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.soulver.appstore.mac.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Soulver_3.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-05-2026/Soulver_3.16.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.soulver.appstore.mac.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.soulver.appstore.mac.png",
       "tintColor": "#007AFF",
       "size": 16355144,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Bicycle Ride Tracker Pro",
@@ -73590,19 +73546,15 @@
       "version": "8.6",
       "versionDate": "2026-05-18",
       "versionDescription": "Release 8.6",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-05-2026/Leto_8.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-05-2026/Leto_8.6_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/biser.stories.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/biser.stories.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-05-2026/Leto_8.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-05-2026/Leto_8.6_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/biser.stories.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/biser.stories.png",
       "tintColor": "#007AFF",
       "size": 219365380,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "MagicEraser",
@@ -74468,19 +74420,15 @@
       "version": "3.53.0",
       "versionDate": "2026-05-14",
       "versionDescription": "Release 3.53.0",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/14-05-2026/Precious_3.53.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/14-05-2026/Precious_3.53.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.laubrothersllc.BabyArt.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.laubrothersllc.BabyArt.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-05-2026/Precious_3.53.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-05-2026/Precious_3.53.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.laubrothersllc.BabyArt.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.laubrothersllc.BabyArt.png",
       "tintColor": "#007AFF",
       "size": 195548355,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Site Checker - Down Checker",
@@ -74511,19 +74459,15 @@
       "version": "2.7.6",
       "versionDate": "2026-05-14",
       "versionDescription": "Release 2.7.6",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/14-05-2026/SleepMonitor_2.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/14-05-2026/SleepMonitor_2.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sleepmonitor.aio.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sleepmonitor.aio.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-05-2026/SleepMonitor_2.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-05-2026/SleepMonitor_2.7.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sleepmonitor.aio.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.sleepmonitor.aio.png",
       "tintColor": "#007AFF",
       "size": 344208592,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "WiFi Tools & Analyzer",
@@ -76034,19 +75978,15 @@
       "version": "380.5",
       "versionDate": "2026-05-07",
       "versionDescription": "Release 380.5",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-05-2026/Headway_380.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-05-2026/Headway_380.5_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.headway.books.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.headway.books.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-05-2026/Headway_380.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-05-2026/Headway_380.5_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.headway.books.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.headway.books.png",
       "tintColor": "#007AFF",
       "size": 277367840,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Home Ai - Ai Interior Design",
@@ -76536,19 +76476,15 @@
       "version": "2609.0.0",
       "versionDate": "2026-05-03",
       "versionDescription": "Release 2609.0.0",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/03-05-2026/BrickOut_2609.0.0_IGG_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/03-05-2026/BrickOut_2609.0.0_IGG_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: IGG - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.puzzle1studio.ap.brickoutshoottheball.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.puzzle1studio.ap.brickoutshoottheball.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-05-2026/BrickOut_2609.0.0_IGG_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-05-2026/BrickOut_2609.0.0_IGG_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with IGG",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.puzzle1studio.ap.brickoutshoottheball.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.puzzle1studio.ap.brickoutshoottheball.png",
       "tintColor": "#007AFF",
       "size": 100438537,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "CHAOS WORLD",
@@ -76680,19 +76616,15 @@
       "version": "5.19.6",
       "versionDate": "2026-05-03",
       "versionDescription": "Release 5.19.6",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/03-05-2026/KeyLifts_5.19.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/03-05-2026/KeyLifts_5.19.6_Pro_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Pro - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.borrowedcache.ultimate531.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.borrowedcache.ultimate531.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-05-2026/KeyLifts_5.19.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-05-2026/KeyLifts_5.19.6_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.borrowedcache.ultimate531.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.borrowedcache.ultimate531.png",
       "tintColor": "#007AFF",
       "size": 30262710,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "KillMyOTA",
@@ -77432,19 +77364,15 @@
       "version": "5.7",
       "versionDate": "2026-04-28",
       "versionDescription": "Release 5.7",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/28-04-2026/DoCast_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/28-04-2026/DoCast_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Chức năng đã thêm: Premium - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/us.electronic.docast.png",
-      "icon": "https://gh-proxy.com/raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/us.electronic.docast.png",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-04-2026/DoCast_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-04-2026/DoCast_5.7_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/us.electronic.docast.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/us.electronic.docast.png",
       "tintColor": "#007AFF",
       "size": 21414511,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Idle Outpost Zombie Apocalypse",
@@ -110095,27 +110023,6 @@
       "source": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/"
     },
     {
-      "name": "Swiftgram+",
-      "bundleIdentifier": "app.swiftgram.ios.mod",
-      "developerName": "Community Developer",
-      "version": "11.3.2",
-      "versionDate": "2024-12-23",
-      "versionDescription": "Release 11.3.2",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=thuthuatjb/IPAS/releases/download/2/Swiftgram+_11.3.2_TTJB.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=thuthuatjb/IPAS/releases/download/2/Swiftgram+_11.3.2_TTJB.ipa",
-      "localizedDescription": "Chức năng đã thêm: Bypass quay video, chụp ảnh nhóm hạn chế, ALLFlexing - IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/8f/61/1e8f61c2-befa-4eec-3b60-771cb0d44ccf/AppIconLLC-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.png",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/8f/61/1e8f61c2-befa-4eec-3b60-771cb0d44ccf/AppIconLLC-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.png",
-      "tintColor": "#007AFF",
-      "size": 92274688,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
-    },
-    {
       "name": "SwiftTop",
       "bundleIdentifier": "ca.bomberfish.SwiftTop",
       "developerName": "BomberFish",
@@ -110760,27 +110667,6 @@
       "size": 7522792,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "CamScanner+",
-      "bundleIdentifier": "com.intsig.CamScanner",
-      "developerName": "Community Developer",
-      "version": "5.26.10",
-      "versionDate": "2024-12-10",
-      "versionDescription": "Release 5.26.10",
-      "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=thuthuatjb/IPAS/releases/download/2/CamScanner+_5.26.10_TTJB.ipa",
-      "down": "https://proxy-files.thuthuatjb.com/apps?=thuthuatjb/IPAS/releases/download/2/CamScanner+_5.26.10_TTJB.ipa",
-      "localizedDescription": "- IPA đã được kiểm tra và tổng hợp bởi TTJB Team",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/d4/7c/43d47c11-f31d-b4c7-389d-8c86c2e3cfab/AppIconPlus-0-1x_U007emarketing-0-6-0-0-sRGB-85-220-0.png/512x512bb.png",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/d4/7c/43d47c11-f31d-b4c7-389d-8c86c2e3cfab/AppIconPlus-0-1x_U007emarketing-0-6-0-0-sRGB-85-220-0.png/512x512bb.png",
-      "tintColor": "#007AFF",
-      "size": 94370204,
-      "screenshotURLs": [
-        "https://ipa.thuthuatjb.com/view/img/repo-view.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
-        "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
-      ],
-      "source": "https://ipa.thuthuatjb.com/repo"
     },
     {
       "name": "GirlsKnights",
