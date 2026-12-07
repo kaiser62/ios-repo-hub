@@ -6,8 +6,90 @@
   "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/icon.png",
   "website": "https://kaiser62.github.io/ios-repo-hub/",
   "version": "2.0.0",
-  "updated": "2026-12-06T20:11:53Z",
+  "updated": "2026-12-07T02:23:00Z",
   "apps": [
+    {
+      "name": "CuteWeather",
+      "bundleIdentifier": "at.stefanstangl.CuteWeather",
+      "developerName": "Community Developer",
+      "version": "6.0.1",
+      "versionDate": "2026-12-07",
+      "versionDescription": "Release 6.0.1",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/CuteWeather_6.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/at.stefanstangl.CuteWeather.png",
+      "tintColor": "#007AFF",
+      "size": 785621431,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "Adobe Premiere Video Editor",
+      "bundleIdentifier": "com.adobe.premiere.ios",
+      "developerName": "AdobePremiereVideoEditor",
+      "version": "26.25.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •iOS 17+ •Shoot, edit & share videos anywhere •Feed your channels a steady stream of awesome",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Adobe-PremiereAiVideoEditor_v26.25.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Adobe-PremiereAiVideoEditor_v26.25.0%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •iOS 17+ •Shoot, edit & share videos anywhere •Feed your channels a steady stream of awesome",
+      "iconURL": "https://delvek.net/img/adobepremiere2.png",
+      "icon": "https://delvek.net/img/adobepremiere2.png",
+      "tintColor": "0,255,0",
+      "size": 121576000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/adobepremiere1.png",
+        "https://delvek.net/img/!/adobepremiere2.png",
+        "https://delvek.net/img/!/adobepremiere3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Ai Music & Song Maker",
+      "bundleIdentifier": "com.funkymonkeyapps.AIMusic",
+      "developerName": "AiMusic",
+      "version": "2.1.1",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •With just a few taps, you can create your very own rap song with your lyrics in just one minute flat",
+      "downloadURL": "https://st76471.ispot.cc/ipa/AiMusic%26SongGenerator_v2.1.1%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/AiMusic%26SongGenerator_v2.1.1%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Premium Unlocked •With just a few taps, you can create your very own rap song with your lyrics in just one minute flat",
+      "iconURL": "https://delvek.net/img/aimusic2.png",
+      "icon": "https://delvek.net/img/aimusic2.png",
+      "tintColor": "0,255,0",
+      "size": 55089000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/aimusic-1.png",
+        "https://delvek.net/img/!/aimusic-2.png",
+        "https://delvek.net/img/!/aimusic-3.png",
+        "https://delvek.net/img/!/aimusic-4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Ai Photo Generator & Image",
+      "bundleIdentifier": "com.londonappstudio.AI-Art",
+      "developerName": "AiPhotoGenerator&Image",
+      "version": "1.0.8",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Turn your words into Ai art •Type a prompt, choose a style & this Ai image generator creates original artwork in seconds •if App is crashing disable TweakInjection for this app with Choicy",
+      "downloadURL": "https://st76471.ispot.cc/ipa/AiImageGenerator%26Creator_v1.0.8%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/AiImageGenerator%26Creator_v1.0.8%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Turn your words into Ai art •Type a prompt, choose a style & this Ai image generator creates original artwork in seconds •if App is crashing disable TweakInjection for this app with Choicy",
+      "iconURL": "https://delvek.net/img/aiimagegenerator.png",
+      "icon": "https://delvek.net/img/aiimagegenerator.png",
+      "tintColor": "0,255,0",
+      "size": 38424000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/aiimagegenerator1.png",
+        "https://delvek.net/img/!/aiimagegenerator2.png",
+        "https://delvek.net/img/!/aiimagegenerator3.png",
+        "https://delvek.net/img/!/aiimagegenerator4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
     {
       "name": "Ai+ Chat - Text Writer Chatbot",
       "bundleIdentifier": "com.curiouscreatorsco.ChatLLM",
@@ -121,6 +203,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Bananai - Ai Photo Editor",
+      "bundleIdentifier": "com.mwm.bananai",
+      "developerName": "BananAi",
+      "version": "1.5.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Bananai makes photo editing magical & effortless •Turn your photos into masterpieces with just your voice •Describe your vision & watch your images transform instantly",
+      "downloadURL": "https://st76471.ispot.cc/ipa/BananAi_v1.5.0%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/BananAi_v1.5.0%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Premium Unlocked •Bananai makes photo editing magical & effortless •Turn your photos into masterpieces with just your voice •Describe your vision & watch your images transform instantly",
+      "iconURL": "https://delvek.net/img/bananai.png",
+      "icon": "https://delvek.net/img/bananai.png",
+      "tintColor": "0,255,0",
+      "size": 94001000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/bananai0.png",
+        "https://delvek.net/img/!/bananai1.png",
+        "https://delvek.net/img/!/bananai2.png",
+        "https://delvek.net/img/!/bananai3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Bazaart",
       "bundleIdentifier": "co.bazaart.app",
       "developerName": "@blatants",
@@ -136,6 +240,27 @@
       "size": 116317244,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Blur Video",
+      "bundleIdentifier": "hhp.BlurVideo",
+      "developerName": "BlurVideo",
+      "version": "2.12.3",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Powerful iOS application that allows you to add stunning blur effects to your videos with just a few taps",
+      "downloadURL": "https://st76471.ispot.cc/ipa/BlurVideo_v2.12.3%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/BlurVideo_v2.12.3%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Powerful iOS application that allows you to add stunning blur effects to your videos with just a few taps",
+      "iconURL": "https://delvek.net/img/blurvideo2.png",
+      "icon": "https://delvek.net/img/blurvideo2.png",
+      "tintColor": "0,255,0",
+      "size": 19703000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/blurvideo-1.png",
+        "https://delvek.net/img/!/blurvideo-2.png",
+        "https://delvek.net/img/!/blurvideo-3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "BoxBox",
@@ -228,21 +353,25 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "CuteWeather",
-      "bundleIdentifier": "at.stefanstangl.CuteWeather",
-      "developerName": "@blatants",
-      "version": "6.0",
+      "name": "DaVinci - Image Generator Ai",
+      "bundleIdentifier": "com.hubx.imagination",
+      "developerName": "DaVinciGenerator",
+      "version": "5.0.13",
       "versionDate": "2026-12-06",
-      "versionDescription": "Release 6.0",
-      "downloadURL": "https://fastsign.dev/d/w5l6y7en/blatants/13962-CuteWeather_weather_widget_v6_0_Subscription_Unlocked_blatant_Patched.ipa",
-      "down": "https://fastsign.dev/d/w5l6y7en/blatants/13962-CuteWeather_weather_widget_v6_0_Subscription_Unlocked_blatant_Patched.ipa",
-      "localizedDescription": "@blatants | CuteWeather: weather widget\n\n• Bundle ID: at.stefanstangl.CuteWeather\n• Updated to: 6.0\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nRestart the app if subscription isn't unlocked\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13962.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13962.png",
-      "tintColor": "000000",
-      "size": 785613211,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
+      "versionDescription": "•Premium Unlocked •When you run out of Credits go in Profile>Settings and Delete Account •Transform your words & images into stunning Ai generated art •All you need to do is enter a prompt, pick an art style & watch DaVinci Ai bring your idea to life in seconds",
+      "downloadURL": "https://st76471.ispot.cc/ipa/DaVinci-ImageGeneratorAi_v5.0.13%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/DaVinci-ImageGeneratorAi_v5.0.13%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •When you run out of Credits go in Profile>Settings and Delete Account •Transform your words & images into stunning Ai generated art •All you need to do is enter a prompt, pick an art style & watch DaVinci Ai bring your idea to life in seconds",
+      "iconURL": "https://delvek.net/img/davincigenerator.png",
+      "icon": "https://delvek.net/img/davincigenerator.png",
+      "tintColor": "0,255,0",
+      "size": 102076000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/davincigenerator1.png",
+        "https://delvek.net/img/!/davincigenerator2.png",
+        "https://delvek.net/img/!/davincigenerator3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Discord",
@@ -262,6 +391,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Dora - Ai Video Generator",
+      "bundleIdentifier": "com.smartwidgetlabs.aiart",
+      "developerName": "DoraAi",
+      "version": "3.4.7",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Create Ai photos & videos in seconds •Turn text into stunning visuals, animations & viral content with this all-in-one Ai generator •if App is crashing disable TweakInjection for this app with Choicy",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Dora-AiVideoGenerator_v3.4.7%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Dora-AiVideoGenerator_v3.4.7%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Create Ai photos & videos in seconds •Turn text into stunning visuals, animations & viral content with this all-in-one Ai generator •if App is crashing disable TweakInjection for this app with Choicy",
+      "iconURL": "https://delvek.net/img/dora.png",
+      "icon": "https://delvek.net/img/dora.png",
+      "tintColor": "0,255,0",
+      "size": 107813000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/dora1.png",
+        "https://delvek.net/img/!/dora2.png",
+        "https://delvek.net/img/!/dora3.png",
+        "https://delvek.net/img/!/dora4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
@@ -277,6 +428,28 @@
       "size": 22084386,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Downlodr - All Video Saver",
+      "bundleIdentifier": "com.downlodr.video",
+      "developerName": "Downlodr",
+      "version": "1.2.27",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Download & save any video in HD •Fast, simple & free •Supports reels, stories, MP4 & offline playback •No login needed",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Downlodr-AllVideoSaver_v1.2.27%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Downlodr-AllVideoSaver_v1.2.27%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Download & save any video in HD •Fast, simple & free •Supports reels, stories, MP4 & offline playback •No login needed",
+      "iconURL": "https://delvek.net/img/downlodr.png",
+      "icon": "https://delvek.net/img/downlodr.png",
+      "tintColor": "0,255,0",
+      "size": 76433000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/downlodr1.png",
+        "https://delvek.net/img/!/downlodr2.png",
+        "https://delvek.net/img/!/downlodr3.png",
+        "https://delvek.net/img/!/downlodr4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Drawing - Sketch Pad & Paint",
@@ -323,6 +496,27 @@
       "source": "https://delvek.net/repo.json"
     },
     {
+      "name": "FaceBook+",
+      "bundleIdentifier": "com.facebook.Facebook",
+      "developerName": "FaceBook+",
+      "version": "589.0.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Glow Tweak •Social network to talk and share with people",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Facebook_v589.0.0%2BGlow.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Facebook_v589.0.0%2BGlow.ipa",
+      "localizedDescription": "•Glow Tweak •Social network to talk and share with people",
+      "iconURL": "https://delvek.net/img/facebook.png",
+      "icon": "https://delvek.net/img/facebook.png",
+      "tintColor": "0,255,0",
+      "size": 340634000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/facebook1.png",
+        "https://delvek.net/img/!/facebook2.png",
+        "https://delvek.net/img/!/facebook3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Facetune",
       "bundleIdentifier": "com.lightricks.Facetune2",
       "developerName": "Community Developer",
@@ -362,6 +556,50 @@
       "source": "https://delvek.net/repo.json"
     },
     {
+      "name": "Filmora - Ai Video Editor & Maker",
+      "bundleIdentifier": "com.wondershare.FilmoraGoo",
+      "developerName": "FilmoraAi",
+      "version": "15.7.80",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Easy-to-use video editor & movie maker with features & tons of ways to be creative •Ai tools included",
+      "downloadURL": "https://st76471.ispot.cc/ipa/FilmoraPro_v15.7.80%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/FilmoraPro_v15.7.80%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Easy-to-use video editor & movie maker with features & tons of ways to be creative •Ai tools included",
+      "iconURL": "https://delvek.net/img/filmorapro.png",
+      "icon": "https://delvek.net/img/filmorapro.png",
+      "tintColor": "0,255,0",
+      "size": 385469000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/filmoraai1.png",
+        "https://delvek.net/img/!/filmoraai2.png",
+        "https://delvek.net/img/!/filmoraai3.png",
+        "https://delvek.net/img/!/filmoraai4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Filterly - Ai Photo Enhancer",
+      "bundleIdentifier": "com.asanarebel.filterly",
+      "developerName": "Filterly",
+      "version": "3.5.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Transform selfies into share-worthy portraits with Filterly •Use Ai to try hairstyles, preview aging, perfect headshots, or enhance everyday photos quickly & naturally",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Filterly-AiPhotoEnhancer_v3.5.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Filterly-AiPhotoEnhancer_v3.5.0%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Transform selfies into share-worthy portraits with Filterly •Use Ai to try hairstyles, preview aging, perfect headshots, or enhance everyday photos quickly & naturally",
+      "iconURL": "https://delvek.net/img/filterly.png",
+      "icon": "https://delvek.net/img/filterly.png",
+      "tintColor": "0,255,0",
+      "size": 33903000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/filterly1.png",
+        "https://delvek.net/img/!/filterly2.png",
+        "https://delvek.net/img/!/filterly3.png",
+        "https://delvek.net/img/!/filterly4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Fitia",
       "bundleIdentifier": "com.ulisesolave.Fitia",
       "developerName": "@blatants",
@@ -377,6 +615,49 @@
       "size": 123374815,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Gala - Ai Art & Image Generator",
+      "bundleIdentifier": "app.lab.imageai",
+      "developerName": "GalaAi",
+      "version": "2.8.1",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Transform selfies into fantasy avatars, generate Ai art from text, edit photos with words & redesign your home, all in one app",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Gala-AiArt%26ImageGenerator_v2.8.1%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Gala-AiArt%26ImageGenerator_v2.8.1%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Transform selfies into fantasy avatars, generate Ai art from text, edit photos with words & redesign your home, all in one app",
+      "iconURL": "https://delvek.net/img/gala.png",
+      "icon": "https://delvek.net/img/gala.png",
+      "tintColor": "0,255,0",
+      "size": 93499000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/gala1.png",
+        "https://delvek.net/img/!/gala2.png",
+        "https://delvek.net/img/!/gala3.png",
+        "https://delvek.net/img/!/gala4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "GBox",
+      "bundleIdentifier": "com.ncs.gbox",
+      "developerName": "GBox",
+      "version": "6.2.1",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•iOS signing & testing tool •Functions such as iPA resigning & app installation •Support iOS 12-26",
+      "downloadURL": "https://st76471.ispot.cc/ipa/GBox_v6.2.1_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/GBox_v6.2.1_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•iOS signing & testing tool •Functions such as iPA resigning & app installation •Support iOS 12-26",
+      "iconURL": "https://delvek.net/img/gbox.png",
+      "icon": "https://delvek.net/img/gbox.png",
+      "tintColor": "0,255,0",
+      "size": 4279000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/gbox1.png",
+        "https://delvek.net/img/!/gbox2.png",
+        "https://delvek.net/img/!/gbox3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "GiF Make - GiF Master & Helper",
@@ -435,6 +716,50 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Hexa - Ai Art Generator & Logo",
+      "bundleIdentifier": "com.superapplabs.logolab",
+      "developerName": "Hexa",
+      "version": "3.1.1",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Ultimate Ai-powered design app for effortlessly crafting logos, tattoos, signatures, book covers & more •if App is crashing disable TweakInjection for this app with Choicy",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Hexa-AiArtGenerator%26Logo_v3.1.1%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Hexa-AiArtGenerator%26Logo_v3.1.1%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Ultimate Ai-powered design app for effortlessly crafting logos, tattoos, signatures, book covers & more •if App is crashing disable TweakInjection for this app with Choicy",
+      "iconURL": "https://delvek.net/img/hexa.png",
+      "icon": "https://delvek.net/img/hexa.png",
+      "tintColor": "0,255,0",
+      "size": 71163000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/hexa1.png",
+        "https://delvek.net/img/!/hexa2.png",
+        "https://delvek.net/img/!/hexa3.png",
+        "https://delvek.net/img/!/hexa4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Humanize Ai Text Detector",
+      "bundleIdentifier": "com.ai.detector.humanizer.plagiarism.checker",
+      "developerName": "HumanizeAiTextDetector",
+      "version": "1.1.3",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Detect Ai-Generated text, images & videos instantly •Humanize content, check & remove plagiarism & verify originality",
+      "downloadURL": "https://st76471.ispot.cc/ipa/AiDetector-TextHumanizer_v1.1.3%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/AiDetector-TextHumanizer_v1.1.3%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Detect Ai-Generated text, images & videos instantly •Humanize content, check & remove plagiarism & verify originality",
+      "iconURL": "https://delvek.net/img/humanizeaidetector.png",
+      "icon": "https://delvek.net/img/humanizeaidetector.png",
+      "tintColor": "0,255,0",
+      "size": 49941000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/humanizeaidetector1.png",
+        "https://delvek.net/img/!/humanizeaidetector2.png",
+        "https://delvek.net/img/!/humanizeaidetector3.png",
+        "https://delvek.net/img/!/humanizeaidetector4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "iColorama S",
       "bundleIdentifier": "com.talonsodev.fx.iColorama-S",
       "developerName": "iColoramaS",
@@ -453,6 +778,50 @@
         "https://delvek.net/img/!/icoloramas2.png",
         "https://delvek.net/img/!/icoloramas3.png",
         "https://delvek.net/img/!/icoloramas4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "InkLab - Ai Tattoo Generator",
+      "bundleIdentifier": "co.appnation.aitattoogenerator",
+      "developerName": "InkLab",
+      "version": "1.8.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Advanced tattoo design app for generating personalized, high-quality tattoo designs",
+      "downloadURL": "https://st76471.ispot.cc/ipa/InkLab-AiTattooGenerator_v1.8.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/InkLab-AiTattooGenerator_v1.8.0%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Advanced tattoo design app for generating personalized, high-quality tattoo designs",
+      "iconURL": "https://delvek.net/img/inklab.png",
+      "icon": "https://delvek.net/img/inklab.png",
+      "tintColor": "0,255,0",
+      "size": 61611000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/inklab1.png",
+        "https://delvek.net/img/!/inklab2.png",
+        "https://delvek.net/img/!/inklab3.png",
+        "https://delvek.net/img/!/inklab4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "iPadn",
+      "version": "2.3.9",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Search, download & install apps you have on your iPhone/iPad •Support iPhone, iPad, Apple TV & Mac apps, including historical versions & apps that have been removed",
+      "downloadURL": "https://st76471.ispot.cc/ipa/iPadn_v2.3.9_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/iPadn_v2.3.9_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Search, download & install apps you have on your iPhone/iPad •Support iPhone, iPad, Apple TV & Mac apps, including historical versions & apps that have been removed",
+      "iconURL": "https://delvek.net/img/ipadn.png",
+      "icon": "https://delvek.net/img/ipadn.png",
+      "tintColor": "0,255,0",
+      "size": 51410000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/ipadn1.png",
+        "https://delvek.net/img/!/ipadn2.png",
+        "https://delvek.net/img/!/ipadn3.png",
+        "https://delvek.net/img/!/ipadn4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -564,6 +933,27 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "M3U8 Mpjex",
+      "bundleIdentifier": "com.yima.MpjexM3U8",
+      "developerName": "M3U8Mpjex",
+      "version": "2.0.8",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •M3U8 Mpjex is a m3u8 manager app on iOS devices",
+      "downloadURL": "https://st76471.ispot.cc/ipa/M3U8-Mpjex_v2.0.8%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/M3U8-Mpjex_v2.0.8%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •M3U8 Mpjex is a m3u8 manager app on iOS devices",
+      "iconURL": "https://delvek.net/img/m3u8mpjex.png",
+      "icon": "https://delvek.net/img/m3u8mpjex.png",
+      "tintColor": "0,255,0",
+      "size": 5112000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/m3u8mpjex1.png",
+        "https://delvek.net/img/!/m3u8mpjex2.png",
+        "https://delvek.net/img/!/m3u8mpjex3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Mark - Ai Logo Generator",
       "bundleIdentifier": "co.appnation.ailogogenerator",
       "developerName": "Mark",
@@ -638,6 +1028,27 @@
         "https://delvek.net/img/!/momo2.png",
         "https://delvek.net/img/!/momo3.png",
         "https://delvek.net/img/!/momo4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Monet - Ai Image Generator",
+      "bundleIdentifier": "co.appnation.artgenerator",
+      "developerName": "Monet",
+      "version": "4.5.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Ai Image Generator, designed to transform your words into breathtaking art •Powerful tool to unleash your creativity",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Monet_v4.5.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Monet_v4.5.0%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Ai Image Generator, designed to transform your words into breathtaking art •Powerful tool to unleash your creativity",
+      "iconURL": "https://delvek.net/img/monet.png",
+      "icon": "https://delvek.net/img/monet.png",
+      "tintColor": "0,255,0",
+      "size": 86407000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/monet1.png",
+        "https://delvek.net/img/!/monet2.png",
+        "https://delvek.net/img/!/monet3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -730,6 +1141,28 @@
       "size": 141140062,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Nano Magic - Ai Image Generator",
+      "bundleIdentifier": "com.banai.photed.app",
+      "developerName": "NanoMagic",
+      "version": "1.0.6",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •No editing skills required, just upload your photo, choose a style & let Ai work its magic •Fast, detailed & secure",
+      "downloadURL": "https://st76471.ispot.cc/ipa/NanoMagic-AiImageGenerator_v1.0.6%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/NanoMagic-AiImageGenerator_v1.0.6%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •No editing skills required, just upload your photo, choose a style & let Ai work its magic •Fast, detailed & secure",
+      "iconURL": "https://delvek.net/img/nanomagic.png",
+      "icon": "https://delvek.net/img/nanomagic.png",
+      "tintColor": "0,255,0",
+      "size": 23931000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/nanomagic1.png",
+        "https://delvek.net/img/!/nanomagic2.png",
+        "https://delvek.net/img/!/nanomagic3.png",
+        "https://delvek.net/img/!/nanomagic4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "NeoServer",
@@ -851,6 +1284,28 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Pixy - Ai Logo Maker Generator",
+      "bundleIdentifier": "co.plusminusone.background.remover.eraser.photo.pixy",
+      "developerName": "Pixy",
+      "version": "4.6.13",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Pixy is a next-generation Logo Maker that turns your words into professional, unique logos instantly •No templates, no design skills needed, only your imagination & that integrated powerful Ai •if App is crashing disable TweakInjection for this app with Choicy",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Pixy-AiLogoMakerGenerator_v4.6.13%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Pixy-AiLogoMakerGenerator_v4.6.13%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Pixy is a next-generation Logo Maker that turns your words into professional, unique logos instantly •No templates, no design skills needed, only your imagination & that integrated powerful Ai •if App is crashing disable TweakInjection for this app with Choicy",
+      "iconURL": "https://delvek.net/img/pixy.png",
+      "icon": "https://delvek.net/img/pixy.png",
+      "tintColor": "0,255,0",
+      "size": 173997000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/pixy1.png",
+        "https://delvek.net/img/!/pixy2.png",
+        "https://delvek.net/img/!/pixy3.png",
+        "https://delvek.net/img/!/pixy4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Planner 5D - Ai Home Design",
       "bundleIdentifier": "com.planner5d.Planner-5D",
       "developerName": "Planner5D",
@@ -905,6 +1360,27 @@
       "size": 58911025,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "RadarBot Pro",
+      "bundleIdentifier": "com.iteration-mobile.radarbot",
+      "developerName": "RadarBot",
+      "version": "9.50",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •GPS •Real-time alerts Offline detection of speed cameras",
+      "downloadURL": "https://st76471.ispot.cc/ipa/RadarBot_v9.50%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/RadarBot_v9.50%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •GPS •Real-time alerts Offline detection of speed cameras",
+      "iconURL": "https://delvek.net/img/radarbot.png",
+      "icon": "https://delvek.net/img/radarbot.png",
+      "tintColor": "0,255,0",
+      "size": 159402000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/radarbotpro1.png",
+        "https://delvek.net/img/!/radarbotpro2.png",
+        "https://delvek.net/img/!/radarbotpro3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Real Ai - Cartoonize Yourself Ai",
@@ -1080,21 +1556,47 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Spotify (Vitrine 1.0.0 b19)",
+      "name": "Spotify++",
       "bundleIdentifier": "com.spotify.client",
-      "developerName": "@ipavault",
-      "version": "9.2.4",
+      "developerName": "Spotify",
+      "version": "9.2.6",
       "versionDate": "2026-12-06",
-      "versionDescription": "Release 9.2.4",
-      "downloadURL": "https://fastsign.dev/d/w5l6y7en/ipavault/1701-Spotify%209.2.4%20%28Vitrine%201.0.0-b19%29%20%5B@ipavault%5D.ipa",
-      "down": "https://fastsign.dev/d/w5l6y7en/ipavault/1701-Spotify%209.2.4%20%28Vitrine%201.0.0-b19%29%20%5B@ipavault%5D.ipa",
-      "localizedDescription": "@ipavault | 📺 Builds of Spotify 9.2.4 (Vitrine 1.0.0-b19)\n\nBuilds:\n📺 Vitrine 1.0.0-b19 (Patched)\n📺 Vitrine 1.0.0-b19 (No Plugins)\n⚠ Use Spotify Patched build if you use Feather and a Paid Certificate \n⚠ Use Spotify No Plugins build if you use SideStore/AltStore/Sideloadly\nSteps to access Vitrine settings:\n\n1.) Open Spotify 📺\n2.) Tap on your Spotify profile picture on the top corner\n3.) Tap Mod Settings\n4.) Tap on Premium, ads & privacy\n5.) Toggle ON: Hide ads, Hide upsells, Spoof Premium\n6.) Restart Spotify 📺\n✅ Patched\n✅ OpenInSpotify Safari Extension\n✅ Liquid Glass\nRelease Notes\n\nBuild by: @ipavault\n\n📺 Vitrine by MyNameIsJeff (Forked from Spoti.pw 0.21.1) by skopevoj\n🔒 Decrypted by @FastDecryptBot\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1701.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1701.png",
-      "tintColor": "000000",
-      "size": 154154116,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
+      "versionDescription": "•Premium Unlocked •EeveeSpotify Tweak •No Ads •Unlimited Skips •HD Audio",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Spotify%2B%2B_v9.2.6-EeveeSpotify_v7.0.1%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Spotify%2B%2B_v9.2.6-EeveeSpotify_v7.0.1%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •EeveeSpotify Tweak •No Ads •Unlimited Skips •HD Audio",
+      "iconURL": "https://delvek.net/img/spotify2.png",
+      "icon": "https://delvek.net/img/spotify2.png",
+      "tintColor": "0,255,0",
+      "size": 149611000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/spotify1.jpg",
+        "https://delvek.net/img/!/spotify2.jpg",
+        "https://delvek.net/img/!/spotify3.jpg"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Stash - Rule Based Proxy",
+      "bundleIdentifier": "ws.stash.app",
+      "developerName": "Stash-RuleBasedProxy",
+      "version": "5.1.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Stash is a rule-based proxy client with multiple proxy protocol support •Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections & other new features",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Stash_v5.1.0-%28TROLLSTORE%2BiOS27%29_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/Stash_v5.1.0-%28TROLLSTORE%2BiOS27%29_%5BDELvEK%5D.ipa",
+      "localizedDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Stash is a rule-based proxy client with multiple proxy protocol support •Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections & other new features",
+      "iconURL": "https://delvek.net/img/stash.png",
+      "icon": "https://delvek.net/img/stash.png",
+      "tintColor": "0,255,0",
+      "size": 70266000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/stash1.png",
+        "https://delvek.net/img/!/stash2.png",
+        "https://delvek.net/img/!/stash3.png",
+        "https://delvek.net/img/!/stash4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Story Saver - Video Saver",
@@ -1175,6 +1677,27 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "TeraBox Pro",
+      "bundleIdentifier": "com.dubox.drive",
+      "developerName": "TeraBox",
+      "version": "4.30.5",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Cloud storage tool for documents backup •Super-large files sharing & video storage",
+      "downloadURL": "https://st76471.ispot.cc/ipa/TeraBox_v4.30.5%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/TeraBox_v4.30.5%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Cloud storage tool for documents backup •Super-large files sharing & video storage",
+      "iconURL": "https://delvek.net/img/terabox.png",
+      "icon": "https://delvek.net/img/terabox.png",
+      "tintColor": "0,255,0",
+      "size": 267755000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/terabox1.png",
+        "https://delvek.net/img/!/terabox2.png",
+        "https://delvek.net/img/!/terabox3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Threads (ThreadsPulse)",
       "bundleIdentifier": "com.burbn.barcelona",
       "developerName": "@ipavault",
@@ -1209,6 +1732,49 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "VidHub - Video Library Player",
+      "bundleIdentifier": "com.mac.utility.media.hub",
+      "developerName": "VidHub",
+      "version": "3.1.3",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Popular media player, VidHub serves up more than just the ability to play all types of video formats •With extensive media library management & network sharing functionalities",
+      "downloadURL": "https://st76471.ispot.cc/ipa/VidHub_v3.1.3%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/VidHub_v3.1.3%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Popular media player, VidHub serves up more than just the ability to play all types of video formats •With extensive media library management & network sharing functionalities",
+      "iconURL": "https://delvek.net/img/vidhub.png",
+      "icon": "https://delvek.net/img/vidhub.png",
+      "tintColor": "0,255,0",
+      "size": 68049000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/vidhub1.png",
+        "https://delvek.net/img/!/vidhub2.png",
+        "https://delvek.net/img/!/vidhub3.png",
+        "https://delvek.net/img/!/vidhub4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "VivaVideo",
+      "bundleIdentifier": "com.quvideo.XiaoYing",
+      "developerName": "VivaVideo",
+      "version": "9.39.0",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Powerful & easy-to-use video editing app that helps you easily record & show your life",
+      "downloadURL": "https://st76471.ispot.cc/ipa/VivaVideo_v9.39.0%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/VivaVideo_v9.39.0%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Powerful & easy-to-use video editing app that helps you easily record & show your life",
+      "iconURL": "https://delvek.net/img/vivavideo.png",
+      "icon": "https://delvek.net/img/vivavideo.png",
+      "tintColor": "0,255,0",
+      "size": 152210000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/vivavideo1.png",
+        "https://delvek.net/img/!/vivavideo2.png",
+        "https://delvek.net/img/!/vivavideo3.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
       "name": "Wallpapers",
       "bundleIdentifier": "com.ispazio.Wallpapers-Central",
       "developerName": "@blatants",
@@ -1224,6 +1790,72 @@
       "size": 48054344,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "What2WatchAi",
+      "bundleIdentifier": "com.what2watchai.movieapp",
+      "developerName": "What2WatchAi",
+      "version": "2.8",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •What2Watch Ai is the smartest movie & TV show tracker with Ai recommendations that learns your taste to suggest films & series you will actually love",
+      "downloadURL": "https://st76471.ispot.cc/ipa/What2WatchAi_v2.8%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/What2WatchAi_v2.8%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •What2Watch Ai is the smartest movie & TV show tracker with Ai recommendations that learns your taste to suggest films & series you will actually love",
+      "iconURL": "https://delvek.net/img/what2watchai.png",
+      "icon": "https://delvek.net/img/what2watchai.png",
+      "tintColor": "0,255,0",
+      "size": 28219000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/what2watchai1.png",
+        "https://delvek.net/img/!/what2watchai2.png",
+        "https://delvek.net/img/!/what2watchai3.png",
+        "https://delvek.net/img/!/what2watchai4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "Wiro Ai - Ai Video Generator",
+      "bundleIdentifier": "app.wiro.ai",
+      "developerName": "WiroAi",
+      "version": "1.2.3",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•Premium Unlocked •Generate Ai videos, photos, avatars, music & voices •All in one creative Ai app built for creators, influencers & marketers •if App is crashing disable TweakInjection for this app with Choicy",
+      "downloadURL": "https://st76471.ispot.cc/ipa/WiroAi-AiVideoGenerator_v1.2.3%2BPREMiUM.ipa",
+      "down": "https://st76471.ispot.cc/ipa/WiroAi-AiVideoGenerator_v1.2.3%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •Generate Ai videos, photos, avatars, music & voices •All in one creative Ai app built for creators, influencers & marketers •if App is crashing disable TweakInjection for this app with Choicy",
+      "iconURL": "https://delvek.net/img/wiroai.png",
+      "icon": "https://delvek.net/img/wiroai.png",
+      "tintColor": "0,255,0",
+      "size": 26098000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/wiroai1.png",
+        "https://delvek.net/img/!/wiroai2.png",
+        "https://delvek.net/img/!/wiroai3.png",
+        "https://delvek.net/img/!/wiroai4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "WQFiles",
+      "version": "0.9.40",
+      "versionDate": "2026-12-06",
+      "versionDescription": "•WQ Files is a file browser, app data manager & cache cleaner for iOS26 to iOS27 •It reaches other apps & system containers with no jailbreak & no kernel exploit",
+      "downloadURL": "https://st76471.ispot.cc/ipa/WQFiles_v0.9.40_%5BDELvEK%5D.ipa",
+      "down": "https://st76471.ispot.cc/ipa/WQFiles_v0.9.40_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•WQ Files is a file browser, app data manager & cache cleaner for iOS26 to iOS27 •It reaches other apps & system containers with no jailbreak & no kernel exploit",
+      "iconURL": "https://delvek.net/img/wqfiles.png",
+      "icon": "https://delvek.net/img/wqfiles.png",
+      "tintColor": "0,255,0",
+      "size": 2414000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/wqfiles1.png",
+        "https://delvek.net/img/!/wqfiles2.png",
+        "https://delvek.net/img/!/wqfiles3.png",
+        "https://delvek.net/img/!/wqfiles4.png"
+      ],
+      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "رشاقة",
@@ -1940,23 +2572,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "M3U8 Mpjex",
-      "bundleIdentifier": "com.yima.MpjexM3U8",
-      "developerName": "@blatants",
-      "version": "2.0.8",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Release 2.0.8",
-      "downloadURL": "https://fastsign.dev/d/w5l6y7en/blatants/13952-M3U8%20Mpjex%20v2.0.8%20Pro%20Unlocked%20blatant%20Patched.ipa",
-      "down": "https://fastsign.dev/d/w5l6y7en/blatants/13952-M3U8%20Mpjex%20v2.0.8%20Pro%20Unlocked%20blatant%20Patched.ipa",
-      "localizedDescription": "@blatants | M3U8 Mpjex\n\n• Bundle ID: com.yima.MpjexM3U8\n• Updated to: 2.0.8\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Pro Unlocked\n• Tweaked by @blatants\n\n• Note:\nTrollStore/jailbreak only!!\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13952.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13952.png",
-      "tintColor": "000000",
-      "size": 30982087,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "MoviePilotLite",
       "bundleIdentifier": "com.altman.moviepilot",
       "developerName": "singleton-altman",
@@ -2501,23 +3116,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "@ipavault",
-      "version": "0.9.40",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Release 0.9.40",
-      "downloadURL": "https://fastsign.dev/d/w5l6y7en/ipavault/1684-WQFiles%200.9.40.ipa",
-      "down": "https://fastsign.dev/d/w5l6y7en/ipavault/1684-WQFiles%200.9.40.ipa",
-      "localizedDescription": "@ipavault | 📁 WQ Files\n\nWQ Files is a file browser, app data manager and cache cleaner for iOS 27. \"WQ\" stands for worse_query, the sandbox technique it is built on. It reaches other apps' and system containers with no jailbreak and no kernel exploit. \n\nRequires: iOS 27.0 – 27.3 beta 1, or iOS 26.0 – 26.7.2. Tested on iOS 27.0.1, 27.2.1, 26.7.1, and 27.3 beta 1\n⚠️ Not supported on iOS 27.3 beta 2 and later\nTools:\n\nApps: every app with its data size. Back up an app's data, restore the latest backup, clear its data (Documents, Library, tmp), open its folder, or share a backup as a ZIP over AirDrop, Files, Mail and so on.\nCache Cleaner: cache and temp size per app, with search, Select All / None / Large Caches (50 MB+) and crash logs. Long-press an app to jump to its Caches, tmp or data folder.\nFiles: browse, read and share files; each opens in the fitting tool, and Open As switches between them. Saving writes back in place (same inode, owner and attributes). Create folders, import files, rename and delete. Long-press a folder to share it as a ZIP.\nPlist editor: browse dictionaries and arrays, edit values by type (switches for booleans, numbers, text, dates, data as hex), add, delete, rename and reorder. Saves in the file's own format (binary or XML).\nHex viewer and editor: any file size (read in pages), go to offset, find hex bytes or text, overwrite bytes in place. Changed bytes are highlighted until saved; the file size never changes.\nText and images: text is editable, images render, plists can also be edited as XML text.\nLog: everything the app changed, plus the App Group it received.\n⚠  App Groups entitlement required\n Release Notes\n📁 WQ Files by kolbicz\n\nNeed a certificate? 📲\nSupport me on Ko-Fi 😘\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/ipavault/1684.png",
-      "icon": "https://fastsign.dev/tg-icon/ipavault/1684.png",
-      "tintColor": "000000",
-      "size": 2411848,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "红果独立版",
       "bundleIdentifier": "com.ooiua.hongguo.ios",
       "developerName": "OOIUa",
@@ -2886,23 +3484,6 @@
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leshko.tagseditor.png",
       "tintColor": "000000",
       "size": 67411688,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Facebook",
-      "bundleIdentifier": "com.facebook.Facebook",
-      "developerName": "AppTesters IPA Repo",
-      "version": "589.0.0",
-      "versionDate": "2026-12-04",
-      "versionDescription": "Release 589.0.0",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Facebook_589.0.0_Plus_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Facebook_589.0.0_Plus_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Injected with Plus\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.facebook.Facebook.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.facebook.Facebook.png",
-      "tintColor": "000000",
-      "size": 246320527,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -5297,23 +5878,6 @@
         "https://delvek.net/img/!/prayertimesathan3.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Premiere",
-      "bundleIdentifier": "com.adobe.premiere.ios",
-      "developerName": "@blatants",
-      "version": "26.25.0",
-      "versionDate": "2026-12-02",
-      "versionDescription": "Release 26.25.0",
-      "downloadURL": "https://fastsign.dev/d/w5l6y7en/blatants/13855-Adobe_Premiere_Video_Editor_v26_25_0_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/w5l6y7en/blatants/13855-Adobe_Premiere_Video_Editor_v26_25_0_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | Adobe Premiere: Video Editor\n\n• Bundle ID: com.adobe.premiere.ios\n• Updated to: 26.25.0\n• Minimum iOS: 18.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLog in with a random account (switch to the U.S. region if Adobe is blocked). Select the highest plan and click Buy then Cancel and restart the app, you should now have premium.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13855.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13855.png",
-      "tintColor": "000000",
-      "size": 121830287,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "Projeto Grau 2",
@@ -31780,28 +32344,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Filterly - Ai Photo Enhancer",
-      "bundleIdentifier": "com.asanarebel.filterly",
-      "developerName": "Filterly",
-      "version": "3.4.1",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •Transform selfies into share-worthy portraits with Filterly •Use Ai to try hairstyles, preview aging, perfect headshots, or enhance everyday photos quickly & naturally",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Filterly-AiPhotoEnhancer_v3.4.1%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Filterly-AiPhotoEnhancer_v3.4.1%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Transform selfies into share-worthy portraits with Filterly •Use Ai to try hairstyles, preview aging, perfect headshots, or enhance everyday photos quickly & naturally",
-      "iconURL": "https://delvek.net/img/filterly.png",
-      "icon": "https://delvek.net/img/filterly.png",
-      "tintColor": "0,255,0",
-      "size": 33445000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/filterly1.png",
-        "https://delvek.net/img/!/filterly2.png",
-        "https://delvek.net/img/!/filterly3.png",
-        "https://delvek.net/img/!/filterly4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Fing",
       "bundleIdentifier": "overlook.fing",
       "developerName": "Fing",
@@ -31894,28 +32436,6 @@
         "https://delvek.net/img/!/ftpmanagerpro1.png",
         "https://delvek.net/img/!/ftpmanagerpro2.png",
         "https://delvek.net/img/!/ftpmanagerpro3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Gala - Ai Art & Image Generator",
-      "bundleIdentifier": "app.lab.imageai",
-      "developerName": "GalaAi",
-      "version": "2.8.0",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •Transform selfies into fantasy avatars, generate Ai art from text, edit photos with words & redesign your home, all in one app",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Gala-AiArt%26ImageGenerator_v2.8.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Gala-AiArt%26ImageGenerator_v2.8.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Transform selfies into fantasy avatars, generate Ai art from text, edit photos with words & redesign your home, all in one app",
-      "iconURL": "https://delvek.net/img/gala.png",
-      "icon": "https://delvek.net/img/gala.png",
-      "tintColor": "0,255,0",
-      "size": 93443000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/gala1.png",
-        "https://delvek.net/img/!/gala2.png",
-        "https://delvek.net/img/!/gala3.png",
-        "https://delvek.net/img/!/gala4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -32509,27 +33029,6 @@
         "https://delvek.net/img/!/pokps2emulator2.png",
         "https://delvek.net/img/!/pokps2emulator3.png",
         "https://delvek.net/img/!/pokps2emulator4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "RadarBot Pro",
-      "bundleIdentifier": "com.iteration-mobile.radarbot",
-      "developerName": "RadarBot",
-      "version": "9.49",
-      "versionDate": "2026-11-27",
-      "versionDescription": "•Premium Unlocked •GPS •Real-time alerts Offline detection of speed cameras",
-      "downloadURL": "https://st76471.ispot.cc/ipa/RadarBot_v9.49%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/RadarBot_v9.49%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •GPS •Real-time alerts Offline detection of speed cameras",
-      "iconURL": "https://delvek.net/img/radarbot.png",
-      "icon": "https://delvek.net/img/radarbot.png",
-      "tintColor": "0,255,0",
-      "size": 172160000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/radarbotpro1.png",
-        "https://delvek.net/img/!/radarbotpro2.png",
-        "https://delvek.net/img/!/radarbotpro3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -34224,23 +34723,6 @@
       "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iBuilder/icon.webp",
       "tintColor": "000000",
       "size": 42455597,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "iPadn",
-      "bundleIdentifier": "app.local.iPadn",
-      "developerName": "mengangs",
-      "version": "2.3.5",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 2.3.5",
-      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
-      "down": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-lite-unsigned.ipa",
-      "localizedDescription": "在 iPhone 与 iPad 上搜索、下载并安装你已拥有的应用——包括历史版本与已下架应用，支持区域价格比较与原生安装。支持 iPhone、iPad、Apple TV 与 Mac 应用，提供 11 种语言。\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
-      "icon": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iPadn/icon.webp",
-      "tintColor": "000000",
-      "size": 49971723,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -38137,25 +38619,6 @@
       "source": "https://apps.nabzclan.vip/repos/altstore.php"
     },
     {
-      "name": "Gbox",
-      "bundleIdentifier": "com.ncs.gbox",
-      "developerName": "Gbox",
-      "version": "6.2.1",
-      "versionDate": "2026-11-21T00:51:10-05:00",
-      "versionDescription": "Gbox v6.2.1 (4.76 MB) — Sidelix App Store release.",
-      "downloadURL": "https://appstore.sidelix.vip/repos/download/29/app_29_nabzclan_sidelix.ipa",
-      "down": "https://appstore.sidelix.vip/repos/download/29/app_29_nabzclan_sidelix.ipa",
-      "localizedDescription": "App signer",
-      "iconURL": "https://apps.nabzclan.vip/images/1795240787_3874.webp",
-      "icon": "https://apps.nabzclan.vip/images/1795240787_3874.webp",
-      "tintColor": "#2ecc71",
-      "size": 6550371,
-      "screenshotURLs": [
-        "https://apps.nabzclan.vip/images/sliders/1795240551_8420.webp"
-      ],
-      "source": "https://apps.nabzclan.vip/repos/altstore.php"
-    },
-    {
       "name": "Mini Metro+",
       "bundleIdentifier": "com.dinopoloclub.minimetro.arcade",
       "developerName": "Dinosaur Polo Club",
@@ -38539,23 +39002,6 @@
       "icon": "https://fastsign.dev/tg-icon/ipa-dark/1878.png",
       "tintColor": "000000",
       "size": 26605105,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "DaVinci",
-      "bundleIdentifier": "com.hubx.imagination",
-      "developerName": "@blatants",
-      "version": "5.0.12",
-      "versionDate": "2026-11-20",
-      "versionDescription": "Release 5.0.12",
-      "downloadURL": "https://fastsign.dev/d/w5l6y7en/blatants/13618-DaVinci_Image_Generator_AI_v5_0_12_Subscription_Unlocked_blatant.ipa",
-      "down": "https://fastsign.dev/d/w5l6y7en/blatants/13618-DaVinci_Image_Generator_AI_v5_0_12_Subscription_Unlocked_blatant.ipa",
-      "localizedDescription": "@blatants | DaVinci - Image Generator AI\n\n• Bundle ID: com.hubx.imagination\n• Updated to: 5.0.12\n• Minimum iOS: 16.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nWhen you run out of credits go to \"Profile\" > \"Settings\" and click \"Delete Account\"\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://fastsign.dev/tg-icon/blatants/13618.png",
-      "icon": "https://fastsign.dev/tg-icon/blatants/13618.png",
-      "tintColor": "000000",
-      "size": 105957836,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -41236,27 +41682,6 @@
       "size": 65563444,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "TeraBox Pro",
-      "bundleIdentifier": "com.dubox.drive",
-      "developerName": "TeraBox",
-      "version": "4.29.0",
-      "versionDate": "2026-11-13",
-      "versionDescription": "•Premium Unlocked •Cloud storage tool for documents backup •Super-large files sharing & video storage",
-      "downloadURL": "https://st76471.ispot.cc/ipa/TeraBox_v4.29.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/TeraBox_v4.29.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Cloud storage tool for documents backup •Super-large files sharing & video storage",
-      "iconURL": "https://delvek.net/img/terabox.png",
-      "icon": "https://delvek.net/img/terabox.png",
-      "tintColor": "0,255,0",
-      "size": 271667000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/terabox1.png",
-        "https://delvek.net/img/!/terabox2.png",
-        "https://delvek.net/img/!/terabox3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "WhatGDT - Ai Chat Assistant",
@@ -47506,28 +47931,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Nano Magic - Ai Image Generator",
-      "bundleIdentifier": "com.banai.photed.app",
-      "developerName": "NanoMagic",
-      "version": "1.0.5",
-      "versionDate": "2026-10-21",
-      "versionDescription": "•Premium Unlocked •No editing skills required, just upload your photo, choose a style & let Ai work its magic •Fast, detailed & secure",
-      "downloadURL": "https://st76471.ispot.cc/ipa/NanoMagic-AiImageGenerator_v1.0.5%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/NanoMagic-AiImageGenerator_v1.0.5%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •No editing skills required, just upload your photo, choose a style & let Ai work its magic •Fast, detailed & secure",
-      "iconURL": "https://delvek.net/img/nanomagic.png",
-      "icon": "https://delvek.net/img/nanomagic.png",
-      "tintColor": "0,255,0",
-      "size": 15282000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/nanomagic1.png",
-        "https://delvek.net/img/!/nanomagic2.png",
-        "https://delvek.net/img/!/nanomagic3.png",
-        "https://delvek.net/img/!/nanomagic4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Palm",
       "bundleIdentifier": "co.palm.de",
       "developerName": "Distributor: uxp",
@@ -47628,50 +48031,6 @@
         "https://delvek.net/img/!/aileap2.png",
         "https://delvek.net/img/!/aileap3.png",
         "https://delvek.net/img/!/aileap4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Ai Music & Song Maker",
-      "bundleIdentifier": "com.funkymonkeyapps.AIMusic",
-      "developerName": "AiMusic",
-      "version": "2.1.0",
-      "versionDate": "2026-10-20",
-      "versionDescription": "•Premium Unlocked •With just a few taps, you can create your very own rap song with your lyrics in just one minute flat •if App is crashing disable TweakInjection for this app with Choicy",
-      "downloadURL": "https://st76471.ispot.cc/ipa/AiMusic%26SongGenerator_v2.1.0%2BPREMiUM_%5BDELvEK%5D.ipa",
-      "down": "https://st76471.ispot.cc/ipa/AiMusic%26SongGenerator_v2.1.0%2BPREMiUM_%5BDELvEK%5D.ipa",
-      "localizedDescription": "•Premium Unlocked •With just a few taps, you can create your very own rap song with your lyrics in just one minute flat •if App is crashing disable TweakInjection for this app with Choicy",
-      "iconURL": "https://delvek.net/img/aimusic2.png",
-      "icon": "https://delvek.net/img/aimusic2.png",
-      "tintColor": "0,255,0",
-      "size": 55179000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/aimusic-1.png",
-        "https://delvek.net/img/!/aimusic-2.png",
-        "https://delvek.net/img/!/aimusic-3.png",
-        "https://delvek.net/img/!/aimusic-4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Ai Photo Generator & Image",
-      "bundleIdentifier": "com.londonappstudio.AI-Art",
-      "developerName": "AiPhotoGenerator&Image",
-      "version": "1.0.7",
-      "versionDate": "2026-10-20",
-      "versionDescription": "•Premium Unlocked •Turn your words into Ai art •Type a prompt, choose a style & this Ai image generator creates original artwork in seconds •if App is crashing disable TweakInjection for this app with Choicy",
-      "downloadURL": "https://st76471.ispot.cc/ipa/AiImageGenerator%26Creator_v1.0.7%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/AiImageGenerator%26Creator_v1.0.7%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Turn your words into Ai art •Type a prompt, choose a style & this Ai image generator creates original artwork in seconds •if App is crashing disable TweakInjection for this app with Choicy",
-      "iconURL": "https://delvek.net/img/aiimagegenerator.png",
-      "icon": "https://delvek.net/img/aiimagegenerator.png",
-      "tintColor": "0,255,0",
-      "size": 40088000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/aiimagegenerator1.png",
-        "https://delvek.net/img/!/aiimagegenerator2.png",
-        "https://delvek.net/img/!/aiimagegenerator3.png",
-        "https://delvek.net/img/!/aiimagegenerator4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -47896,28 +48255,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Dora - Ai Video Generator",
-      "bundleIdentifier": "com.smartwidgetlabs.aiart",
-      "developerName": "DoraAi",
-      "version": "3.4.4",
-      "versionDate": "2026-10-20",
-      "versionDescription": "•Premium Unlocked •Create Ai photos & videos in seconds •Turn text into stunning visuals, animations & viral content with this all-in-one Ai generator •if App is crashing disable TweakInjection for this app with Choicy",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Dora-AiVideoGenerator_v3.4.4%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Dora-AiVideoGenerator_v3.4.4%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Create Ai photos & videos in seconds •Turn text into stunning visuals, animations & viral content with this all-in-one Ai generator •if App is crashing disable TweakInjection for this app with Choicy",
-      "iconURL": "https://delvek.net/img/dora.png",
-      "icon": "https://delvek.net/img/dora.png",
-      "tintColor": "0,255,0",
-      "size": 107743000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/dora1.png",
-        "https://delvek.net/img/!/dora2.png",
-        "https://delvek.net/img/!/dora3.png",
-        "https://delvek.net/img/!/dora4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "DzBrowser",
       "bundleIdentifier": "com.dz2aj.dzbrowser",
       "developerName": "DzMoha",
@@ -48090,28 +48427,6 @@
         "https://delvek.net/img/!/hex2.png",
         "https://delvek.net/img/!/hex3.png",
         "https://delvek.net/img/!/hex4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Hexa - Ai Art Generator & Logo",
-      "bundleIdentifier": "com.superapplabs.logolab",
-      "developerName": "Hexa",
-      "version": "3.1.0",
-      "versionDate": "2026-10-20",
-      "versionDescription": "•Premium Unlocked •Ultimate Ai-powered design app for effortlessly crafting logos, tattoos, signatures, book covers & more •if App is crashing disable TweakInjection for this app with Choicy",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Hexa-AiArtGenerator%26Logo_v3.1.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Hexa-AiArtGenerator%26Logo_v3.1.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Ultimate Ai-powered design app for effortlessly crafting logos, tattoos, signatures, book covers & more •if App is crashing disable TweakInjection for this app with Choicy",
-      "iconURL": "https://delvek.net/img/hexa.png",
-      "icon": "https://delvek.net/img/hexa.png",
-      "tintColor": "0,255,0",
-      "size": 58681000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/hexa1.png",
-        "https://delvek.net/img/!/hexa2.png",
-        "https://delvek.net/img/!/hexa3.png",
-        "https://delvek.net/img/!/hexa4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -48414,28 +48729,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Pixy - Ai Logo Maker Generator",
-      "bundleIdentifier": "co.plusminusone.background.remover.eraser.photo.pixy",
-      "developerName": "Pixy",
-      "version": "4.6.11",
-      "versionDate": "2026-10-20",
-      "versionDescription": "•Premium Unlocked •Pixy is a next-generation Logo Maker that turns your words into professional, unique logos instantly •No templates, no design skills needed, only your imagination & that integrated powerful Ai •if App is crashing disable TweakInjection for this app with Choicy",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Pixy-AiLogoMakerGenerator_v4.6.11%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Pixy-AiLogoMakerGenerator_v4.6.11%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Pixy is a next-generation Logo Maker that turns your words into professional, unique logos instantly •No templates, no design skills needed, only your imagination & that integrated powerful Ai •if App is crashing disable TweakInjection for this app with Choicy",
-      "iconURL": "https://delvek.net/img/pixy.png",
-      "icon": "https://delvek.net/img/pixy.png",
-      "tintColor": "0,255,0",
-      "size": 168927000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/pixy1.png",
-        "https://delvek.net/img/!/pixy2.png",
-        "https://delvek.net/img/!/pixy3.png",
-        "https://delvek.net/img/!/pixy4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Raven - Photo Scan & Colorize",
       "bundleIdentifier": "com.ahmetserdarkaradeniz.ravenscanner",
       "developerName": "Raven",
@@ -48629,28 +48922,6 @@
         "https://delvek.net/img/!/wipr-2.png",
         "https://delvek.net/img/!/wipr-3.png",
         "https://delvek.net/img/!/wipr-4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Wiro Ai - Ai Video Generator",
-      "bundleIdentifier": "app.wiro.ai",
-      "developerName": "WiroAi",
-      "version": "1.2.1",
-      "versionDate": "2026-10-20",
-      "versionDescription": "•Premium Unlocked •Generate Ai videos, photos, avatars, music & voices •All in one creative Ai app built for creators, influencers & marketers •if App is crashing disable TweakInjection for this app with Choicy",
-      "downloadURL": "https://st76471.ispot.cc/ipa/WiroAi-AiVideoGenerator_v1.2.1%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/WiroAi-AiVideoGenerator_v1.2.1%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Generate Ai videos, photos, avatars, music & voices •All in one creative Ai app built for creators, influencers & marketers •if App is crashing disable TweakInjection for this app with Choicy",
-      "iconURL": "https://delvek.net/img/wiroai.png",
-      "icon": "https://delvek.net/img/wiroai.png",
-      "tintColor": "0,255,0",
-      "size": 89827000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/wiroai1.png",
-        "https://delvek.net/img/!/wiroai2.png",
-        "https://delvek.net/img/!/wiroai3.png",
-        "https://delvek.net/img/!/wiroai4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -49479,28 +49750,6 @@
       "size": 14753154,
       "screenshotURLs": [],
       "source": "https://repo.owo.network/"
-    },
-    {
-      "name": "Downlodr - All Video Saver",
-      "bundleIdentifier": "com.downlodr.video",
-      "developerName": "Downlodr",
-      "version": "1.2.20",
-      "versionDate": "2026-10-15",
-      "versionDescription": "•Premium Unlocked •Download & save any video in HD •Fast, simple & free •Supports reels, stories, MP4 & offline playback •No login needed",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Downlodr-AllVideoSaver_v1.2.20%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Downlodr-AllVideoSaver_v1.2.20%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Download & save any video in HD •Fast, simple & free •Supports reels, stories, MP4 & offline playback •No login needed",
-      "iconURL": "https://delvek.net/img/downlodr.png",
-      "icon": "https://delvek.net/img/downlodr.png",
-      "tintColor": "0,255,0",
-      "size": 74543000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/downlodr1.png",
-        "https://delvek.net/img/!/downlodr2.png",
-        "https://delvek.net/img/!/downlodr3.png",
-        "https://delvek.net/img/!/downlodr4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Field Calc - GPS Area Measure",
@@ -51085,28 +51334,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Stash - Rule Based Proxy",
-      "bundleIdentifier": "ws.stash.app",
-      "developerName": "Stash-RuleBasedProxy",
-      "version": "3.6.0",
-      "versionDate": "2026-10-05",
-      "versionDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Stash is a rule-based proxy client with multiple proxy protocol support •Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections & other new features",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Stash_v3.6.0-TF1194-%28TROLLSTORE%2BiOS27%29_%5BDELvEK%5D.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Stash_v3.6.0-TF1194-%28TROLLSTORE%2BiOS27%29_%5BDELvEK%5D.ipa",
-      "localizedDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Stash is a rule-based proxy client with multiple proxy protocol support •Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections & other new features",
-      "iconURL": "https://delvek.net/img/stash.png",
-      "icon": "https://delvek.net/img/stash.png",
-      "tintColor": "0,255,0",
-      "size": 77463000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/stash1.png",
-        "https://delvek.net/img/!/stash2.png",
-        "https://delvek.net/img/!/stash3.png",
-        "https://delvek.net/img/!/stash4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Video Remover - Storage Cleaner",
       "bundleIdentifier": "jp.shunsuke-osawa.VideoRemover",
       "developerName": "VideoRemover-StorageCleaner",
@@ -51941,28 +52168,6 @@
         "https://delvek.net/img/!/babbel2.png",
         "https://delvek.net/img/!/babbel3.png",
         "https://delvek.net/img/!/babbel4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Bananai - Ai Photo Editor",
-      "bundleIdentifier": "com.mwm.bananai",
-      "developerName": "BananAi",
-      "version": "1.4.0",
-      "versionDate": "2026-09-16",
-      "versionDescription": "•Premium Unlocked •Bananai makes photo editing magical & effortless •Turn your photos into masterpieces with just your voice •Describe your vision & watch your images transform instantly",
-      "downloadURL": "https://st76471.ispot.cc/ipa/BananAi_v1.4.0%2BPREMiUM_%5BDELvEK%5D.ipa",
-      "down": "https://st76471.ispot.cc/ipa/BananAi_v1.4.0%2BPREMiUM_%5BDELvEK%5D.ipa",
-      "localizedDescription": "•Premium Unlocked •Bananai makes photo editing magical & effortless •Turn your photos into masterpieces with just your voice •Describe your vision & watch your images transform instantly",
-      "iconURL": "https://delvek.net/img/bananai.png",
-      "icon": "https://delvek.net/img/bananai.png",
-      "tintColor": "0,255,0",
-      "size": 90863000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/bananai0.png",
-        "https://delvek.net/img/!/bananai1.png",
-        "https://delvek.net/img/!/bananai2.png",
-        "https://delvek.net/img/!/bananai3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -55342,27 +55547,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "Blur Video",
-      "bundleIdentifier": "hhp.BlurVideo",
-      "developerName": "BlurVideo",
-      "version": "2.10.0",
-      "versionDate": "2026-08-29",
-      "versionDescription": "•Premium Unlocked •Powerful iOS application that allows you to add stunning blur effects to your videos with just a few taps",
-      "downloadURL": "https://st76471.ispot.cc/ipa/BlurVideo_v2.10.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/BlurVideo_v2.10.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Powerful iOS application that allows you to add stunning blur effects to your videos with just a few taps",
-      "iconURL": "https://delvek.net/img/blurvideo2.png",
-      "icon": "https://delvek.net/img/blurvideo2.png",
-      "tintColor": "0,255,0",
-      "size": 21327000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/blurvideo-1.png",
-        "https://delvek.net/img/!/blurvideo-2.png",
-        "https://delvek.net/img/!/blurvideo-3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Dog Scan - Breed Identifier",
       "bundleIdentifier": "com.jarustudios.DogBreed",
       "developerName": "DogScan",
@@ -55425,28 +55609,6 @@
         "https://delvek.net/img/!/gpsmeasure2.png",
         "https://delvek.net/img/!/gpsmeasure3.png",
         "https://delvek.net/img/!/gpsmeasure4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Humanize Ai Text Detector",
-      "bundleIdentifier": "com.ai.detector.humanizer.plagiarism.checker",
-      "developerName": "HumanizeAiTextDetector",
-      "version": "1.1.0",
-      "versionDate": "2026-08-29",
-      "versionDescription": "•Premium Unlocked •Detect Ai-Generated text, images & videos instantly •Humanize content, check & remove plagiarism & verify originality",
-      "downloadURL": "https://st76471.ispot.cc/ipa/AiDetector-TextHumanizer_v1.1.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/AiDetector-TextHumanizer_v1.1.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Detect Ai-Generated text, images & videos instantly •Humanize content, check & remove plagiarism & verify originality",
-      "iconURL": "https://delvek.net/img/humanizeaidetector.png",
-      "icon": "https://delvek.net/img/humanizeaidetector.png",
-      "tintColor": "0,255,0",
-      "size": 38420000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/humanizeaidetector1.png",
-        "https://delvek.net/img/!/humanizeaidetector2.png",
-        "https://delvek.net/img/!/humanizeaidetector3.png",
-        "https://delvek.net/img/!/humanizeaidetector4.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -56007,27 +56169,6 @@
         "https://delvek.net/img/!/weatherpro1.png",
         "https://delvek.net/img/!/weatherpro2.png",
         "https://delvek.net/img/!/weatherpro3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "VivaVideo",
-      "bundleIdentifier": "com.quvideo.XiaoYing",
-      "developerName": "VivaVideo",
-      "version": "9.38.0",
-      "versionDate": "2026-08-22",
-      "versionDescription": "•Premium Unlocked •Powerful & easy-to-use video editing app that helps you easily record & show your life",
-      "downloadURL": "https://st76471.ispot.cc/ipa/VivaVideo_v9.38.0%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/VivaVideo_v9.38.0%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Powerful & easy-to-use video editing app that helps you easily record & show your life",
-      "iconURL": "https://delvek.net/img/vivavideo.png",
-      "icon": "https://delvek.net/img/vivavideo.png",
-      "tintColor": "0,255,0",
-      "size": 163580000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/vivavideo1.png",
-        "https://delvek.net/img/!/vivavideo2.png",
-        "https://delvek.net/img/!/vivavideo3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -62110,28 +62251,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "What2WatchAi",
-      "bundleIdentifier": "com.what2watchai.movieapp",
-      "developerName": "What2WatchAi",
-      "version": "2.6",
-      "versionDate": "2026-06-26",
-      "versionDescription": "•Premium Unlocked •What2Watch Ai is the smartest movie & TV show tracker with Ai recommendations that learns your taste to suggest films & series you will actually love",
-      "downloadURL": "https://st76471.ispot.cc/ipa/What2WatchAi_v2.6%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/What2WatchAi_v2.6%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •What2Watch Ai is the smartest movie & TV show tracker with Ai recommendations that learns your taste to suggest films & series you will actually love",
-      "iconURL": "https://delvek.net/img/what2watchai.png",
-      "icon": "https://delvek.net/img/what2watchai.png",
-      "tintColor": "0,255,0",
-      "size": 31731000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/what2watchai1.png",
-        "https://delvek.net/img/!/what2watchai2.png",
-        "https://delvek.net/img/!/what2watchai3.png",
-        "https://delvek.net/img/!/what2watchai4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "YacynTV",
       "bundleIdentifier": "com.tv.timeline",
       "developerName": "YacynTV",
@@ -65380,28 +65499,6 @@
       "size": 17963367,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Filmora - Ai Video Editor & Maker",
-      "bundleIdentifier": "com.wondershare.FilmoraGoo",
-      "developerName": "FilmoraAi",
-      "version": "15.5.50",
-      "versionDate": "2026-06-19",
-      "versionDescription": "•Premium Unlocked •Easy-to-use video editor & movie maker with features & tons of ways to be creative •Ai tools included",
-      "downloadURL": "https://st76471.ispot.cc/ipa/FilmoraPro_v15.5.50%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/FilmoraPro_v15.5.50%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Easy-to-use video editor & movie maker with features & tons of ways to be creative •Ai tools included",
-      "iconURL": "https://delvek.net/img/filmorapro.png",
-      "icon": "https://delvek.net/img/filmorapro.png",
-      "tintColor": "0,255,0",
-      "size": 394933000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/filmoraai1.png",
-        "https://delvek.net/img/!/filmoraai2.png",
-        "https://delvek.net/img/!/filmoraai3.png",
-        "https://delvek.net/img/!/filmoraai4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
     },
     {
       "name": "Hiddify Proxy & VPN",
@@ -70555,28 +70652,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "InkLab - Ai Tattoo Generator",
-      "bundleIdentifier": "co.appnation.aitattoogenerator",
-      "developerName": "InkLab",
-      "version": "1.7.4",
-      "versionDate": "2026-06-07",
-      "versionDescription": "•Premium Unlocked •Advanced tattoo design app for generating personalized, high-quality tattoo designs",
-      "downloadURL": "https://st76471.ispot.cc/ipa/InkLab-AiTattooGenerator_v1.7.4%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/InkLab-AiTattooGenerator_v1.7.4%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Advanced tattoo design app for generating personalized, high-quality tattoo designs",
-      "iconURL": "https://delvek.net/img/inklab.png",
-      "icon": "https://delvek.net/img/inklab.png",
-      "tintColor": "0,255,0",
-      "size": 55639000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/inklab1.png",
-        "https://delvek.net/img/!/inklab2.png",
-        "https://delvek.net/img/!/inklab3.png",
-        "https://delvek.net/img/!/inklab4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Instant Prompter - Teleprompter",
       "bundleIdentifier": "com.jarustudios.Teleprompter",
       "developerName": "InstantPrompter",
@@ -71334,27 +71409,6 @@
         "https://delvek.net/img/!/logomakerai2.png",
         "https://delvek.net/img/!/logomakerai3.png",
         "https://delvek.net/img/!/logomakerai4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Monet - Ai Image Generator",
-      "bundleIdentifier": "co.appnation.artgenerator",
-      "developerName": "Monet",
-      "version": "4.3.2",
-      "versionDate": "2026-06-06",
-      "versionDescription": "•Premium Unlocked •Ai Image Generator, designed to transform your words into breathtaking art •Powerful tool to unleash your creativity",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Monet_v4.3.2%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Monet_v4.3.2%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Ai Image Generator, designed to transform your words into breathtaking art •Powerful tool to unleash your creativity",
-      "iconURL": "https://delvek.net/img/monet.png",
-      "icon": "https://delvek.net/img/monet.png",
-      "tintColor": "0,255,0",
-      "size": 100033000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/monet1.png",
-        "https://delvek.net/img/!/monet2.png",
-        "https://delvek.net/img/!/monet3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -111854,23 +111908,6 @@
       "source": "https://web.archive.org/web/20250310010244if_/https://repo.realmzer.xyz/"
     },
     {
-      "name": "VidHub",
-      "bundleIdentifier": "com.mac.utility.media.hub",
-      "developerName": "ipaomtk.com",
-      "version": "3.1.2",
-      "versionDate": "2024-11-03",
-      "versionDescription": "Release 3.1.2",
-      "downloadURL": "https://file.ipaomtk.com/VidHub%20-Video%20Library%20Player/VidHub-IPAOMTK.COM.ipa",
-      "down": "https://file.ipaomtk.com/VidHub%20-Video%20Library%20Player/VidHub-IPAOMTK.COM.ipa",
-      "localizedDescription": "Tweaks: SatellaJailed\n\nipaomtk.com | VidHub – Video Library & Player on iOS VidHub – Video Library & Player on iOS is designed for users who want complete control over their personal video collections without relying on streaming platforms. From the first use, the app feels refined and purpose-driven, focusing on organization, playback quality, and ease of access. On iPhone, […]\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://ipaomtk.com/wp-content/uploads/2024/11/VidHub-Video-Library-038-Player.webp",
-      "icon": "https://ipaomtk.com/wp-content/uploads/2024/11/VidHub-Video-Library-038-Player.webp",
-      "tintColor": "000000",
-      "size": 104479264,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Artemis",
       "bundleIdentifier": "com.github.auties00.artemis",
       "developerName": "Auties00",
@@ -120474,9 +120511,9 @@
   "news": [
     {
       "title": "Repo Auto-Updated",
-      "identifier": "update-1796587913",
+      "identifier": "update-1796610180",
       "caption": "Updated with 6559 unique sideloadable apps",
-      "date": "2026-12-06T20:11:53Z",
+      "date": "2026-12-07T02:23:00Z",
       "tintColor": "#007AFF"
     }
   ]
