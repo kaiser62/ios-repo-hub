@@ -6,8 +6,42 @@
   "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/icon.png",
   "website": "https://kaiser62.github.io/ios-repo-hub/",
   "version": "2.0.0",
-  "updated": "2026-12-13T05:53:22Z",
+  "updated": "2026-12-13T21:10:53Z",
   "apps": [
+    {
+      "name": "Boostcamp",
+      "bundleIdentifier": "com.bpmhealth.boostfitness",
+      "developerName": "Community Developer",
+      "version": "272",
+      "versionDate": "2026-12-14",
+      "versionDescription": "Release 272",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Boostcamp_272_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/Boostcamp_272_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
+      "tintColor": "#007AFF",
+      "size": 103407452,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
+      "name": "FitnessOnline",
+      "bundleIdentifier": "com.aiti.FitnessOnline",
+      "developerName": "Community Developer",
+      "version": "1.34.0",
+      "versionDate": "2026-12-14",
+      "versionDescription": "Release 1.34.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FitnessOnline_1.34.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/FitnessOnline_1.34.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
+      "tintColor": "#007AFF",
+      "size": 125382624,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
     {
       "name": "Action",
       "bundleIdentifier": "com.future.kapi",
@@ -279,6 +313,23 @@
       "size": 216701502,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Busuu",
+      "bundleIdentifier": "com.busuu.english.app",
+      "developerName": "Community Developer",
+      "version": "30.36.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 30.36.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Busuu_30.36.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Busuu_30.36.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
+      "tintColor": "#007AFF",
+      "size": 195561648,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Camlo",
@@ -568,6 +619,23 @@
       "size": 111660179,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "fGet",
+      "bundleIdentifier": "com.penguinbit.fastdownload",
+      "developerName": "Community Developer",
+      "version": "1.8.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 1.8.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/fGet_1.8.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/fGet_1.8.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
+      "tintColor": "#007AFF",
+      "size": 19885371,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Finch",
@@ -893,6 +961,23 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
+      "name": "Moovit",
+      "bundleIdentifier": "com.tranzmate.tranzmate1",
+      "developerName": "Community Developer",
+      "version": "5.207.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 5.207.0",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Moovit_5.207.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Moovit_5.207.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
+      "tintColor": "#007AFF",
+      "size": 125484910,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Open",
       "bundleIdentifier": "com.o-p-e-n.open",
       "developerName": "@Sa1y0miii",
@@ -959,6 +1044,23 @@
       "size": 75289327,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Picsart",
+      "bundleIdentifier": "com.picsart.studio",
+      "developerName": "Community Developer",
+      "version": "31.4",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 31.4",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Picsart_31.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Picsart_31.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
+      "tintColor": "#007AFF",
+      "size": 143028984,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "PixAP",
@@ -1097,6 +1199,23 @@
       "source": "https://repository.apptesters.org"
     },
     {
+      "name": "SimplyGuitar",
+      "bundleIdentifier": "com.joytunes.SimplyGuitar",
+      "developerName": "Community Developer",
+      "version": "10.33",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 10.33",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/SimplyGuitar_10.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/SimplyGuitar_10.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.SimplyGuitar.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.SimplyGuitar.png",
+      "tintColor": "#007AFF",
+      "size": 157769411,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
+    },
+    {
       "name": "Slopes",
       "bundleIdentifier": "com.consumedbycode.slopes",
       "developerName": "AppTesters IPA Repo",
@@ -1146,6 +1265,23 @@
       "size": 250488002,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "Splice",
+      "bundleIdentifier": "com.path36.SpliceFree",
+      "developerName": "Community Developer",
+      "version": "4.28.76",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 4.28.76",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Splice_4.28.76_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Splice_4.28.76_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.path36.SpliceFree.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.path36.SpliceFree.png",
+      "tintColor": "#007AFF",
+      "size": 106628277,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "Swift C001APK",
@@ -1350,6 +1486,23 @@
       "size": 1138249,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
+    },
+    {
+      "name": "WeatherLive",
+      "bundleIdentifier": "com.apalonapps.wlf",
+      "developerName": "Community Developer",
+      "version": "7.24.46",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Release 7.24.46",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/WeatherLive_7.24.46_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/WeatherLive_7.24.46_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wlf.png",
+      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.wlf.png",
+      "tintColor": "#007AFF",
+      "size": 179559227,
+      "screenshotURLs": [],
+      "source": "https://repository.apptesters.org"
     },
     {
       "name": "WQ Files",
@@ -13903,23 +14056,6 @@
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/10/4b/d1104b01-a694-098e-0957-c73aeff127cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.png",
       "tintColor": "000000",
       "size": 122062911,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Boostcamp",
-      "bundleIdentifier": "com.bpmhealth.boostfitness",
-      "developerName": "AppTesters IPA Repo",
-      "version": "271",
-      "versionDate": "2026-12-11",
-      "versionDescription": "Release 271",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Boostcamp_271_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Boostcamp_271_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "@blatants | Boostcamp: Workout Tracker\n\n• Bundle ID: com.bpmhealth.boostfitness\n• Updated to: 271\n• Minimum iOS: 15.1\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
-      "tintColor": "000000",
-      "size": 101391638,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -29258,23 +29394,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Picsart",
-      "bundleIdentifier": "com.picsart.studio",
-      "developerName": "AppTesters IPA Repo",
-      "version": "31.2.4",
-      "versionDate": "2026-12-11",
-      "versionDescription": "Release 31.2.4",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Picsart_31.2.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/Picsart_31.2.4_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "@blatants | Picsart AI Photo Editor, Video\n\n• Bundle ID: com.picsart.studio\n• Updated to: 31.2.4\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.picsart.studio.png",
-      "tintColor": "000000",
-      "size": 131732307,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Pictonico!",
       "bundleIdentifier": "com.nintendo.zana",
       "developerName": "Nintendo Co., Ltd.",
@@ -41287,23 +41406,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Moovit",
-      "bundleIdentifier": "com.tranzmate.tranzmate1",
-      "developerName": "AppTesters IPA Repo",
-      "version": "5.206.1",
-      "versionDate": "2026-12-07",
-      "versionDescription": "Release 5.206.1",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Moovit_5.206.1_Premium_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Moovit_5.206.1_Premium_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "@blatants | Moovit: Bus & Transit Tracker\n\n• Bundle ID: com.tranzmate.tranzmate1\n• Updated to: 5.206.1\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Moovit+ Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
-      "tintColor": "000000",
-      "size": 125479094,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Muse - Reels Video Editor",
       "bundleIdentifier": "com.bigrowth.templates",
       "developerName": "Muse",
@@ -43093,23 +43195,6 @@
       "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/reels-maker-one.png",
       "tintColor": "000000",
       "size": 132379648,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "Busuu",
-      "bundleIdentifier": "com.busuu.english.app",
-      "developerName": "AppTesters IPA Repo",
-      "version": "30.35.0",
-      "versionDate": "2026-12-04",
-      "versionDescription": "Release 30.35.0",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Busuu_30.35.0_Premium_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Busuu_30.35.0_Premium_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Injected with Premium\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.busuu.english.app.png",
-      "tintColor": "000000",
-      "size": 194874197,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -45208,27 +45293,6 @@
         "https://delvek.net/img/!/videocompress2.png",
         "https://delvek.net/img/!/videocompress3.png",
         "https://delvek.net/img/!/videocompress4.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "Weather Live° - Local Forecast",
-      "bundleIdentifier": "com.apalonapps.wlf",
-      "developerName": "WeatherLive",
-      "version": "7.24.45",
-      "versionDate": "2026-12-01",
-      "versionDescription": "•Premium Unlocked •Activities is easier than ever before, simply choose the weather parameters you want to track, which layout you prefer & view your customized weather forecast",
-      "downloadURL": "https://st76471.ispot.cc/ipa/WeatherLive_v7.24.45%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/WeatherLive_v7.24.45%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Activities is easier than ever before, simply choose the weather parameters you want to track, which layout you prefer & view your customized weather forecast",
-      "iconURL": "https://delvek.net/img/weatherlive.png",
-      "icon": "https://delvek.net/img/weatherlive.png",
-      "tintColor": "0,255,0",
-      "size": 179329000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/weatherlive1.png",
-        "https://delvek.net/img/!/weatherlive2.png",
-        "https://delvek.net/img/!/weatherlive3.png"
       ],
       "source": "https://delvek.net/repo.json"
     },
@@ -57086,23 +57150,6 @@
       "source": "https://delvek.net/repo.json"
     },
     {
-      "name": "FitnessOnline",
-      "bundleIdentifier": "com.aiti.FitnessOnline",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.33.0",
-      "versionDate": "2026-11-27",
-      "versionDescription": "Release 1.33.0",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/FitnessOnline_1.33.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/FitnessOnline_1.33.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "@blatants | Fitness App: Gym Workout Plan\n\n• Bundle ID: com.aiti.FitnessOnline\n• Updated to: 1.33.0\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiti.FitnessOnline.png",
-      "tintColor": "000000",
-      "size": 124916151,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
       "name": "Framed",
       "bundleIdentifier": "com.frameapp.photo",
       "developerName": "@Sa1y0miii",
@@ -58980,23 +59027,6 @@
         "https://delvek.net/img/!/sidekite4.png"
       ],
       "source": "https://delvek.net/repo.json"
-    },
-    {
-      "name": "SimplyGuitar",
-      "bundleIdentifier": "com.joytunes.SimplyGuitar",
-      "developerName": "AppTesters IPA Repo",
-      "version": "10.32.2",
-      "versionDate": "2026-11-24",
-      "versionDescription": "Release 10.32.2",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/SimplyGuitar_10.32.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/SimplyGuitar_10.32.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "@blatants | Simply Guitar - Learn Guitar\n\n• Bundle ID: com.joytunes.SimplyGuitar\n• Updated to: 10.32.2\n• Minimum iOS: 15.0\n• Patched\n• Modifier: Subscription Unlocked\n• Tweaked by @blatants\n\n• Note:\nLogin with your account and restart the app once to activate the subscription.\n\nッ JB Repo | ♡ Support | ⊕ Buy a cert\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.SimplyGuitar.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.SimplyGuitar.png",
-      "tintColor": "000000",
-      "size": 158975348,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
     },
     {
       "name": "SlideShow",
@@ -62908,27 +62938,6 @@
       "source": "https://fastsign.dev/repo.json"
     },
     {
-      "name": "Splice",
-      "bundleIdentifier": "com.path36.SpliceFree",
-      "developerName": "Splice",
-      "version": "4.28.75",
-      "versionDate": "2026-11-16",
-      "versionDescription": "•Premium Unlocked •Simple yet powerful video editor •Splice makes it easy to create fully customized, professional-looking videos on iOS",
-      "downloadURL": "https://st76471.ispot.cc/ipa/Splice_v4.28.75%2BPREMiUM.ipa",
-      "down": "https://st76471.ispot.cc/ipa/Splice_v4.28.75%2BPREMiUM.ipa",
-      "localizedDescription": "•Premium Unlocked •Simple yet powerful video editor •Splice makes it easy to create fully customized, professional-looking videos on iOS",
-      "iconURL": "https://delvek.net/img/splice.png",
-      "icon": "https://delvek.net/img/splice.png",
-      "tintColor": "0,255,0",
-      "size": 106412000,
-      "screenshotURLs": [
-        "https://delvek.net/img/!/splice1.png",
-        "https://delvek.net/img/!/splice2.png",
-        "https://delvek.net/img/!/splice3.png"
-      ],
-      "source": "https://delvek.net/repo.json"
-    },
-    {
       "name": "Swiftgram v11.2",
       "bundleIdentifier": "app.swiftgram.ios112",
       "developerName": "Akentech Ltd",
@@ -64286,23 +64295,6 @@
       "icon": "https://raw.githubusercontent.com/PojavLauncherTeam/PojavLauncher_iOS/main/Natives/Assets.xcassets/AppIcon-Dark.appiconset/AppIcon-Dark_1024x1024.png",
       "tintColor": "000000",
       "size": 108175347,
-      "screenshotURLs": [],
-      "source": "https://fastsign.dev/repo.json"
-    },
-    {
-      "name": "fGet",
-      "bundleIdentifier": "com.penguinbit.fastdownload",
-      "developerName": "AppTesters IPA Repo",
-      "version": "1.7.4",
-      "versionDate": "2026-11-09",
-      "versionDescription": "Release 1.7.4",
-      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/fGet_1.7.4_Pro_@thisismanpreets_apptesters.org.ipa",
-      "down": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/fGet_1.7.4_Pro_@thisismanpreets_apptesters.org.ipa",
-      "localizedDescription": "Injected with Pro\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
-      "icon": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.penguinbit.fastdownload.png",
-      "tintColor": "000000",
-      "size": 19842502,
       "screenshotURLs": [],
       "source": "https://fastsign.dev/repo.json"
     },
@@ -138431,9 +138423,9 @@
   "news": [
     {
       "title": "Repo Auto-Updated",
-      "identifier": "update-1797141202",
+      "identifier": "update-1797196253",
       "caption": "Updated with 7604 unique sideloadable apps",
-      "date": "2026-12-13T05:53:22Z",
+      "date": "2026-12-13T21:10:53Z",
       "tintColor": "#007AFF"
     }
   ]
