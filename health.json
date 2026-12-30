@@ -1,74 +1,173 @@
 {
-  "testedAt": "2026-12-29T23:19:18Z",
+  "testedAt": "2026-12-30T05:45:45Z",
   "sampleSize": 500,
-  "aliveCount": 488,
-  "deadCount": 12,
-  "alivePercentage": 97.6,
-  "avgLatencyMs": 300,
-  "totalRepositoryApps": 5147,
+  "aliveCount": 477,
+  "deadCount": 23,
+  "alivePercentage": 95.4,
+  "avgLatencyMs": 313,
+  "totalRepositoryApps": 5286,
   "recentDead": [
     {
-      "name": "BH Twitter",
-      "bundleIdentifier": "com.atebits.Tweetie1",
-      "url": "https://cdn.omnidev.org/BH_Twitter_sideloaded_IPA_Edit-pN.ipa",
-      "alive": false,
-      "statusCode": 403,
-      "error": "HTTP Error 403: Forbidden",
-      "latencyMs": 152
-    },
-    {
-      "name": "DynamicCowTS",
-      "bundleIdentifier": "com.matteozappia.DynamicCowTS",
-      "url": "https://web.archive.org/web/20240828174035/https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-22-2023/DynamicCowTS.ipa",
+      "name": "Friday Night Funkin: FPS Plus 6.2.1",
+      "bundleIdentifier": "com.Rozebud.FPSPlus621",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Funkin_FPS_Plus-PA.ipa",
       "alive": false,
       "statusCode": 0,
       "error": "<urlopen error timed out>",
-      "latencyMs": 8054
+      "latencyMs": 8086
     },
     {
-      "name": "InstaSpring",
-      "bundleIdentifier": "org.haxi0.InstaSpring",
-      "url": "https://web.archive.org/web/20240828174035/https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/11-12-2022/InstaSpring-1.0.ipa",
+      "name": "SpotilifeC",
+      "bundleIdentifier": "com.yodaluca23.SpotilifeC",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Spotilife_C_v1_2_3_v8_6_42-21.ipa",
       "alive": false,
       "statusCode": 0,
       "error": "<urlopen error timed out>",
-      "latencyMs": 8017
+      "latencyMs": 8044
     },
     {
-      "name": "Mini Metro",
-      "bundleIdentifier": "com.apple.compilers.l2vm.clang.1_0",
-      "url": "https://dl.orangedox.com/PandaApp/8?dl=1",
+      "name": "Portal Mini",
+      "bundleIdentifier": "com.timi2506.Portal-Mini",
+      "url": "https://github.com/timi2506/Portal-Mini/releases/download/1.0.0/Portal-Mini-1.0.0.ipa",
       "alive": false,
       "statusCode": 404,
       "error": "HTTP 404",
-      "latencyMs": 180
+      "latencyMs": 196
     },
     {
-      "name": "Power Phone Clean",
-      "bundleIdentifier": "com.appybois.powerphoneclean",
-      "url": "https://dl.orangedox.com/PandaApp5/5?dl=1",
+      "name": "Appabetical",
+      "bundleIdentifier": "com.avangelista.Appabetical",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Appabetical-js.ipa",
+      "alive": false,
+      "statusCode": 0,
+      "error": "<urlopen error timed out>",
+      "latencyMs": 8018
+    },
+    {
+      "name": "AppComamnder",
+      "bundleIdentifier": "ca.bomberfish.AppCommander",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//App_Commander-PA.tipa",
       "alive": false,
       "statusCode": 404,
       "error": "HTTP 404",
-      "latencyMs": 88
+      "latencyMs": 271
     },
     {
-      "name": "Jump",
-      "bundleIdentifier": "co.jump.de",
-      "url": "https://github.com/uxp70/raw-file-website/releases/download/files/1792655825-Geometry_Dash_2.208_topvdi6u.ipa",
+      "name": "Hacked: Harry Potter: Hogwarts Mystery",
+      "bundleIdentifier": "com.community.hacked..harry.potter..hogwarts.mystery",
+      "url": "https://small.fileditchstuff.me/s4/PeHcXBBcfEXzfeZzdYDP.zip",
+      "alive": false,
+      "statusCode": 0,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>",
+      "latencyMs": 236
+    },
+    {
+      "name": "AllFLEXing",
+      "bundleIdentifier": "com.realmzer.allflexing",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//All_FLE_Xing-LK.dylib",
       "alive": false,
       "statusCode": 404,
       "error": "HTTP 404",
-      "latencyMs": 117
+      "latencyMs": 120
     },
     {
-      "name": "Valorant (Outdated)",
-      "bundleIdentifier": "com.riotgames.valorant",
-      "url": "https://ilovecelesital.b-cdn.net/Valorant.ipa",
+      "name": "Frida Code Manager (TrollStore)",
+      "bundleIdentifier": "com.sparklechan.swiftyts",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Frida_Code_Manager_trollstore1_6-Fr.tipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 159
+    },
+    {
+      "name": "MAME4iOS MAME 139",
+      "bundleIdentifier": "com.example.mame4ios139",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//MAME_4i_OS_2022_5_139-pi.ipa",
+      "alive": false,
+      "statusCode": 0,
+      "error": "<urlopen error timed out>",
+      "latencyMs": 8015
+    },
+    {
+      "name": "BSD Brawl Stars",
+      "bundleIdentifier": "bsd.suitcase.release",
+      "url": "https://web.archive.org/web/20250302212755/https://storage.bsdbrawl.com/bsd_brawl_v58.279_(27).ipa",
+      "alive": false,
+      "statusCode": 0,
+      "error": "<urlopen error timed out>",
+      "latencyMs": 8015
+    },
+    {
+      "name": "Friday Night Funkin: Psych Engine 1.0.3",
+      "bundleIdentifier": "com.shadowmario.psychengine103",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Psych_Engine-qq.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 314
+    },
+    {
+      "name": "Play!",
+      "bundleIdentifier": "com.virtualapplications.play",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Play-k3.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 219
+    },
+    {
+      "name": "YouTube Plus iOS 14",
+      "bundleIdentifier": "com.google.ios14.youtube",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//ytpt_5_1_19_20_2-DD.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 348
+    },
+    {
+      "name": "CHUCHEL",
+      "bundleIdentifier": "com.amanitadesign.chuchel.ios",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//CHUCHEL_v2_0_14-2c.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 496
+    },
+    {
+      "name": "Ignited",
+      "bundleIdentifier": "com.litritt.ignited",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Ignited_1_11_1_decrypted-cz.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 588
+    },
+    {
+      "name": "Teatime",
+      "bundleIdentifier": "co.teatime.de",
+      "url": "https://github.com/uxp70/raw-file-website/releases/download/files/1793653909-Terraria_4.5.4_13.0_LeTi.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 165
+    },
+    {
+      "name": "TrollLock Reborn",
+      "bundleIdentifier": "org.haxi0.TrollLock",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Troll_Lock_1_1-tW.ipa",
+      "alive": false,
+      "statusCode": 404,
+      "error": "HTTP 404",
+      "latencyMs": 254
+    },
+    {
+      "name": "YTLitePlus",
+      "bundleIdentifier": "com.google.ios.ytliteplus",
+      "url": "https://cdn.omnidev.org/YT_Lite_Plus_19_42_1_5_0_2-ns.ipa",
       "alive": false,
       "statusCode": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latencyMs": 296
+      "latencyMs": 168
     },
     {
       "name": "Bunny_Discord",
@@ -77,494 +176,494 @@
       "alive": false,
       "statusCode": 403,
       "error": "HTTP Error 403: Forbidden",
-      "latencyMs": 104
+      "latencyMs": 185
     },
     {
-      "name": "Pomelo",
-      "bundleIdentifier": "com.stossy11.Pomelo",
-      "url": "https://github.com/Pomelo-Emu/pomelo-emu.github.io/releases/download/2.2/Pomelo.ipa",
+      "name": "Lock Master",
+      "bundleIdentifier": "com.leemin.lockmaster",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//com_leemin_lockmaster_1_2_0_iphoneos_arm64-ac.deb",
       "alive": false,
-      "statusCode": 451,
-      "error": "HTTP 451",
-      "latencyMs": 137
+      "statusCode": 0,
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "latencyMs": 75
     },
     {
-      "name": "LiveContainer Commit 8b6e503",
-      "bundleIdentifier": "com.kdt.livecontainer8b6e503",
-      "url": "https://cdn.omnidev.org/com_kdt_livecontainer8b6e503-b3.ipa",
+      "name": "TrollSpeed",
+      "bundleIdentifier": "ch.xxtou.hudapp",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Troll_Speed_App_Intents16_1_12_1-58.tipa",
       "alive": false,
-      "statusCode": 403,
-      "error": "HTTP Error 403: Forbidden",
-      "latencyMs": 99
+      "statusCode": 0,
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "latencyMs": 11
     },
     {
-      "name": "Cash App (FAKE)",
-      "bundleIdentifier": "om.devjash-Capp-App",
-      "url": "https://cdn.omnidev.org/Cash_App_V3_esign-HW.ipa",
+      "name": "Frida Code Manager (Root-Less)",
+      "bundleIdentifier": "com.sparklechan.swiftyrl",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Frida_Code_Manager_rootless_3-27.deb",
       "alive": false,
-      "statusCode": 403,
-      "error": "HTTP Error 403: Forbidden",
-      "latencyMs": 105
+      "statusCode": 0,
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "latencyMs": 10
     },
     {
-      "name": "Instagram++",
-      "bundleIdentifier": "com.instagram.apprefresh",
-      "url": "https://dl.orangedox.com/PandaApp/4?dl=1",
+      "name": "Celeste + Virtual Controller (FullScreen)",
+      "bundleIdentifier": "gay.rooot.celestemeowvcfs",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Celeste_full_screen-NW.ipa",
       "alive": false,
-      "statusCode": 404,
-      "error": "HTTP 404",
-      "latencyMs": 95
+      "statusCode": 0,
+      "error": "<urlopen error [Errno 111] Connection refused>",
+      "latencyMs": 11
     }
   ],
   "samples": [
-    {
-      "name": "PhotoApp - Ai Photo Enhancer",
-      "bundleIdentifier": "com.scaleup.photofx",
-      "url": "https://st76471.ispot.cc/ipa/PhotoApp-AiPhotoEnhancer_v2.8.9%2BPREMiUM.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 319,
-      "method": "HEAD"
-    },
-    {
-      "name": "Lingokids",
-      "bundleIdentifier": "es.monkimun.lingokids",
-      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-06-2026/Lingokids_26.24.0_Premium_@thisismanpreets_apptesters.org.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 264,
-      "method": "HEAD"
-    },
-    {
-      "name": "Water Reminder - Daily Hydrate",
-      "bundleIdentifier": "DesignTech.SIA.Waterit",
-      "url": "https://st76471.ispot.cc/ipa/WaterReminder-DailyHydrate_v1.1.3%2BPREMiUM.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 328,
-      "method": "HEAD"
-    },
-    {
-      "name": "X-VPN",
-      "bundleIdentifier": "com.xvpn",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/113488-%E2%80%8EX_VPN:_VPN_Fast_&_Secure_v42_1_8_AppAssassin_patched_@iosdecrypted.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 242,
-      "method": "HEAD"
-    },
-    {
-      "name": "Flowing 1 - Meditation In Nature",
-      "bundleIdentifier": "com.taptanium.flowy",
-      "url": "https://st76471.ispot.cc/ipa/Flowing1-MeditationNature_v1.4.4_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 326,
-      "method": "HEAD"
-    },
-    {
-      "name": "Uncensored",
-      "bundleIdentifier": "ai.uncensored.client",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/119986-ai.uncensored.client-1.4_@iosdecrypted_injected.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 248,
-      "method": "HEAD"
-    },
-    {
-      "name": "IFTTT (Hacked)",
-      "bundleIdentifier": "com.ifttt.ifttt",
-      "url": "https://appstore.sidelix.vip/repos/download/41/app_41_nabzclan_sidelix.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 1659,
-      "method": "HEAD"
-    },
-    {
-      "name": "Maps Tools,GPS Tracking,Speed",
-      "bundleIdentifier": "Simond-Mobilesoft.MapsTools",
-      "url": "https://st76471.ispot.cc/ipa/MapsTools_v2.1_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 316,
-      "method": "HEAD"
-    },
-    {
-      "name": "GPS Measure - Area & Length",
-      "bundleIdentifier": "com.jarustudios.GPSArea",
-      "url": "https://st76471.ispot.cc/ipa/GPSMeasure-Area%26Length_v1.0.279%2BPREMiUM.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 319,
-      "method": "HEAD"
-    },
-    {
-      "name": "Outfit Analyzer - Ai Stylist",
-      "bundleIdentifier": "com.bigapps.fashion.genie",
-      "url": "https://st76471.ispot.cc/ipa/OutfitAnalyzer-AiStylist_v1.3.0%2BPREMiUM.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 318,
-      "method": "HEAD"
-    },
-    {
-      "name": "BimmerCode",
-      "bundleIdentifier": "com.bimmerlink.BimmerLinkCoder",
-      "url": "https://fastsign.dev/d/92i6kob8/ipa-dark/1485-BimmerCode%20%5Bv4.4%5D%28tg@ipa_dark%29.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 266,
-      "method": "HEAD"
-    },
-    {
-      "name": "swipewipe",
-      "bundleIdentifier": "com.aoklab.fewerphotos",
-      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-12-2026/swipewipe_3.5.10_Pro_@thisismanpreets_apptesters.org.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 279,
-      "method": "HEAD"
-    },
     {
       "name": "VPNPremium",
       "bundleIdentifier": "vpn.vpn.proxy",
       "url": "https://github.com/Neoncat-OG/TrollStore-IPAs/releases/download/VPNPremium/VPNPremium-3.17.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 269,
-      "method": "HEAD"
-    },
-    {
-      "name": "Pin Traveler",
-      "bundleIdentifier": "MehmetCanAlaca.Pin-Travel",
-      "url": "https://fastsign.dev/d/92i6kob8/sa1y0miii/16684-%E2%80%8EPin%20Traveler_v4.7.3_tg@Sa1y0miii.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 234,
-      "method": "HEAD"
-    },
-    {
-      "name": "Flow",
-      "bundleIdentifier": "lat.rift.flow",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/127147-%E2%80%8E_FlowDNS_v3_0_1_AppAssassin_patched_@iosdecrypted_injected.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 272,
-      "method": "HEAD"
-    },
-    {
-      "name": "Shield - Spam Text Filter",
-      "bundleIdentifier": "com.trilliwon.shield",
-      "url": "https://st76471.ispot.cc/ipa/Shield-SpamTextFilter_v2.8_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 312,
-      "method": "HEAD"
-    },
-    {
-      "name": "Folium",
-      "bundleIdentifier": "com.antique.Folium-iOS",
-      "url": "https://st76471.ispot.cc/ipa/Folium_v1.33_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 309,
-      "method": "HEAD"
-    },
-    {
-      "name": "BudgetFlow",
-      "bundleIdentifier": "com.fabian.hasse.haushaltsbuch",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/114248-com.fabian.hasse.haushaltsbuch-3.1.15_@iosdecrypted_injected.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 221,
-      "method": "HEAD"
-    },
-    {
-      "name": "\u0415\u0413\u042d \u0410\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u0439 \u042f\u0437\u044b\u043a",
-      "bundleIdentifier": "ege.anglijskij.yazyk.english",
-      "url": "https://fastsign.dev/d/92i6kob8/ipa-dark/1538-%D0%95%D0%93%D0%AD_%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%AF%D0%B7%D1%8B%D0%BA_Premium_v3_64tg@ipa_dark.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 228,
-      "method": "HEAD"
-    },
-    {
-      "name": "BH Twitter",
-      "bundleIdentifier": "com.atebits.Tweetie1",
-      "url": "https://cdn.omnidev.org/BH_Twitter_sideloaded_IPA_Edit-pN.ipa",
-      "alive": false,
-      "statusCode": 403,
-      "error": "HTTP Error 403: Forbidden",
-      "latencyMs": 152
-    },
-    {
-      "name": "ThisDay",
-      "bundleIdentifier": "com.akilastudio.day",
-      "url": "https://fastsign.dev/d/92i6kob8/sa1y0miii/15547-%E2%80%8E%20ThisDay_v3.0.2_tg@Sa1y0miii.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 235,
-      "method": "HEAD"
-    },
-    {
-      "name": "Supplements",
-      "bundleIdentifier": "com.pragma.suppai",
-      "url": "https://fastsign.dev/d/92i6kob8/sa1y0miii/5770-Vitamin%20&%20Medicine%20Tracker_v1.12_tg@Sa1y0miii.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 213,
-      "method": "HEAD"
-    },
-    {
-      "name": "BoomPlay - Music & Live Stream",
-      "bundleIdentifier": "com.TranssnetMusic.Boomplay",
-      "url": "https://st76471.ispot.cc/ipa/BoomPlay_v7.4.3%2BPREMiUM.ipa",
-      "alive": true,
-      "statusCode": 200,
       "latencyMs": 293,
       "method": "HEAD"
     },
     {
-      "name": "Slime Rancher",
-      "bundleIdentifier": "com.playdigious.slimerancher",
-      "url": "https://appstore.sidelix.vip/repos/download/306/app_298_nabzclan_sidelix.ipa",
+      "name": "Hydra",
+      "bundleIdentifier": "com.dmilin.hydra",
+      "url": "https://fastsign.dev/d/2481bwzr/iosdecrypted/114726-%E2%80%8EHydra_read,_upvote,_comment_v3_4_0_AppAssassin_@iosdecrypted_injected.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 494,
+      "latencyMs": 222,
       "method": "HEAD"
     },
     {
-      "name": "Zhihu-Hyperion",
-      "bundleIdentifier": "com.eltavine.zhihuhyperion",
-      "url": "https://github.com/eltavine/Zhihu-Hyperion/releases/download/v0.38/zhihu-hyperion-ios-arm64-unsigned.ipa",
+      "name": "Youper",
+      "bundleIdentifier": "br.com.youper",
+      "url": "https://fastsign.dev/d/2481bwzr/riftysipalibrary/4921-Youper:%20AI%20Mental%20Health-v12.07.004-riftysipas.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 252,
+      "latencyMs": 218,
       "method": "HEAD"
     },
     {
-      "name": "GPSPlus - Location Editor Pro",
-      "bundleIdentifier": "com.QuanGe.PhotoGPSManagerPRO",
-      "url": "https://st76471.ispot.cc/ipa/GPSPlus-LocationEditorPro_v1.7.8_%5BDELvEK%5D.ipa",
+      "name": "WhatsApp+ (WGold)",
+      "bundleIdentifier": "net.whatsapp.WhatsApp-WGold",
+      "url": "https://st76471.ispot.cc/ipa/WhatsApp_v26.44.74%2BWGold_v4.0.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 291,
+      "latencyMs": 402,
       "method": "HEAD"
     },
     {
-      "name": "Counter Widget",
-      "bundleIdentifier": "app.vitalek.appwidget.counter",
-      "url": "https://fastsign.dev/d/92i6kob8/ipa-dark/1260-Counter%20Widget%20%5Bv3.14%5D%28tg@ipa_dark%29.ipa",
+      "name": "Yollo AI",
+      "bundleIdentifier": "com.isetsail.yollo",
+      "url": "https://fastsign.dev/d/2481bwzr/iosdecrypted/112775-com.isetsail.yollo-1.0.1_@iosdecrypted_injected.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 210,
+      "latencyMs": 277,
       "method": "HEAD"
     },
     {
-      "name": "unc0ver",
-      "bundleIdentifier": "science.xnu.undecimus",
-      "url": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Unc0ver.Jailbreak.v8.1.0.ipa",
+      "name": "Busta Scontrini",
+      "bundleIdentifier": "it.knowledgeworks.bustaexpenses",
+      "url": "https://fastsign.dev/d/2481bwzr/sa1y0miii/16954-%E2%80%8EReceipt%20Tracker%20S%E2%80%A6_v3.2.1_tg@Sa1y0miii.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 280,
+      "method": "HEAD"
+    },
+    {
+      "name": "ResolutionSetter_TS",
+      "bundleIdentifier": "cypwn.ResolutionSetter_TS.1.0",
+      "url": "https://ipa.cypwn.xyz/ipas/ResolutionSetter_TS.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 220,
+      "method": "HEAD"
+    },
+    {
+      "name": "MyFitnessPal",
+      "bundleIdentifier": "com.myfitnesspal.mfp",
+      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-12-2026/MyFitnessPal_26.51.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 211,
+      "method": "HEAD"
+    },
+    {
+      "name": "Manga Reader Galaxy",
+      "bundleIdentifier": "com.manga.galaxy.reader",
+      "url": "https://st76471.ispot.cc/ipa/MangaReaderGalaxy_v3.2%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 403,
+      "method": "HEAD"
+    },
+    {
+      "name": "Friday Night Funkin: FPS Plus 6.2.1",
+      "bundleIdentifier": "com.Rozebud.FPSPlus621",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Funkin_FPS_Plus-PA.ipa",
+      "alive": false,
+      "statusCode": 0,
+      "error": "<urlopen error timed out>",
+      "latencyMs": 8086
+    },
+    {
+      "name": "Soccer Champs",
+      "bundleIdentifier": "com.monkeyibrowstudios.worldsoccerchamps",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/17177-Soccer%20Champs%20-%20KamoHacks%20%5B2026.15%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 222,
+      "method": "HEAD"
+    },
+    {
+      "name": "NutriCoach",
+      "bundleIdentifier": "nutrition.coach",
+      "url": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-12-2026/NutriCoach_2.10.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 1627,
+      "method": "HEAD"
+    },
+    {
+      "name": "Zen iPTV Player",
+      "bundleIdentifier": "app.zeniptv.mobile",
+      "url": "https://st76471.ispot.cc/ipa/ZenPlayer_v2.0.2%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 386,
+      "method": "HEAD"
+    },
+    {
+      "name": "Muse - Reels Video Editor",
+      "bundleIdentifier": "com.bigrowth.templates",
+      "url": "https://st76471.ispot.cc/ipa/Muse-ReelsVideoEditor_v11.1%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 388,
+      "method": "HEAD"
+    },
+    {
+      "name": "Tutorials for iOS Programming",
+      "bundleIdentifier": "com.tapinfinity.HdjcXcode7",
+      "url": "https://st76471.ispot.cc/ipa/Tutorials-iOSProgramming_v13.4%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 381,
+      "method": "HEAD"
+    },
+    {
+      "name": "CarSyncPro",
+      "bundleIdentifier": "mobile.carconnect1",
+      "url": "https://st76471.ispot.cc/ipa/CarSyncPro_v1.7.0%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 371,
+      "method": "HEAD"
+    },
+    {
+      "name": "RetroHub - Game Emulator",
+      "bundleIdentifier": "com.youcai.emulator",
+      "url": "https://st76471.ispot.cc/ipa/RetroHub-GameEmulator_v1.0.7%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 387,
+      "method": "HEAD"
+    },
+    {
+      "name": "Ads Blocker Privacy Protector",
+      "bundleIdentifier": "com.boleStudio.AdDeleter",
+      "url": "https://st76471.ispot.cc/ipa/AdsBlockerPrivacyProtector_v4.3_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 371,
+      "method": "HEAD"
+    },
+    {
+      "name": "Dubai+",
+      "bundleIdentifier": "com.endavomedia.dmiondemand",
+      "url": "https://st76471.ispot.cc/ipa/Dubai%2B_v10.8%2BNO.ADS.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 374,
+      "method": "HEAD"
+    },
+    {
+      "name": "Car Video Recorder",
+      "bundleIdentifier": "com.ascteam.CarVideoRecord",
+      "url": "https://st76471.ispot.cc/ipa/CarVideoRecord_v1.8.0_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 365,
+      "method": "HEAD"
+    },
+    {
+      "name": "AZ Screen Translator - Offline",
+      "bundleIdentifier": "screen.translator.app",
+      "url": "https://st76471.ispot.cc/ipa/AZScreenTranslator_v1.2%2BPREMiUM_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 357,
+      "method": "HEAD"
+    },
+    {
+      "name": "World Conqueror 4",
+      "bundleIdentifier": "com.zhangyue.wc4",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/16591-World%20Conqueror%204%20-%20KamoHacks%20%5B3.5.3%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 262,
+      "method": "HEAD"
+    },
+    {
+      "name": "Ad Blocker Pro - Secure & Safe",
+      "bundleIdentifier": "com.snowlife01.ios.adblocker",
+      "url": "https://st76471.ispot.cc/ipa/AdBlockerPro_v6.3_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 357,
+      "method": "HEAD"
+    },
+    {
+      "name": "Nero Streaming Player Pro",
+      "bundleIdentifier": "com.nero.nmh.neromobile.pro",
+      "url": "https://st76471.ispot.cc/ipa/NeroStreamingPlayerPro_v2.9.0_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 355,
+      "method": "HEAD"
+    },
+    {
+      "name": "VlogNow",
+      "bundleIdentifier": "com.frontrow.vlog",
+      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/VlogNow_2.27.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
       "alive": true,
       "statusCode": 200,
       "latencyMs": 297,
       "method": "HEAD"
     },
     {
-      "name": "GrowMe",
-      "bundleIdentifier": "com.book.summaries.reading",
-      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-12-2026/GrowMe_1.5.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "name": "Blunders",
+      "bundleIdentifier": "com.orwinik.chesspanel",
+      "url": "https://fastsign.dev/d/2481bwzr/sa1y0miii/13758-Blunders_v6.0_tg@Sa1y0miii.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 247,
+      "latencyMs": 338,
       "method": "HEAD"
     },
     {
-      "name": "Camlo",
-      "bundleIdentifier": "com.kianuni.Camlo",
-      "url": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+      "name": "Lost City",
+      "bundleIdentifier": "com.snowman.altos-odyssey.lost-city",
+      "url": "https://fastsign.dev/d/2481bwzr/iosdecrypted/114881-com_snowman_altos_odyssey_lost_city_1_1_8_@iosdecrypted_injected.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 192,
+      "latencyMs": 218,
       "method": "HEAD"
     },
     {
-      "name": "iComics",
-      "bundleIdentifier": "com.timoliver.icomics",
-      "url": "https://st76471.ispot.cc/ipa/iComics_v1.7.4_%5BDELvEK%5D.ipa",
+      "name": "Site Sucker (iOS18+)",
+      "bundleIdentifier": "us.sitesucker.sitesucker-",
+      "url": "https://st76471.ispot.cc/ipa/SiteSucker_v6.0_%5BDELvEK%5D.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 303,
+      "latencyMs": 352,
       "method": "HEAD"
     },
     {
-      "name": "Teoritentamen",
-      "bundleIdentifier": "no.limegreen.teoritentamen",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/125355-no_limegreen_teoritentamen_11_7_9_decrypted_@iosdecrypted_injected.ipa",
+      "name": "Hex - Ai Logo Generator & Maker",
+      "bundleIdentifier": "com.alkanfatih.AILogoGenerator",
+      "url": "https://st76471.ispot.cc/ipa/Hex-AiLogoGenerator%26Maker_v1.1.0%2BPREMiUM.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 219,
+      "latencyMs": 343,
       "method": "HEAD"
     },
     {
-      "name": "FilzaEscaped 13.4.1",
-      "bundleIdentifier": "com.dry05.filzaescaped11-12",
-      "url": "https://bunduuk.github.io/altstore-source/ipa/FilzaEscaped/FilzaEscaped13.4.1.ipa?raw=true",
+      "name": "Ableton Note",
+      "bundleIdentifier": "com.ableton.note",
+      "url": "https://st76471.ispot.cc/ipa/AbletonNote_v1.5.2_%5BDELvEK%5D.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 327,
+      "latencyMs": 334,
       "method": "HEAD"
     },
     {
-      "name": "Voice Reader - Books + PDF",
-      "bundleIdentifier": "com.mobiappsolutionz.TextToSpeech",
-      "url": "https://st76471.ispot.cc/ipa/VoiceReader-Books%2BPDF_v3.3_%5BDELvEK%5D.ipa",
+      "name": "Hunting Rivals",
+      "bundleIdentifier": "games.my.sniper.wild.hunting",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/17194-Hunting%20Rivals%20-%20KamoHacks%20%5B1.5.0%5D.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 233,
+      "latencyMs": 209,
       "method": "HEAD"
     },
     {
-      "name": "Topper Ai",
-      "bundleIdentifier": "com.weagency.topperAi",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/126361-%E2%80%8ETopper%20AI%20Notes_v1.1-AppAssassin_@iosdecrypted_injected.ipa",
+      "name": "ChatGPT (iOS15)",
+      "bundleIdentifier": "com.akuma.chatgpt",
+      "url": "https://st76471.ispot.cc/ipa/ChatGPT-iOS15_v1.0.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 232,
+      "latencyMs": 425,
       "method": "HEAD"
     },
     {
-      "name": "BeFreed (Hacked)",
-      "bundleIdentifier": "ai.befreed.freed-frontend-rn",
-      "url": "https://appstore.sidelix.vip/repos/download/131/app_131_nabzclan_sidelix.ipa",
+      "name": "ARSpiders.com - Spider on Face",
+      "bundleIdentifier": "at.schnetzingerdev.arspiders",
+      "url": "https://st76471.ispot.cc/ipa/ARSpiders-SpiderOnFace_v1.4.3_%5BDELvEK%5D.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 520,
+      "latencyMs": 399,
       "method": "HEAD"
     },
     {
-      "name": "Animatix - Photo Animation",
-      "bundleIdentifier": "com.codeorgana.animatix",
-      "url": "https://st76471.ispot.cc/ipa/Animatix-PhotoAnimation_v1.6.3_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 229,
-      "method": "HEAD"
-    },
-    {
-      "name": "ReversoContext",
-      "bundleIdentifier": "com.softissimo.ReversoContext",
-      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-05-2026/ReversoContext_16.9_Pro_@thisismanpreets_apptesters.org.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 274,
-      "method": "HEAD"
-    },
-    {
-      "name": "Halo",
-      "bundleIdentifier": "com.getmatter.Infinite",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/128856-%E2%80%8E_Halo_v1_3_0_AppAssassin_patched_@iosdecrypted_injected.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 230,
-      "method": "HEAD"
-    },
-    {
-      "name": "[untitled]",
-      "bundleIdentifier": "com.untitledinbrackets.untitled-ios",
-      "url": "https://fastsign.dev/d/92i6kob8/sa1y0miii/17897-%E2%80%8E%5Buntitled%5D_v1.34.0_tg@Sa1y0miii.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 217,
-      "method": "HEAD"
-    },
-    {
-      "name": "SSL Checker",
-      "bundleIdentifier": "com.orave.SSL-Checker",
-      "url": "https://st76471.ispot.cc/ipa/SSLChecker_v1.0.6_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 213,
-      "method": "HEAD"
-    },
-    {
-      "name": "MAX",
-      "bundleIdentifier": "ru.oneme.app",
-      "url": "https://fastsign.dev/d/92i6kob8/ipa-dark/1520-MAX%20%5Bv26.17.3%5D%28tg@ipa_dark%29.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 244,
-      "method": "HEAD"
-    },
-    {
-      "name": "Cube",
-      "bundleIdentifier": "io.cubeapps.callrecorder",
-      "url": "https://fastsign.dev/d/92i6kob8/iosdecrypted/112770-%E2%80%8ECall_Recorder_Cube_ACR_v1_1_61_AppAssassin_patched_@iosdecrypted.ipa",
+      "name": "Ultimate XI",
+      "bundleIdentifier": "com.MallatEntertainment.UltimateXI",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/16197-Ultimate%20XI%20-%20KamoHacks%20%5B1.0.3%5D.ipa",
       "alive": true,
       "statusCode": 200,
       "latencyMs": 215,
       "method": "HEAD"
     },
     {
-      "name": "FitnessCoach",
-      "bundleIdentifier": "fitnessworkout.app",
-      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/FitnessCoach_2.13.6_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "name": "TgWsProxy",
+      "bundleIdentifier": "org.zeit.tg.ws.proxy",
+      "url": "https://fastsign.dev/d/2481bwzr/ipa-dark/1695-TgWsProxy%20%5Bv1.4.0%5D%28tg@ipa_dark%29.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 236,
+      "method": "HEAD"
+    },
+    {
+      "name": "Dopamine",
+      "bundleIdentifier": "com.opa334.Dopamine",
+      "url": "https://st76471.ispot.cc/ipa/Dopamine_v3.0.13_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 370,
+      "method": "HEAD"
+    },
+    {
+      "name": "Recon Bolt Revived (no plugins)",
+      "bundleIdentifier": "com.dtl21.Recon-Bolt",
+      "url": "https://fastsign.dev/d/2481bwzr/ipavault/2182-Recon%20Bolt%20Revived%202.7.1%20%28No%20Plugins%29.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 199,
+      "method": "HEAD"
+    },
+    {
+      "name": "Asspp+ (Pro)",
+      "bundleIdentifier": "com.hdnwbtb.uixnoe",
+      "url": "https://st76471.ispot.cc/ipa/Asspp%2B_v2.0.2.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 342,
+      "method": "HEAD"
+    },
+    {
+      "name": "Voices Ai - Change Your Voice",
+      "bundleIdentifier": "com.leonfiedler.voiceai",
+      "url": "https://st76471.ispot.cc/ipa/VoicesAi_v1.15.13%2BPREMiUM.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 330,
+      "method": "HEAD"
+    },
+    {
+      "name": "Skeleton Heroes",
+      "bundleIdentifier": "com.edenap.m1",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/16702-Skeleton%20Heroes%20-%20KamoHacks%20%5B21.1.29%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 249,
+      "method": "HEAD"
+    },
+    {
+      "name": "SwipeMix",
+      "bundleIdentifier": "com.museworks.swipemix",
+      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-09-2026/SwipeMix_2.14.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 273,
+      "method": "HEAD"
+    },
+    {
+      "name": "SpotilifeC",
+      "bundleIdentifier": "com.yodaluca23.SpotilifeC",
+      "url": "https://web.archive.org/web/20250302212755/https://cdn1.realmzer.xyz//Spotilife_C_v1_2_3_v8_6_42-21.ipa",
+      "alive": false,
+      "statusCode": 0,
+      "error": "<urlopen error timed out>",
+      "latencyMs": 8044
+    },
+    {
+      "name": "Browser",
+      "bundleIdentifier": "Fairy-Tools.Downloader-Deluxe",
+      "url": "https://fastsign.dev/d/2481bwzr/iosdecrypted/121238-%E2%80%8EPrivate_Browser%E2%80%A6_v4_32_7_AppAssassin_@iosdecrypted_injected.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 332,
+      "method": "HEAD"
+    },
+    {
+      "name": "Second Cup",
+      "bundleIdentifier": "com.como.prod847220210325",
+      "url": "https://fastsign.dev/d/2481bwzr/iosdecrypted/126442-%E2%80%8ESecond_Cup_Egypt_v1_0_4_AppAssassin_patched_@iosdecrypted_patched.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 330,
+      "method": "HEAD"
+    },
+    {
+      "name": "Streameast_GeniusHack",
+      "bundleIdentifier": "com.dreamora",
+      "url": "https://fastsign.dev/d/2481bwzr/iosdecrypted/111755-Strra_@iosdecrypted_injected.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 324,
+      "method": "HEAD"
+    },
+    {
+      "name": "iSTB",
+      "bundleIdentifier": "com.na.istb",
+      "url": "https://st76471.ispot.cc/ipa/iSTB_v1.29.3_%5BDELvEK%5D.ipa",
+      "alive": true,
+      "statusCode": 200,
+      "latencyMs": 230,
+      "method": "HEAD"
+    },
+    {
+      "name": "The_Free_VPN",
+      "bundleIdentifier": "com.thefreevpn",
+      "url": "https://ipa.cypwn.xyz/ipas/The_Free_VPN.ipa",
       "alive": true,
       "statusCode": 200,
       "latencyMs": 237,
       "method": "HEAD"
     },
     {
-      "name": "Zomigle - TrollStore",
-      "bundleIdentifier": "xyz.hhls.Zomigle",
-      "url": "https://proxy-files.thuthuatjb.com/apps?=HAHALOSAH/Zomigle/releases/download/0.1.0-beta1/xyz.hhls.zomigle_0.1.0-beta1.tipa",
+      "name": "Crazy Gunner",
+      "bundleIdentifier": "com.leguas.gunstorm",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/15757-Crazy%20Gunner%20-%20KamoHacks%20%5B1.2.3%5D.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 1870,
+      "latencyMs": 237,
       "method": "HEAD"
     },
     {
-      "name": "DynamicCowTS",
-      "bundleIdentifier": "com.matteozappia.DynamicCowTS",
-      "url": "https://web.archive.org/web/20240828174035/https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/12-22-2023/DynamicCowTS.ipa",
-      "alive": false,
-      "statusCode": 0,
-      "error": "<urlopen error timed out>",
-      "latencyMs": 8054
-    },
-    {
-      "name": "Kryptos",
-      "bundleIdentifier": "com.kryptos.app",
-      "url": "https://github.com/swisslite/Kryptos/releases/download/v3.0/Kryptos.ipa",
+      "name": "Ghost Detective",
+      "bundleIdentifier": "com.ghost.detective.rpg.ios",
+      "url": "https://fastsign.dev/d/2481bwzr/kamohacks/16003-Ghost%20Detective%20-%20KamoHacks%20%5B1.00.03%5D.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 212,
+      "latencyMs": 296,
       "method": "HEAD"
     },
     {
-      "name": "VideoCompress (Hacked)",
-      "bundleIdentifier": "com.photoclean.videocompress",
-      "url": "https://appstore.sidelix.vip/repos/download/260/app_264_nabzclan_sidelix.ipa",
+      "name": "Windyapp",
+      "bundleIdentifier": "co.windyapp.Windy",
+      "url": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-05-2026/Windyapp_15.6.3_Pro_@thisismanpreets_apptesters.org.ipa",
       "alive": true,
       "statusCode": 200,
-      "latencyMs": 468,
-      "method": "HEAD"
-    },
-    {
-      "name": "System Status Pro - HW Monitor",
-      "bundleIdentifier": "net.techet.sysstat",
-      "url": "https://st76471.ispot.cc/ipa/SystemStatusPro-HWMonitor_v7.1_%5BDELvEK%5D.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 295,
-      "method": "HEAD"
-    },
-    {
-      "name": "Ai Paragraph Writer Pro",
-      "bundleIdentifier": "com.paragraphgenerator.paragraphwriter",
-      "url": "https://st76471.ispot.cc/ipa/AiParagraphWriterPro_v1.0.6%2BPREMiUM.ipa",
-      "alive": true,
-      "statusCode": 200,
-      "latencyMs": 295,
+      "latencyMs": 282,
       "method": "HEAD"
     }
   ]
